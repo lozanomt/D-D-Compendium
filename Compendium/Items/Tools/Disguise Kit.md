@@ -1,44 +1,35 @@
 ---
-tags:
-  - equipment
-cssclasses:
-  - "dnd-book"
-  - "dnd-phb"
-entity_id: 90b8c08f-b7a5-5217-8418-2bf10fd7f917
-entity_type: item
-source_ids: ["phb-2024", "srd-5.2.1"]
-srd_5_2_1_pages: [94]
-source_versions: ["Player's Handbook", "SRD 5.2.1"]
+compendium-id: tools-disguise-kit
+kind: "Tools"
 ---
 
 # Disguise Kit
 
-## Player's Handbook
-
-> [!info]
-> ### Disguise Kit [[Disguise Kit|(25 GP)]]
->
-> ![[Placeholder.png|320]]
->
-> **Ability:** Charisma **Weight:** 3 lb.
-> [[Utilize|Utilize]]: Apply makeup (DC 10)
-> **Craft:** [[Costume|Costume]]
->
-> **Source:** [[D&D 5.5E - Player's Handbook.pdf|Player's Handbook]]
+<!-- dnd-compendium:begin tools-disguise-kit/srd-5.2.1 -->
 
 ## SRD 5.2.1
 
-> [!info]
-> ### Disguise Kit
+> [!player-character]
+> ```dnd-compendium-entry
+> tools-disguise-kit
+> ```
 >
-> ![[Placeholder.png|320]]
->
-> Ability: Charisma  Weight: 3 lb.
->
-> [[Utilize|Utilize]]: Apply makeup (DC 10) Craft: Costume
->
-> **Source:** [[SRD_CC_v5.2.1.pdf#page=94|SRD 5.2.1, p. 94]]
+> > [!player-reference]- Imported source reference
+> > ### Disguise Kit
+> >
+> > *Tools · SRD 5.2.1*
+> >
+> > **Cost:** 25 GP
+> >
+> > **Ability:** Charisma Weight: 3 lb.
+> >
+> > **Utilize:** Apply makeup (DC 10)
+> >
+> > **Craft:** Costume
+> >
+> > > [!player-reference]- Source reference
+> > > [System Reference Document 5.2.1, p. 94](https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf#page=94)
+> > >
+> > > This work includes material from the System Reference Document 5.2.1 ("SRD 5.2.1") by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.
 
-## Source References
-
-- [[Chapter 6 - Equipment|Player's Handbook — Chapter 6 - Equipment]]
+<!-- dnd-compendium:end tools-disguise-kit/srd-5.2.1 -->

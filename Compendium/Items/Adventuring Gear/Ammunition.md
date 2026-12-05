@@ -1,28 +1,29 @@
 ---
-tags: [item]
-cssclasses: [dnd-book, dnd-phb]
-entity_id: 06e72226-7a2e-5e41-9376-fbe2dbfa5a66
-entity_type: item
-source_ids: ["srd-5.2.1"]
-srd_5_2_1_pages: [94, 95, 96]
-source_versions: ["SRD 5.2.1"]
+compendium-id: adventuring-gear-ammunition
+kind: "Adventuring Gear"
 ---
 
 # Ammunition
 
+<!-- dnd-compendium:begin adventuring-gear-ammunition/srd-5.2.1 -->
+
 ## SRD 5.2.1
 
-> [!info]
-> ### Ammunition
+> [!player-character]
+> ```dnd-compendium-entry
+> adventuring-gear-ammunition
+> ```
 >
-> [[Compendium/Rules/Properties/Ammunition|Ammunition]] is required by a weapon that has the
->
-> [[Compendium/Rules/Properties/Ammunition|Ammunition]] property. A weapon's description specifies the type of ammunition used by the weapon.
->
-> The [[Compendium/Rules/Properties/Ammunition|Ammunition]] table lists the different types and the amount you get when you buy them. The table also lists the item that is typically used to store each type; storage must be bought separately.
->
-> ![[srd-p095-table-1.png]]
->
-> ![[srd-p096-table-1.png]]
->
-> **Source:** [[SRD_CC_v5.2.1.pdf#page=94|SRD 5.2.1, p. 94–96]]
+> > [!player-reference]- Imported source reference
+> > ### Ammunition
+> >
+> > *Adventuring Gear · SRD 5.2.1*
+> >
+> > You can use a weapon that has the Ammunition property to make a ranged attack only if you have ammunition to fire from it. The type of ammunition required is specified with the weapon’s range. Each attack expends one piece of ammunition. Drawing the ammunition is part of the attack (you need a free hand to load a one-handed weapon). After a fight, you can spend 1 minute to recover half the ammunition (round down) you used in the fight; the rest is lost.
+> >
+> > > [!player-reference]- Source reference
+> > > [System Reference Document 5.2.1, p. 89](https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf#page=89)
+> > >
+> > > This work includes material from the System Reference Document 5.2.1 ("SRD 5.2.1") by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.
+
+<!-- dnd-compendium:end adventuring-gear-ammunition/srd-5.2.1 -->

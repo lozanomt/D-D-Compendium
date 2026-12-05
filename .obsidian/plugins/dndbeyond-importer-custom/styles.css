@@ -1863,6 +1863,26 @@ body {
 }
 .callout[data-callout='player-character'] > .callout-title { display: none; }
 .callout[data-callout='player-character'] > .callout-content { padding: 0; overflow: visible; }
+.callout[data-callout='compendium-card'] {
+    width: var(--dnd-statblock-width, 100%);
+    max-width: 100%;
+    margin: 1em auto;
+    padding: 0;
+    background: transparent;
+    border: 0;
+    overflow: visible;
+}
+.callout[data-callout='compendium-card'] > .callout-title { display: none; }
+.callout[data-callout='compendium-card'] .dndcustom-card-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(9rem, 100%), 1fr));
+    gap: 8px;
+    margin-block: 12px;
+}
+.dndcustom-card-stats > .dndcustom-cs-pill { margin: 0; }
+.callout[data-callout='compendium-card'] .dndcustom-character-panel[hidden] { display: none; }
+.callout[data-callout='compendium-card'] .dndcustom-character-panel { overflow-x: auto; }
+.callout[data-callout='compendium-card'] img { max-width: 100%; height: auto; }
 .dndcustom-player-statblock {
     container-type: inline-size;
     container-name: dnd-player-sheet;
@@ -1904,7 +1924,7 @@ body {
  */
 
 /* Unified Monster Manual presentation. Original controls retain their listeners. */
-.callout[data-callout='player-character'] {
+.callout:is([data-callout='player-character'],[data-callout='compendium-card']) {
     box-sizing: border-box;
     padding: 22px 24px;
     border: 1px solid color-mix(in srgb, var(--text-normal) 15%, transparent);
@@ -1913,7 +1933,7 @@ body {
     font: 14px/1.5 Arial, Helvetica, sans-serif;
     color: var(--text-normal);
 }
-.callout[data-callout='player-character'] .dndcustom-player-statblock {
+.callout:is([data-callout='player-character'],[data-callout='compendium-card']) .dndcustom-player-statblock {
     padding: 0; border: 0; border-radius: 0; background: transparent; box-shadow: none;
 }
 .dndcustom-mm-view.dndcustom-cs-root { display: block !important; height: auto; overflow: visible; font: 14px/1.5 Arial, Helvetica, sans-serif; color: var(--text-normal); }
@@ -2142,4 +2162,24 @@ body {
 .dndcustom-mm-view table.dndcustom-mm-abilities
 :is(col.dndcustom-ability-col-modifier, col.dndcustom-ability-col-save) {
     width: auto;
+}
+
+.dndcustom-player-statblock .dndcustom-card-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem 1.5rem;
+  margin-block: .75rem;
+}
+.dndcustom-player-statblock .dndcustom-card-stats > .dndcustom-cs-pill {
+  display: inline-flex;
+  align-items: baseline;
+  gap: .4rem;
+  max-width: 100%;
+  text-align: start;
+  white-space: normal;
+}
+
+.dndcustom-player-statblock.dndcustom-mm-view .dndcustom-cs-section .dndcustom-feature-heading {
+  font-size: 1.2em !important;
+  font-weight: 700 !important;
 }

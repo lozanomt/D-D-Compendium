@@ -1,127 +1,66 @@
 ---
-tags:
-  - creature
-cssclasses:
-  - "dnd-book"
-  - "dnd-mm"
-entity_id: f85d86cf-f132-57bc-8d79-5801ad0cfdff
-entity_type: creature
-source_ids: ["mm-2025", "phb-2024", "srd-5.2.1"]
-source_versions: ["Monster Manual", "Player's Handbook", "SRD 5.2.1"]
-srd_5_2_1_pages: [350]
+compendium-id: creatures-giant-crab
+kind: "Creatures"
 ---
 
 # Giant Crab
 
-One creature entry with separately labeled source versions. Each book’s chapter links to its own version.
-
-## Monster Manual
-
-> [!statblock]
-> ### Giant Crab
->
-> *Medium Beast, Unaligned*
->
-> ![[mm-p358-giant-crab.png|320]]
->
-> **AC:** 15  
-> **Initiative:** +1 (11)  
-> **HP:** 13 (3d8)  
-> **Speed:** 30 ft., [[Swimming|Swim]] 30 ft.  
->
-> | | | MOD | SAVE | | | MOD | SAVE | | | MOD | SAVE |
-> |:--|--:|--:|--:|:--|--:|--:|--:|:--|--:|--:|--:|
-> | **Str** | 13 | +1 | +1 | **Dex** | 13 | +1 | +1 | **Con** | 11 | +0 | +0 |
-> | **Int** | 1 | -5 | -5 | **Wis** | 9 | -1 | -1 | **Cha** | 3 | -4 | -4 |
->
-> **Skills:**  
-> **Stealth:** +3  
-> **Senses:** [[Blindsight|Blindsight]] 30 ft.; [[Passive Perception|Passive Perception]] 9  
-> **Languages:** None  
-> **CR:** 1/8 (XP 25; PB +2)  
->
-> #### Traits
->
-> ***Amphibious.*** The crab can breathe air and water.
->
-> #### Actions
->
-> ***Claw.*** *Melee Attack Roll:* +3, reach 5 ft. *Hit:* 4 (1d6 + 1) Bludgeoning damage. If the target is a Medium or smaller creature, it has the [[Grappled|Grappled]] condition (escape DC 11) from one of two claws.
->
-> **Source:** [[D&D 5.5E - Monster Manual.pdf|Monster Manual]]
-
-## Player's Handbook
-
-> [!statblock]
-> ### Giant Crab
->
-> *Medium Beast, Unaligned*
->
-> ![[mm-p358-giant-crab.png|320]]
->
-> **AC:** 15  
-> **Initiative:** +1 (11)  
-> **HP:** 13 (3d8)  
-> **Speed:** 30 ft., Swim 30 ft.  
->
-> | | | MOD | SAVE | | | MOD | SAVE | | | MOD | SAVE |
-> |:--|--:|--:|--:|:--|--:|--:|--:|:--|--:|--:|--:|
-> | **Str** | 13 | +1 | +1 | **Dex** | 13 | +1 | +1 | **Con** | 11 | +0 | +0 |
-> | **Int** | 1 | -5 | -5 | **Wis** | 9 | -1 | -1 | **Cha** | 3 | -4 | -4 |
->
-> **Skills:**  
-> **Stealth:** +3  
-> **Senses:** [[Blindsight|Blindsight]] 30 ft.; [[Passive Perception|Passive Perception]] 9  
-> **Languages:** None  
-> **CR:** 1/8 (XP 25; PB +2)  
->
-> #### Traits
->
-> ***Amphibious.*** The crab can breathe air and water.
->
-> #### Actions
->
-> ***Claw.*** *Melee [[Attack|Attack]] Roll:* +3, reach 5 ft. *Hit:* 4 (1d6 + 1) Bludgeoning damage. If the target is a Medium or smaller creature, it has the [[Grappled|Grappled]] condition (escape DC 11). The crab has two claws, each of which can grapple one target.
->
-> [[Appendix B - Creature Stat Blocks|Appendix B — Creature Stat Blocks]] · [[Giant Crab#Monster Manual|Monster Manual version]]
->
-> **Source:** [[D&D 5.5E - Player's Handbook.pdf#page=353|Player's Handbook]]
+<!-- dnd-compendium:begin creatures-giant-crab/srd-5.2.1 -->
 
 ## SRD 5.2.1
 
-> [!statblock]
-> ### Giant Crab
+> [!player-character]
+> ```dnd-compendium-entry
+> creatures-giant-crab
+> ```
 >
-> *Medium Beast, Unaligned*
->
-> ![[mm-p358-giant-crab.png|320]]
->
-> **AC:** 15  
-> **Initiative:** +1 (11)  
-> **HP:** 13 (3d8)  
-> **Speed:** 30 ft., [[Swimming|Swim]] 30 ft.  
->
-> | | | MOD | SAVE | | | MOD | SAVE | | | MOD | SAVE |
-> |:--|--:|--:|--:|:--|--:|--:|--:|:--|--:|--:|--:|
-> | **Str** | 13 | +1 | +1 | **Dex** | 13 | +1 | +1 | **Con** | 11 | +0 | +0 |
-> | **Int** | 1 | -5 | -5 | **Wis** | 9 | -1 | -1 | **Cha** | 3 | -4 | -4 |
->
-> **Skills:**  
-> **Stealth:** +3  
-> **Senses:** [[Blindsight|Blindsight]] 30 ft.; [[Passive Perception|Passive Perception]] 9  
-> **Languages:** None  
-> **CR:** 1/8 (XP 25; PB +2)  
->
-> #### Traits
->
-> ***Amphibious.*** The crab can breathe air and water.
->
-> #### Actions
->
-> ***Claw.*** *Melee Attack Roll:* +3, reach 5 ft. *Hit:* 4 (1d6 + 1) Bludgeoning damage. If the target is a Medium or smaller creature, it has the [[Grappled|Grappled]] condition (escape DC 11) from one of two claws.
->
-> **Source:** [[SRD_CC_v5.2.1.pdf#page=350|SRD 5.2.1, p. 350]]
+> > [!player-reference]- Imported source reference
+> > ### Giant Crab
+> >
+> > *Creatures · SRD 5.2.1*
+> >
+> > Medium Beast, Unaligned
+> >
+> > **AC:** 15
+> >
+> > **Initiative:** +1 (11)
+> >
+> > **HP:** 13 (3d8)
+> >
+> > **Speed:** 30 ft., Swim 30 ft.
+> >
+> > | Ability | Score | Modifier | Save |
+> > | --- | --- | --- | --- |
+> > | STR | 13 | +1 | +1 |
+> > | DEX | 13 | +1 | +1 |
+> > | CON | 11 | +0 | +0 |
+> > | INT | 1 | −5 | −5 |
+> > | WIS | 9 | −1 | −1 |
+> > | CHA | 3 | −4 | −4 |
+> >
+> > **Skills:** Stealth +3
+> >
+> > **Senses:** Blindsight 30 ft.; Passive Perception 9
+> >
+> > **Languages:** None
+> >
+> > **CR:** 1/8 (XP 25; PB +2)
+> >
+> > #### Traits
+> >
+> > #### Amphibious
+> >
+> > The crab can breathe air and water.
+> >
+> > #### Actions
+> >
+> > #### Claw
+> >
+> > Melee Attack Roll: +3, reach 5 ft. Hit: 4 (1d6 + 1) Bludgeoning damage. If the target is a Medium or smaller creature, it has the Grappled condition (escape DC 11) from one of two claws.
+> >
+> > > [!player-reference]- Source reference
+> > > [System Reference Document 5.2.1, p. 350](https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf#page=350)
+> > >
+> > > This work includes material from the System Reference Document 5.2.1 ("SRD 5.2.1") by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.
 
-## Source References
-
-- [[Appendix B - Creature Stat Blocks|Player's Handbook — Appendix B - Creature Stat Blocks]]
+<!-- dnd-compendium:end creatures-giant-crab/srd-5.2.1 -->

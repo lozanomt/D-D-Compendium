@@ -1,90 +1,74 @@
 ---
-tags:
-  - creature
-cssclasses:
-  - "dnd-book"
-  - "dnd-mm"
-entity_id: 02663d2a-a3da-527d-a631-4a2fee54cb4f
-entity_type: creature
-source_ids: ["mm-2025", "srd-5.2.1"]
-srd_5_2_1_pages: [311]
-source_versions: ["Monster Manual", "SRD 5.2.1"]
+compendium-id: creatures-nightmare
+kind: "Creatures"
 ---
 
 # Nightmare
 
-## Monster Manual
-
-> [!statblock]
-> ### Nightmare
->
-> *Large Fiend, Neutral Evil*
->
-> ![[mm-p228-nightmare.png|320]]
->
-> **AC:** 13  
-> **Initiative:** +2 (12)  
-> **HP:** 68 (8d10 + 24)  
-> **Speed:** 60 ft., [[Flying|Fly]] 90 ft. (hover)  
->
-> | | | MOD | SAVE | | | MOD | SAVE | | | MOD | SAVE |
-> |:--|--:|--:|--:|:--|--:|--:|--:|:--|--:|--:|--:|
-> | **Str** | 18 | +4 | +4 | **Dex** | 15 | +2 | +2 | **Con** | 16 | +3 | +3 |
-> | **Int** | 10 | +0 | +0 | **Wis** | 13 | +1 | +1 | **Cha** | 15 | +2 | +2 |
->
-> **Immunities:** Fire  
-> **Senses:** [[Passive Perception|Passive Perception]] 11  
-> **Languages:** Understands Abyssal, Common, and Infernal but can't speak  
-> **CR:** 3 (XP 700; PB +2)  
->
-> #### Traits
->
-> ***Confer Fire Resistance.*** The nightmare can grant Resistance to Fire damage to a rider while it is on the nightmare.
->
-> ***Illumination.*** The nightmare sheds Bright Light in a 10 foot radius and Dim Light for an additional 10 feet.
->
-> #### Actions
->
-> ***Hooves.*** *Melee Attack Roll:* +6, reach 5 ft. *Hit:* 13 (2d8 + 4) Bludgeoning damage plus 10 (3d6) Fire damage.
->
-> ***Ethereal Stride.*** The nightmare and up to three willing creatures within 5 feet of it teleport to [[The Ethereal Plane|The Ethereal Plane]] from the Material Plane or vice versa.
->
-> **Source:** [[D&D 5.5E - Monster Manual.pdf|Monster Manual]]
+<!-- dnd-compendium:begin creatures-nightmare/srd-5.2.1 -->
 
 ## SRD 5.2.1
 
-> [!statblock]
-> ### Nightmare
+> [!player-character]
+> ```dnd-compendium-entry
+> creatures-nightmare
+> ```
 >
-> *Large Fiend, Neutral Evil*
->
-> ![[mm-p228-nightmare.png|320]]
->
-> **AC:** 13  
-> **Initiative:** +2 (12)  
-> **HP:** 68 (8d10 + 24)  
-> **Speed:** 60 ft., [[Flying|Fly]] 90 ft. (hover)  
->
-> | | | MOD | SAVE | | | MOD | SAVE | | | MOD | SAVE |
-> |:--|--:|--:|--:|:--|--:|--:|--:|:--|--:|--:|--:|
-> | **Str** | 18 | +4 | +4 | **Dex** | 15 | +2 | +2 | **Con** | 16 | +3 | +3 |
-> | **Int** | 10 | +0 | +0 | **Wis** | 13 | +1 | +1 | **Cha** | 15 | +2 | +2 |
->
-> **Immunities:** Fire  
-> **Senses:** [[Passive Perception|Passive Perception]] 11  
-> **Languages:** Understands Abyssal, Common, and Infernal but can't speak  
-> **CR:** 3 (XP 700; PB +2)  
->
-> #### Traits
->
-> ***Confer Fire Resistance.*** The nightmare can grant Resistance to Fire damage to a rider while it is on the nightmare.
->
-> ***Illumination.*** The nightmare sheds Bright Light in a 10 foot radius and Dim Light for an additional 10 feet.
->
-> #### Actions
->
-> ***Hooves.*** *Melee Attack Roll:* +6, reach 5 ft. *Hit:* 13 (2d8 + 4) Bludgeoning damage plus 10 (3d6) Fire damage.
->
-> ***Ethereal Stride.*** The nightmare and up to three willing creatures within 5 feet of it teleport to [[The Ethereal Plane|The Ethereal Plane]] from the Material Plane or vice versa.
->
-> **Source:** [[SRD_CC_v5.2.1.pdf#page=311|SRD 5.2.1, p. 311]]
+> > [!player-reference]- Imported source reference
+> > ### Nightmare
+> >
+> > *Creatures · SRD 5.2.1*
+> >
+> > Large Fiend, Neutral Evil
+> >
+> > **AC:** 13
+> >
+> > **Initiative:** +2 (12)
+> >
+> > **HP:** 68 (8d10 + 24)
+> >
+> > **Speed:** 60 ft., Fly 90 ft. (hover)
+> >
+> > | Ability | Score | Modifier | Save |
+> > | --- | --- | --- | --- |
+> > | STR | 18 | +4 | +4 |
+> > | DEX | 15 | +2 | +2 |
+> > | CON | 16 | +3 | +3 |
+> > | INT | 10 | +0 | +0 |
+> > | WIS | 13 | +1 | +1 |
+> > | CHA | 15 | +2 | +2 |
+> >
+> > **Immunities:** Fire
+> >
+> > **Senses:** Passive Perception 11
+> >
+> > **Languages:** Understands Abyssal, Common, and Infernal but can’t speak
+> >
+> > **CR:** 3 (XP 700; PB +2)
+> >
+> > #### Traits
+> >
+> > #### Confer Fire Resistance
+> >
+> > The nightmare can grant Resistance to Fire damage to a rider while it is on the nightmare.
+> >
+> > #### Illumination
+> >
+> > The nightmare sheds Bright Light in a 10foot radius and Dim Light for an additional 10 feet.
+> >
+> > #### Actions
+> >
+> > #### Hooves
+> >
+> > Melee Attack Roll: +6, reach 5 ft. Hit: 13 (2d8 + 4) Bludgeoning damage plus 10 (3d6) Fire damage.
+> >
+> > #### Ethereal Stride
+> >
+> > The nightmare and up to three willing creatures within 5 feet of it teleport to the Ethereal Plane from the Material Plane or vice versa.
+> >
+> > > [!player-reference]- Source reference
+> > > [System Reference Document 5.2.1, p. 311](https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf#page=311)
+> > >
+> > > This work includes material from the System Reference Document 5.2.1 ("SRD 5.2.1") by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.
+
+<!-- dnd-compendium:end creatures-nightmare/srd-5.2.1 -->

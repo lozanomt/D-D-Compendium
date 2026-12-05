@@ -1,80 +1,64 @@
 ---
-tags:
-  - creature
-cssclasses:
-  - "dnd-book"
-  - "dnd-mm"
-entity_id: cf4adc08-0dd7-51cf-b083-81de0189e1fd
-entity_type: creature
-source_ids: ["mm-2025", "srd-5.2.1"]
-srd_5_2_1_pages: [358]
-source_versions: ["Monster Manual", "SRD 5.2.1"]
+compendium-id: creatures-piranha
+kind: "Creatures"
 ---
 
 # Piranha
 
-## Monster Manual
-
-> [!statblock]
-> ### Piranha
->
-> *Tiny Beast, Unaligned*
->
-> ![[Placeholder.png|320]]
->
-> **AC:** 13  
-> **Initiative:** +3 (13)  
-> **HP:** 1 (1d4 - 1)  
-> **Speed:** 5 ft., [[Swimming|Swim]] 40 ft.  
->
-> | | | MOD | SAVE | | | MOD | SAVE | | | MOD | SAVE |
-> |:--|--:|--:|--:|:--|--:|--:|--:|:--|--:|--:|--:|
-> | **Str** | 2 | -4 | -4 | **Dex** | 16 | +3 | +3 | **Con** | 9 | -1 | -1 |
-> | **Int** | 1 | -5 | -5 | **Wis** | 7 | -2 | -2 | **Cha** | 2 | -4 | -4 |
->
-> **Senses:** [[Compendium/Rules/Senses/Darkvision|Darkvision]] 60 ft.; [[Passive Perception|Passive Perception]] 8  
-> **Languages:** None  
-> **CR:** 0 (XP 10; PB +2)  
->
-> #### Traits
->
-> ***Water Breathing.*** The piranha can breathe only underwater.
->
-> #### Actions
->
-> ***Bite.*** *Melee Attack Roll:* +5 (with Advantage if the target doesn't have all its Hit Points), reach 5 ft. *Hit:* 1 Piercing damage.
->
-> **Source:** [[D&D 5.5E - Monster Manual.pdf|Monster Manual]]
+<!-- dnd-compendium:begin creatures-piranha/srd-5.2.1 -->
 
 ## SRD 5.2.1
 
-> [!statblock]
-> ### Piranha
+> [!player-character]
+> ```dnd-compendium-entry
+> creatures-piranha
+> ```
 >
-> *Tiny Beast, Unaligned*
->
-> ![[Placeholder.png|320]]
->
-> **AC:** 13  
-> **Initiative:** +3 (13)  
-> **HP:** 1 (1d4 - 1)  
-> **Speed:** 5 ft., [[Swimming|Swim]] 40 ft.  
->
-> | | | MOD | SAVE | | | MOD | SAVE | | | MOD | SAVE |
-> |:--|--:|--:|--:|:--|--:|--:|--:|:--|--:|--:|--:|
-> | **Str** | 2 | -4 | -4 | **Dex** | 16 | +3 | +3 | **Con** | 9 | -1 | -1 |
-> | **Int** | 1 | -5 | -5 | **Wis** | 7 | -2 | -2 | **Cha** | 2 | -4 | -4 |
->
-> **Senses:** [[Compendium/Rules/Senses/Darkvision|Darkvision]] 60 ft.; [[Passive Perception|Passive Perception]] 8  
-> **Languages:** None  
-> **CR:** 0 (XP 10; PB +2)  
->
-> #### Traits
->
-> ***Water Breathing.*** The piranha can breathe only underwater.
->
-> #### Actions
->
-> ***Bite.*** *Melee Attack Roll:* +5 (with Advantage if the target doesn't have all its Hit Points), reach 5 ft. *Hit:* 1 Piercing damage.
->
-> **Source:** [[SRD_CC_v5.2.1.pdf#page=358|SRD 5.2.1, p. 358]]
+> > [!player-reference]- Imported source reference
+> > ### Piranha
+> >
+> > *Creatures · SRD 5.2.1*
+> >
+> > Tiny Beast, Unaligned
+> >
+> > **AC:** 13
+> >
+> > **Initiative:** +3 (13)
+> >
+> > **HP:** 1 (1d4 − 1)
+> >
+> > **Speed:** 5 ft., Swim 40 ft.
+> >
+> > | Ability | Score | Modifier | Save |
+> > | --- | --- | --- | --- |
+> > | STR | 2 | −4 | −4 |
+> > | DEX | 16 | +3 | +3 |
+> > | CON | 9 | −1 | −1 |
+> > | INT | 1 | −5 | −5 |
+> > | WIS | 7 | −2 | −2 |
+> > | CHA | 2 | −4 | −4 |
+> >
+> > **Senses:** Darkvision 60 ft.; Passive Perception 8
+> >
+> > **Languages:** None
+> >
+> > **CR:** 0 (XP 10; PB +2)
+> >
+> > #### Traits
+> >
+> > #### Water Breathing
+> >
+> > The piranha can breathe only underwater.
+> >
+> > #### Actions
+> >
+> > #### Bite
+> >
+> > Melee Attack Roll: +5 (with Advantage if the target doesn’t have all its Hit Points), reach 5 ft. Hit: 1 Piercing damage.
+> >
+> > > [!player-reference]- Source reference
+> > > [System Reference Document 5.2.1, p. 358](https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf#page=358)
+> > >
+> > > This work includes material from the System Reference Document 5.2.1 ("SRD 5.2.1") by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.
+
+<!-- dnd-compendium:end creatures-piranha/srd-5.2.1 -->

@@ -1,0 +1,32 @@
+.dnd-book:not(
+    :has([data-callout="player-character"], [data-callout="player character"])
+  )
+  .callout:is(
+    [data-callout="spell"],
+    [data-callout="item"],
+    [data-callout="feat"],
+    [data-callout="class"],
+    [data-callout="species"],
+    [data-callout="background"],
+    [data-callout="rule"],
+    [data-callout="lore"],
+    [data-callout="table"]
+  ) {
+  box-sizing: border-box;
+  max-width: 100%;
+  min-width: 0;
+  color: var(--dnd-ink, var(--text-normal));
+  background: var(--dnd-card, var(--background-secondary));
+  border: 1px solid var(--dnd-rule, var(--background-modifier-border));
+  overflow-wrap: anywhere;
+  & > .callout-title {
+    color: var(--dnd-heading, var(--text-accent));
+  }
+  & > .callout-content {
+    overflow-x: auto;
+  }
+  & img {
+    max-width: 100%;
+    height: auto;
+  }
+}

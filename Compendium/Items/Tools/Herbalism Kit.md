@@ -1,44 +1,35 @@
 ---
-tags:
-  - equipment
-cssclasses:
-  - "dnd-book"
-  - "dnd-phb"
-entity_id: a8a8b5b0-5ea2-5b04-9ed3-d2ed839aec52
-entity_type: item
-source_ids: ["phb-2024", "srd-5.2.1"]
-srd_5_2_1_pages: [94]
-source_versions: ["Player's Handbook", "SRD 5.2.1"]
+compendium-id: tools-herbalism-kit
+kind: "Tools"
 ---
 
 # Herbalism Kit
 
-## Player's Handbook
-
-> [!info]
-> ### Herbalism Kit [[Herbalism Kit|(5 GP)]]
->
-> ![[Placeholder.png|320]]
->
-> **Ability:** Intelligence **Weight:** 3 lb.
-> [[Utilize|Utilize]]: Identify a plant (DC 10)
-> **Craft:** [[Antitoxin|Antitoxin]], [[Candle|Candle]], [[Healer's Kit|Healer's Kit]], *[[Potion of Healing|Potion of Healing]]*
->
-> **Source:** [[D&D 5.5E - Player's Handbook.pdf|Player's Handbook]]
+<!-- dnd-compendium:begin tools-herbalism-kit/srd-5.2.1 -->
 
 ## SRD 5.2.1
 
-> [!info]
-> ### Herbalism Kit
+> [!player-character]
+> ```dnd-compendium-entry
+> tools-herbalism-kit
+> ```
 >
-> ![[Placeholder.png|320]]
->
-> Ability: Intelligence Weight: 3 lb.
->
-> [[Utilize|Utilize]]: [[Identify|Identify]] a plant (DC 10) Craft: Antitoxin, Candle, Healer's Kit, Potion of [[Healing|Healing]]
->
-> **Source:** [[SRD_CC_v5.2.1.pdf#page=94|SRD 5.2.1, p. 94]]
+> > [!player-reference]- Imported source reference
+> > ### Herbalism Kit
+> >
+> > *Tools · SRD 5.2.1*
+> >
+> > **Cost:** 5 GP
+> >
+> > **Ability:** Intelligence Weight: 3 lb.
+> >
+> > **Utilize:** Identify a plant (DC 10)
+> >
+> > **Craft:** Antitoxin, Candle, Healer’s Kit, Potion of Healing
+> >
+> > > [!player-reference]- Source reference
+> > > [System Reference Document 5.2.1, p. 94](https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf#page=94)
+> > >
+> > > This work includes material from the System Reference Document 5.2.1 ("SRD 5.2.1") by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.
 
-## Source References
-
-- [[Chapter 6 - Equipment|Player's Handbook — Chapter 6 - Equipment]]
+<!-- dnd-compendium:end tools-herbalism-kit/srd-5.2.1 -->

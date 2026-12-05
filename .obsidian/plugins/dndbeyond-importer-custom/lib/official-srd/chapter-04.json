@@ -1,0 +1,142 @@
+[
+ {
+  "id": "backgrounds-acolyte",
+  "name": "Acolyte",
+  "folder": "Character Options/Backgrounds",
+  "chapter": 3,
+  "legacyHash": "2f1ec2bd4f2ef9de01369c9d3b853970c6977fe4d9e6eabf9865e1b3780e7e5b",
+  "body": "**Ability Scores:** Intelligence, Wisdom, Charisma\n\n**Feat:** Magic Initiate (Cleric) (see “Feats”)\n\n**Skill Proficiencies:** Insight and Religion\n\n**Tool Proficiency:** Calligrapher’s Supplies\n\n**Equipment:** Choose A or B: (A) Calligrapher’s Supplies, Book (prayers), Holy Symbol, Parchment (10 sheets), Robe, 8 GP; or (B) 50 GP",
+  "first": 83,
+  "last": 83
+ },
+ {
+  "id": "backgrounds-criminal",
+  "name": "Criminal",
+  "folder": "Character Options/Backgrounds",
+  "chapter": 3,
+  "legacyHash": "b5b5bb5c0f88f04dcac946781789d5e74c2a82b6c788325d0fb118ed721fa499",
+  "body": "**Ability Scores:** Dexterity, Constitution, Intelligence\n\n**Feat:** Alert (see “Feats”)\n\n**Skill Proficiencies:** Sleight of Hand and Stealth\n\n**Tool Proficiency:** Thieves’ Tools\n\n**Equipment:** Choose A or B: (A) 2 Daggers, Thieves’ Tools, Crowbar, 2 Pouches, Traveler’s Clothes, 16 GP; or (B) 50 GP",
+  "first": 83,
+  "last": 83
+ },
+ {
+  "id": "backgrounds-sage",
+  "name": "Sage",
+  "folder": "Character Options/Backgrounds",
+  "chapter": 3,
+  "legacyHash": "da137705868a2e53893c879be3e81fed2f2353fbb6599d049cba41c19e27da10",
+  "body": "**Ability Scores:** Constitution, Intelligence, Wisdom\n\n**Feat:** Magic Initiate (Wizard) (see “Feats”)\n\n**Skill Proficiencies:** Arcana and History\n\n**Tool Proficiency:** Calligrapher’s Supplies\n\n**Equipment:** Choose A or B: (A) Quarterstaff, Calligrapher’s Supplies, Book (history), Parchment (8 sheets), Robe, 8 GP; or (B) 50 GP",
+  "first": 83,
+  "last": 83
+ },
+ {
+  "id": "backgrounds-soldier",
+  "name": "Soldier",
+  "folder": "Character Options/Backgrounds",
+  "chapter": 3,
+  "legacyHash": "030f1d2860e7f7327c6e99586ef64d204d137c3e5d9c8e3cfee91a67c9fb5e7c",
+  "body": "**Ability Scores:** Strength, Dexterity, Constitution\n\n**Feat:** Savage Attacker (see “Feats”)\n\n**Skill Proficiencies:** Athletics and Intimidation\n\n**Tool Proficiency:** Choose one kind of Gaming Set (see “Equipment”)\n\n**Equipment:** Choose A or B: (A) Spear, Shortbow, 20 Arrows, Gaming Set (same as above), Healer’s Kit, Quiver, Traveler’s Clothes, 14 GP; or (B) 50 GP",
+  "first": 83,
+  "last": 83
+ },
+ {
+  "id": "species-dragonborn",
+  "name": "Dragonborn",
+  "folder": "Character Options/Species",
+  "chapter": 3,
+  "legacyHash": "26dc4ee1838af4f1d90e23590c0585f7e2cb48f15abf1a1d311870723843a23a",
+  "body": "**Creature Type:** Humanoid\n\n**Size:** Medium (about 5–7 feet tall)\n\n**Speed:** 30 feet\n\nAs a Dragonborn, you have these special traits.\n\nDraconic Ancestry. Your lineage stems from a dragon progenitor. Choose the kind of dragon from the Draconic Ancestors table. Your choice affects your Breath Weapon and Damage Resistance traits as well as your appearance.\n\n#### Draconic Ancestors\n\n| Dragon | Damage Type | Dragon | Damage Type |\n| --- | --- | --- | --- |\n| Black | Acid | Gold | Fire |\n| Blue | Lightning | Green | Poison |\n| Brass | Fire | Red | Fire |\n| Bronze | Lightning | Silver | Cold |\n| Copper | Acid | White | Cold |\n\nBreath Weapon. When you take the Attack action on your turn, you can replace one of your attacks with an exhalation of magical energy in either a 15-foot Cone or a 30-foot Line that is 5 feet wide (choose the shape each time). Each creature in that area must make a Dexterity saving throw (DC 8 plus your Constitution modifier and Proficiency Bonus). On a failed save, a creature takes 1d10 damage of the type determined by your Draconic Ancestry trait. On a successful save, a creature takes half as much damage. This damage increases by 1d10 when you reach character levels 5 (2d10), 11 (3d10), and 17 (4d10).\n\nYou can use this Breath Weapon a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest.\n\nDamage Resistance. You have Resistance to the damage type determined by your Draconic Ancestry trait. Darkvision. You have Darkvision with a range of 60 feet.\n\nDraconic Flight. When you reach character level 5, you can channel draconic magic to give yourself temporary flight. As a Bonus Action, you sprout spectral wings on your back that last for 10 minutes or until you retract the wings (no action required) or have the Incapacitated condition. During that time, you have a Fly Speed equal to your Speed. Your wings appear to be made of the same energy as your Breath Weapon. Once you use this trait, you can’t use it again until you finish a Long Rest.",
+  "first": 84,
+  "last": 84
+ },
+ {
+  "id": "species-dwarf",
+  "name": "Dwarf",
+  "folder": "Character Options/Species",
+  "chapter": 3,
+  "legacyHash": "1b83f1733aec3fbcd92ea44919b66a8f40da24c467c21597847f2257bbb78227",
+  "body": "**Creature Type:** Humanoid\n\n**Size:** Medium (about 4–5 feet tall)\n\n**Speed:** 30 feet\n\nAs a Dwarf, you have these special traits.\n\nDarkvision. You have Darkvision with a range of 120 feet.\n\nDwarven Resilience. You have Resistance to Poison damage. You also have Advantage on saving throws you make to avoid or end the Poisoned condition.\n\nDwarven Toughness. Your Hit Point maximum increases by 1, and it increases by 1 again whenever you gain a level.\n\nStonecunning. As a Bonus Action, you gain Tremorsense with a range of 60 feet for 10 minutes. You must be on a stone surface or touching a stone surface to use this Tremorsense. The stone can be natural or worked.\n\nYou can use this Bonus Action a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest.",
+  "first": 84,
+  "last": 84
+ },
+ {
+  "id": "species-elf",
+  "name": "Elf",
+  "folder": "Character Options/Species",
+  "chapter": 3,
+  "legacyHash": "5d81948d19a39ef6edae9089b153e4781b710ebc961498426dc3d7e33b08c3f4",
+  "body": "**Creature Type:** Humanoid\n\n**Size:** Medium (about 5–6 feet tall)\n\n**Speed:** 30 feet\n\nAs an Elf, you have these special traits.\n\nDarkvision. You have Darkvision with a range of 60 feet.\n\nElven Lineage. You are part of a lineage that grants you supernatural abilities. Choose a lineage from the Elven Lineages table. You gain the level 1 benefit of that lineage.\n\nWhen you reach character levels 3 and 5, you learn a higher-level spell, as shown on the table. You always have that spell prepared. You can cast it once without a spell slot, and you regain the ability to cast it in that way when you finish a Long Rest. You can also cast the spell using any spell slots you have of the appropriate level.\n\n#### Elven Lineages\n\n| Lineage | Level 1 | Level 3 | Level 5 |\n| --- | --- | --- | --- |\n| Drow | The range of your Darkvision increases to 120 feet. You also know the Dancing Lights cantrip. | Faerie Fire | Darkness |\n| High Elf | You know the Prestidigitation cantrip. Whenever you finish a Long Rest, you can replace that cantrip with a different cantrip from the Wizard spell list. | Detect Magic | Misty Step |\n| Wood Elf | Your Speed increases to 35 feet. You also know the Druidcraft cantrip. | Longstrider | Pass without Trace |\n\nIntelligence, Wisdom, or Charisma is your spellcasting ability for the spells you cast with this trait (choose the ability when you select the lineage).\n\nFey Ancestry. You have Advantage on saving throws you make to avoid or end the Charmed condition.\n\nKeen Senses. You have proficiency in the Insight, Perception, or Survival skill.\n\nTrance. You don’t need to sleep, and magic can’t put you to sleep. You can finish a Long Rest in 4 hours if you spend those hours in a trancelike meditation, during which you retain consciousness.",
+  "first": 84,
+  "last": 85
+ },
+ {
+  "id": "species-gnome",
+  "name": "Gnome",
+  "folder": "Character Options/Species",
+  "chapter": 3,
+  "legacyHash": "79cc8119ea7c7e063822f0add930f2b4b2f35ea557821df99892dd57e5f9ec9c",
+  "body": "**Creature Type:** Humanoid\n\n**Size:** Small (about 3–4 feet tall)\n\n**Speed:** 30 feet\n\nAs a Gnome, you have these special traits.\n\nDarkvision. You have Darkvision with a range of 60 feet.\n\nGnomish Cunning. You have Advantage on Intelligence, Wisdom, and Charisma saving throws.\n\nGnomish Lineage. You are part of a lineage that grants you supernatural abilities. Choose one of the following options; whichever one you choose, Intelligence, Wisdom, or Charisma is your spellcasting ability for the spells you cast with this trait (choose the ability when you select the lineage):\n\nForest Gnome. You know the Minor Illusion cantrip.\n\nYou also always have the Speak with Animals spell prepared. You can cast it without a spell slot a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest. You can also use any spell slots you have to cast the spell. Rock Gnome. You know the Mending and Prestidigitation cantrips. In addition, you can spend 10 minutes casting Prestidigitation to create a Tiny clockwork device (AC 5, 1 HP), such as a toy, fire starter, or music box. When you create the device, you determine its function by choosing one effect from Prestidigitation; the device produces that effect whenever you or another creature takes a Bonus Action to activate it with a touch. If the chosen effect has options within it, you choose one of those options for the device when you create it. For example, if you choose the spell’s ignite-extin-guish effect, you determine whether the device ignites or extinguishes fire; the device doesn’t do both. You can have three such devices in existence at a time, and each falls apart 8 hours after its creation or when you dismantle it with a touch as a Utilize action.",
+  "first": 85,
+  "last": 85
+ },
+ {
+  "id": "species-goliath",
+  "name": "Goliath",
+  "folder": "Character Options/Species",
+  "chapter": 3,
+  "legacyHash": "02b0841f003997a14c2a3e823829a687e2488f9f8308cbfccbc3aea46ab001eb",
+  "body": "**Creature Type:** Humanoid\n\n**Size:** Medium (about 7–8 feet tall)\n\n**Speed:** 35 feet\n\nAs a Goliath, you have these special traits.\n\nGiant Ancestry. You are descended from Giants. Choose one of the following benefits—a supernatural boon from your ancestry; you can use the chosen benefit a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest:\n\nCloud’s Jaunt (Cloud Giant). As a Bonus Action, you magically teleport up to 30 feet to an unoccupied space you can see. Fire’s Burn (Fire Giant). When you hit a target with an attack roll and deal damage to it, you can also deal 1d10 Fire damage to that target. Frost’s Chill (Frost Giant). When you hit a target with an attack roll and deal damage to it, you can also deal 1d6 Cold damage to that target and reduce its Speed by 10 feet until the start of your next turn. Hill’s Tumble (Hill Giant). When you hit a Large or smaller creature with an attack roll and deal damage to it, you can give that target the Prone condition. Stone’s Endurance (Stone Giant). When you take damage, you can take a Reaction to roll 1d12. Add your Constitution modifier to the number rolled and reduce the damage by that total. Storm’s Thunder (Storm Giant). When you take damage from a creature within 60 feet of you, you can take a Reaction to deal 1d8 Thunder damage to that creature.\n\nLarge Form. Starting at character level 5, you can change your size to Large as a Bonus Action if you’re in a big enough space. This transformation lasts for 10 minutes or until you end it (no action required). For that duration, you have Advantage on Strength checks, and your Speed increases by 10 feet. Once you use this trait, you can’t use it again until you finish a Long Rest.\n\nPowerful Build. You have Advantage on any ability check you make to end the Grappled condition. You also count as one size larger when determining your carrying capacity.",
+  "first": 85,
+  "last": 86
+ },
+ {
+  "id": "species-halfling",
+  "name": "Halfling",
+  "folder": "Character Options/Species",
+  "chapter": 3,
+  "legacyHash": "e04dd6f29329ab644162387aeaf04ef9eea775cc97bb1b672a5ac5eb34e253be",
+  "body": "**Creature Type:** Humanoid\n\n**Size:** Small (about 2–3 feet tall)\n\n**Speed:** 30 feet\n\nAs a Halfling, you have these special traits.\n\nBrave. You have Advantage on saving throws you make to avoid or end the Frightened condition.\n\nHalfling Nimbleness. You can move through the space of any creature that is a size larger than you, but you can’t stop in the same space.\n\nLuck. When you roll a 1 on the d20 of a D20 Test, you can reroll the die, and you must use the new roll.\n\nNaturally Stealthy. You can take the Hide action even when you are obscured only by a creature that is at least one size larger than you.",
+  "first": 86,
+  "last": 86
+ },
+ {
+  "id": "species-human",
+  "name": "Human",
+  "folder": "Character Options/Species",
+  "chapter": 3,
+  "legacyHash": "e5a5f79eebf06f679c88b2a833cb761e06caa646a03c4c8696a61b5433f6c0c6",
+  "body": "**Creature Type:** Humanoid\n\n**Size:** Medium (about 4–7 feet tall) or Small (about 2–4 feet tall), chosen when you select this species\n\n**Speed:** 30 feet\n\nAs a Human, you have these special traits.\n\nResourceful. You gain Heroic Inspiration whenever you finish a Long Rest.\n\nSkillful. You gain proficiency in one skill of your choice.\n\nVersatile. You gain an Origin feat of your choice (see “Feats”). Skilled is recommended.",
+  "first": 86,
+  "last": 86
+ },
+ {
+  "id": "species-orc",
+  "name": "Orc",
+  "folder": "Character Options/Species",
+  "chapter": 3,
+  "legacyHash": "6e064f1e4fcf968c971103cbe177cddb320b938fda8bfff789621349b270c433",
+  "body": "**Creature Type:** Humanoid\n\n**Size:** Medium (about 6–7 feet tall)\n\n**Speed:** 30 feet\n\nAs an Orc, you have these special traits.\n\nAdrenaline Rush. You can take the Dash action as a Bonus Action. When you do so, you gain a number of Temporary Hit Points equal to your Proficiency Bonus.\n\nYou can use this trait a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Short or Long Rest.\n\nDarkvision. You have Darkvision with a range of 120 feet.\n\nRelentless Endurance. When you are reduced to 0 Hit Points but not killed outright, you can drop to 1 Hit Point instead. Once you use this trait, you can’t do so again until you finish a Long Rest.",
+  "first": 86,
+  "last": 86
+ },
+ {
+  "id": "species-tiefling",
+  "name": "Tiefling",
+  "folder": "Character Options/Species",
+  "chapter": 3,
+  "legacyHash": "e4d57a60472823d698e2fde39268102982283c3d88a82079ce74031dadb98e46",
+  "body": "**Creature Type:** Humanoid\n\n**Size:** Medium (about 4–7 feet tall) or Small (about 3–4 feet tall), chosen when you select this species\n\n**Speed:** 30 feet\n\nAs a Tiefling, you have the following special traits.\n\nDarkvision. You have Darkvision with a range of 60 feet.\n\nFiendish Legacy. You are the recipient of a legacy that grants you supernatural abilities. Choose a legacy from the Fiendish Legacies table. You gain the level 1 benefit of the chosen legacy.\n\nWhen you reach character levels 3 and 5, you learn a higher-level spell, as shown on the table. You always have that spell prepared. You can cast it once without a spell slot, and you regain the ability to cast it in that way when you finish a Long Rest. You can also cast the spell using any spell slots you have of the appropriate level.\n\nIntelligence, Wisdom, or Charisma is your spellcasting ability for the spells you cast with this trait (choose the ability when you select the legacy).\n\nOtherworldly Presence. You know the Thaumaturgy cantrip. When you cast it with this trait, the spell uses the same spellcasting ability you use for your Fiendish Legacy trait.\n\n#### Fiendish Legacies\n\n| Legacy | Level 1 | Level 3 | Level 5 |\n| --- | --- | --- | --- |\n| Abyssal | You have Resistance to Poison damage. You also know the Poison Spray cantrip. | Ray of Sickness | Hold Person |\n| Chthonic | You have Resistance to Necrotic damage. You also know the Chill Touch cantrip. | False Life | Ray of Enfeeblement |\n| Infernal | You have Resistance to Fire damage. You also know the Fire Bolt cantrip. | Hellish Rebuke | Darkness |",
+  "first": 86,
+  "last": 86
+ },
+ {
+  "id": "rules-character-origins-overview",
+  "name": "Character Origins Overview",
+  "folder": "Rules",
+  "chapter": 3,
+  "legacyHash": "2a42654f0983bc8aa1808bf1808024214c1d6cb74c0f1525bbe694010313b61a",
+  "body": "### Character Origins\n\n### Character Backgrounds\n\nYour character’s background is a collection of characteristics that represent the place and occupation that were most formative before your character embarked on a life of adventure.\n\n### Parts of a Background\n\nA background includes the following parts.\n\n### Ability Scores\n\nA background lists three of your character’s ability scores. Increase one by 2 and another one by 1, or increase all three by 1. None of these increases can raise a score above 20.\n\n### Feat\n\nA background gives your character a specified Origin feat (described in “Feats”).\n\n### Skill Proficiencies\n\nA background gives your character proficiency in two specified skills.\n\n### Tool Proficiency\n\nEach background gives a character proficiency with one tool—either a specific tool or one chosen from the Artisan’s Tools category. Tools are detailed in “Equipment.”\n\n### Equipment\n\nEach background offers a choice between a package of equipment and 50 GP.\n\n### Background Descriptions\n\n### Character Species\n\nWhen you choose your character’s species, you determine whether your character is a human or a member of a fantastical species, such as dragonborn or gnome.\n\nThe peoples of the multiverse hail from different worlds and include many kinds of sapient life forms. A player character’s species is the set of game traits that an adventurer gains from being one of those life forms.\n\nSome species can trace their origin to a single world, plane of existence, or god, while other species first appeared in multiple realms at once. Whatever a species’ genesis, its members have spread across the multiverse and contribute to many different cultures.\n\nMembers of most species live for about 80 years, with exceptions noted in the text about the species in “Character Origins.” Regardless of life span, members of all species reach physical maturity at about the same age. Your character can be any age that isn’t beyond their species’ normal life span.\n\n### Parts of a Species\n\nA species includes the following parts.\n\n### Creature Type\n\nA character’s species determines the character’s creature type, which is described in “Rules Glossary.” Every species in “Character Origins” is Humanoid; playable non-Humanoid species appear in other books.\n\n### Size\n\nYour character’s species determines the character’s size. Individuals within a species cover a wide range of heights, and some species include such diversity of size that you can choose whether your character is Small or Medium.\n\n### Speed\n\nYour character’s species determines the character’s Speed.\n\n### Special Traits\n\nEach species gives a character special traits— unique characteristics based on the species’ physiology or magical nature. When you choose a species, your character gets all the special traits listed for it. Some traits involve making a choice from a handful of options.\n\n### Species Descriptions",
+  "first": 83,
+  "last": 84
+ }
+]

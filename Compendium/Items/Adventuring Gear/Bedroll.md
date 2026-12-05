@@ -1,44 +1,33 @@
 ---
-tags:
-  - equipment
-cssclasses:
-  - "dnd-book"
-  - "dnd-phb"
-entity_id: 9ee4f316-46fe-54e4-aa3a-e348bf605352
-entity_type: item
-source_ids: ["phb-2024", "srd-5.2.1"]
-srd_5_2_1_pages: [96]
-source_versions: ["Player's Handbook", "SRD 5.2.1"]
+compendium-id: adventuring-gear-bedroll
+kind: "Adventuring Gear"
 ---
 
 # Bedroll
 
-## Player's Handbook
-
-> [!info]
-> ### Bedroll [[Bedroll|(1 GP)]]
->
-> ![[Placeholder.png|320]]
->
-> A Bedroll sleeps one Small or Medium creature. While in a Bedroll, you automatically succeed on saving throws against [[Extreme Cold|extreme cold]].
->
-> **Weight:** 7 lb.  
->
-> **Source:** [[D&D 5.5E - Player's Handbook.pdf|Player's Handbook]]
+<!-- dnd-compendium:begin adventuring-gear-bedroll/srd-5.2.1 -->
 
 ## SRD 5.2.1
 
-> [!info]
-> ### Bedroll
+> [!player-character]
+> ```dnd-compendium-entry
+> adventuring-gear-bedroll
+> ```
 >
-> ![[Placeholder.png|320]]
->
-> A Bedroll sleeps one Small or Medium creature.
->
-> While in a Bedroll, you automatically succeed on saving throws against extreme cold (see "Gameplay Toolbox").
->
-> **Source:** [[SRD_CC_v5.2.1.pdf#page=96|SRD 5.2.1, p. 96]]
+> > [!player-reference]- Imported source reference
+> > ### Bedroll
+> >
+> > *Adventuring Gear · SRD 5.2.1*
+> >
+> > **Weight:** 7 lb.
+> >
+> > **Cost:** 1 GP
+> >
+> > A Bedroll sleeps one Small or Medium creature. While in a Bedroll, you automatically succeed on saving throws against extreme cold (see “Gameplay Toolbox”).
+> >
+> > > [!player-reference]- Source reference
+> > > [System Reference Document 5.2.1, p. 96](https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf#page=96) · [Equipment table, p. 95](https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf#page=95)
+> > >
+> > > This work includes material from the System Reference Document 5.2.1 ("SRD 5.2.1") by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.
 
-## Source References
-
-- [[Chapter 6 - Equipment|Player's Handbook — Chapter 6 - Equipment]]
+<!-- dnd-compendium:end adventuring-gear-bedroll/srd-5.2.1 -->

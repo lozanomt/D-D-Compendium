@@ -1,100 +1,84 @@
 ---
-tags:
-  - creature
-cssclasses:
-  - "dnd-book"
-  - "dnd-mm"
-entity_id: d0bf1f4c-953c-5631-9fb4-8bb2a79b8a31
-entity_type: creature
-source_ids: ["mm-2025", "srd-5.2.1"]
-srd_5_2_1_pages: [339]
-source_versions: ["Monster Manual", "SRD 5.2.1"]
+compendium-id: creatures-weretiger
+kind: "Creatures"
 ---
 
 # Weretiger
 
-## Monster Manual
-
-> [!statblock]
-> ### Weretiger
->
-> *Medium or Small Monstrosity (Lycanthrope), Neutral*
->
-> ![[mm-p328-weretiger.png|320]]
->
-> **AC:** 12  
-> **Initiative:** +2 (12)  
-> **HP:** 120 (16d8 + 48)  
-> **Speed:** 30 ft., 40 ft. (tiger form only)  
->
-> | | | MOD | SAVE | | | MOD | SAVE | | | MOD | SAVE |
-> |:--|--:|--:|--:|:--|--:|--:|--:|:--|--:|--:|--:|
-> | **Str** | 17 | +3 | +3 | **Dex** | 15 | +2 | +2 | **Con** | 16 | +3 | +3 |
-> | **Int** | 10 | +0 | +0 | **Wis** | 13 | +1 | +1 | **Cha** | 11 | +0 | +0 |
->
-> **Skills:** [[Perception|Perception]] +5, [[Stealth|Stealth]] +4  
-> **Gear:** Longbow  
-> **Senses:** [[Compendium/Rules/Senses/Darkvision|Darkvision]] 60 ft.; [[Passive Perception|Passive Perception]] 15  
-> **Languages:** Common (can't speak in tiger form)  
-> **CR:** 4 (XP 1,100; PB +2)  
->
-> #### Actions
->
-> ***Multiattack.*** The weretiger makes two attacks, using Scratch or Longbow in any combination. It can replace one attack with a Bite attack.
->
-> ***Bite (Tiger or Hybrid Form Only).*** *Melee Attack Roll:*  +5, reach 5 ft. *Hit:* 12 (2d8 + 3) Piercing damage. If the target is a Humanoid, it is subjected to the following effect. *Constitution Saving Throw:* DC 13. *Failure:* The target is cursed. If the cursed target drops to 0 Hit Points, it instead becomes a **Weretiger** under the GM's control and has 10 Hit Points. *Success:* The target is immune to this weretiger's curse for 24 hours.
->
-> ***Scratch.*** *Melee Attack Roll:* +5, reach 5 ft. *Hit:* 10 (2d6 + 3) Slashing damage.
->
-> ***Longbow (Humanoid or Hybrid Form Only).*** *Ranged Attack Roll:* +4, range 150/600 ft. *Hit:* 11 (2d8 + 2) Piercing damage.
->
-> #### Bonus Actions
->
-> ***Prowl (Tiger or Hybrid Form Only).*** The weretiger moves up to its Speed without provoking Opportunity Attacks. At the end of this movement, the weretiger can take the Hide action.
->
-> ***Shape-Shift.*** The weretiger shape-shifts into a Large tiger-humanoid hybrid or a Large tiger, or it returns to its true humanoid form. Its game statistics, other than its size, are the same in each form. Any equipment it is wearing or carrying isn't transformed.
->
-> **Source:** [[D&D 5.5E - Monster Manual.pdf|Monster Manual]]
+<!-- dnd-compendium:begin creatures-weretiger/srd-5.2.1 -->
 
 ## SRD 5.2.1
 
-> [!statblock]
-> ### Weretiger
+> [!player-character]
+> ```dnd-compendium-entry
+> creatures-weretiger
+> ```
 >
-> *Medium or Small Monstrosity (Lycanthrope), Neutral*
->
-> ![[mm-p328-weretiger.png|320]]
->
-> **AC:** 12  
-> **Initiative:** +2 (12)  
-> **HP:** 120 (16d8 + 48)  
-> **Speed:** 30 ft., 40 ft. (tiger form only)  
->
-> | | | MOD | SAVE | | | MOD | SAVE | | | MOD | SAVE |
-> |:--|--:|--:|--:|:--|--:|--:|--:|:--|--:|--:|--:|
-> | **Str** | 17 | +3 | +3 | **Dex** | 15 | +2 | +2 | **Con** | 16 | +3 | +3 |
-> | **Int** | 10 | +0 | +0 | **Wis** | 13 | +1 | +1 | **Cha** | 11 | +0 | +0 |
->
-> **Skills:** [[Perception|Perception]] +5, [[Stealth|Stealth]] +4  
-> **Gear:** Longbow  
-> **Senses:** [[Compendium/Rules/Senses/Darkvision|Darkvision]] 60 ft.; [[Passive Perception|Passive Perception]] 15  
-> **Languages:** Common (can't speak in tiger form)  
-> **CR:** 4 (XP 1,100; PB +2)  
->
-> #### Actions
->
-> ***Multiattack.*** The weretiger makes two attacks, using Scratch or Longbow in any combination. It can replace one attack with a Bite attack.
->
-> ***Bite (Tiger or Hybrid Form Only).*** *Melee Attack Roll:*  +5, reach 5 ft. *Hit:* 12 (2d8 + 3) Piercing damage. If the target is a Humanoid, it is subjected to the following effect. *Constitution Saving Throw:* DC 13. *Failure:* The target is cursed. If the cursed target drops to 0 Hit Points, it instead becomes a **Weretiger** under the GM's control and has 10 Hit Points. *Success:* The target is immune to this weretiger's curse for 24 hours.
->
-> ***Scratch.*** *Melee Attack Roll:* +5, reach 5 ft. *Hit:* 10 (2d6 + 3) Slashing damage.
->
-> ***Longbow (Humanoid or Hybrid Form Only).*** *Ranged Attack Roll:* +4, range 150/600 ft. *Hit:* 11 (2d8 + 2) Piercing damage.
->
-> #### Bonus Actions
->
-> ***Prowl (Tiger or Hybrid Form Only).*** The weretiger moves up to its Speed without provoking Opportunity Attacks. At the end of this movement, the weretiger can take the Hide action.
->
-> ***Shape-Shift.*** The weretiger shape-shifts into a Large tiger-humanoid hybrid or a Large tiger, or it returns to its true humanoid form. Its game statistics, other than its size, are the same in each form. Any equipment it is wearing or carrying isn't transformed.
->
-> **Source:** [[SRD_CC_v5.2.1.pdf#page=339|SRD 5.2.1, p. 339]]
+> > [!player-reference]- Imported source reference
+> > ### Weretiger
+> >
+> > *Creatures · SRD 5.2.1*
+> >
+> > Medium or Small Monstrosity (Lycanthrope), Neutral
+> >
+> > **AC:** 12
+> >
+> > **Initiative:** +2 (12)
+> >
+> > **HP:** 120 (16d8 + 48)
+> >
+> > **Speed:** 30 ft., 40 ft. (tiger form only)
+> >
+> > | Ability | Score | Modifier | Save |
+> > | --- | --- | --- | --- |
+> > | STR | 17 | +3 | +3 |
+> > | DEX | 15 | +2 | +2 |
+> > | CON | 16 | +3 | +3 |
+> > | INT | 10 | +0 | +0 |
+> > | WIS | 13 | +1 | +1 |
+> > | CHA | 11 | +0 | +0 |
+> >
+> > **Skills:** Perception +5, Stealth +4
+> >
+> > **Gear:** Longbow
+> >
+> > **Senses:** Darkvision 60 ft.; Passive Perception 15
+> >
+> > **Languages:** Common (can’t speak in tiger form)
+> >
+> > **CR:** 4 (XP 1,100; PB +2)
+> >
+> > #### Actions
+> >
+> > #### Multiattack
+> >
+> > The weretiger makes two attacks, using Scratch or Longbow in any combination. It can replace one attack with a Bite attack.
+> >
+> > #### Bite (Tiger or Hybrid Form Only)
+> >
+> > Melee Attack Roll: +5, reach 5 ft. Hit: 12 (2d8 + 3) Piercing damage. If the target is a Humanoid, it is subjected to the following effect. Constitution Saving Throw: DC 13. Failure: The target is cursed. If the cursed target drops to 0 Hit Points, it instead becomes a Weretiger under the GM’s control and has 10 Hit Points. Success: The target is immune to this weretiger’s curse for 24 hours.
+> >
+> > #### Scratch
+> >
+> > Melee Attack Roll: +5, reach 5 ft. Hit: 10 (2d6 + 3) Slashing damage.
+> >
+> > #### Longbow (Humanoid or Hybrid Form Only)
+> >
+> > Ranged Attack Roll: +4, range 150/600 ft. Hit: 11 (2d8 + 2) Piercing damage.
+> >
+> > #### Bonus Actions
+> >
+> > #### Prowl (Tiger or Hybrid Form Only)
+> >
+> > The weretiger moves up to its Speed without provoking Opportunity Attacks. At the end of this movement, the weretiger can take the Hide action.
+> >
+> > #### Shape-Shift
+> >
+> > The weretiger shape-shifts into a Large tiger-humanoid hybrid or a Large tiger, or it returns to its true humanoid form. Its game statistics, other than its size, are the same in each form. Any equipment it is wearing or carrying isn’t transformed.
+> >
+> > > [!player-reference]- Source reference
+> > > [System Reference Document 5.2.1, p. 339](https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf#page=339)
+> > >
+> > > This work includes material from the System Reference Document 5.2.1 ("SRD 5.2.1") by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.
+
+<!-- dnd-compendium:end creatures-weretiger/srd-5.2.1 -->

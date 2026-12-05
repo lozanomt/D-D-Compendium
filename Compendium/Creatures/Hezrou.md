@@ -1,104 +1,86 @@
 ---
-tags:
-  - creature
-cssclasses:
-  - "dnd-book"
-  - "dnd-mm"
-entity_id: 73ffaf1d-73fc-5714-9040-b7bbeb68e4bb
-entity_type: creature
-source_ids: ["mm-2025", "srd-5.2.1"]
-srd_5_2_1_pages: [298]
-source_versions: ["Monster Manual", "SRD 5.2.1"]
+compendium-id: creatures-hezrou
+kind: "Creatures"
 ---
 
 # Hezrou
 
-## Monster Manual
-
-> [!statblock]
-> ### Hezrou
->
-> *Large Fiend (Demon), Chaotic Evil*
->
-> ![[mm-p169-hezrou.png|320]]
->
-> **AC:** 18  
-> **Initiative:** +6 (16)  
-> **HP:** 157 (15d10 + 75)  
-> **Speed:** 30 ft.  
->
-> | | | MOD | SAVE | | | MOD | SAVE | | | MOD | SAVE |
-> |:--|--:|--:|--:|:--|--:|--:|--:|:--|--:|--:|--:|
-> | **Str** | 19 | +4 | +7 | **Dex** | 17 | +3 | +3 | **Con** | 20 | +5 | +8 |
-> | **Int** | 5 | -3 | -3 | **Wis** | 12 | +1 | +4 | **Cha** | 13 | +1 | +1 |
->
-> **Resistances:** Cold, Fire, Lightning  
-> **Immunities:** Poison; [[Poisoned|Poisoned]]  
-> **Senses:** [[Compendium/Rules/Senses/Darkvision|Darkvision]] 120 ft.; [[Passive Perception|Passive Perception]] 11  
-> **Languages:** Abyssal; [[Compendium/Rules/Common Terms/Telepathy|Telepathy]] 120 ft.  
-> **CR:** 8 (XP 3,900; PB +3)  
->
-> #### Traits
->
-> ***Demonic Restoration.*** If the hezrou dies outside the Abyss, its body dissolves into ichor, and it gains a new body instantly, reviving with all its Hit Points somewhere in the Abyss.
->
-> ***Magic Resistance.*** The hezrou has Advantage on saving throws against spells and other magical effects.
->
-> ***Stench.*** *Constitution Saving Throw:* DC 16, any creature that starts its turn in a 10-foot Emanation originating from the hezrou. *Failure:* The target has the [[Poisoned|Poisoned]] condition until the start of its next turn.
->
-> #### Actions
->
-> ***Multiattack.*** The hezrou makes three Rend attacks.
->
-> ***Rend.*** *Melee Attack Roll:* +7, reach 5 ft. *Hit:* 6 (1d4 + 4) Slashing damage plus 9 (2d8) Poison damage.
->
-> #### Bonus Actions
->
-> ***Leap.*** The hezrou jumps up to 30 feet by spending 10 feet of movement.
->
-> **Source:** [[D&D 5.5E - Monster Manual.pdf|Monster Manual]]
+<!-- dnd-compendium:begin creatures-hezrou/srd-5.2.1 -->
 
 ## SRD 5.2.1
 
-> [!statblock]
-> ### Hezrou
+> [!player-character]
+> ```dnd-compendium-entry
+> creatures-hezrou
+> ```
 >
-> *Large Fiend (Demon), Chaotic Evil*
->
-> ![[mm-p169-hezrou.png|320]]
->
-> **AC:** 18  
-> **Initiative:** +6 (16)  
-> **HP:** 157 (15d10 + 75)  
-> **Speed:** 30 ft.  
->
-> | | | MOD | SAVE | | | MOD | SAVE | | | MOD | SAVE |
-> |:--|--:|--:|--:|:--|--:|--:|--:|:--|--:|--:|--:|
-> | **Str** | 19 | +4 | +7 | **Dex** | 17 | +3 | +3 | **Con** | 20 | +5 | +8 |
-> | **Int** | 5 | -3 | -3 | **Wis** | 12 | +1 | +4 | **Cha** | 13 | +1 | +1 |
->
-> **Resistances:** Cold, Fire, Lightning  
-> **Immunities:** Poison; [[Poisoned|Poisoned]]  
-> **Senses:** [[Compendium/Rules/Senses/Darkvision|Darkvision]] 120 ft.; [[Passive Perception|Passive Perception]] 11  
-> **Languages:** Abyssal; [[Compendium/Rules/Common Terms/Telepathy|Telepathy]] 120 ft.  
-> **CR:** 8 (XP 3,900; PB +3)  
->
-> #### Traits
->
-> ***Demonic Restoration.*** If the hezrou dies outside the Abyss, its body dissolves into ichor, and it gains a new body instantly, reviving with all its Hit Points somewhere in the Abyss.
->
-> ***Magic Resistance.*** The hezrou has Advantage on saving throws against spells and other magical effects.
->
-> ***Stench.*** *Constitution Saving Throw:* DC 16, any creature that starts its turn in a 10-foot Emanation originating from the hezrou. *Failure:* The target has the [[Poisoned|Poisoned]] condition until the start of its next turn.
->
-> #### Actions
->
-> ***Multiattack.*** The hezrou makes three Rend attacks.
->
-> ***Rend.*** *Melee Attack Roll:* +7, reach 5 ft. *Hit:* 6 (1d4 + 4) Slashing damage plus 9 (2d8) Poison damage.
->
-> #### Bonus Actions
->
-> ***Leap.*** The hezrou jumps up to 30 feet by spending 10 feet of movement.
->
-> **Source:** [[SRD_CC_v5.2.1.pdf#page=298|SRD 5.2.1, p. 298]]
+> > [!player-reference]- Imported source reference
+> > ### Hezrou
+> >
+> > *Creatures · SRD 5.2.1*
+> >
+> > Large Fiend (Demon), Chaotic Evil
+> >
+> > **AC:** 18
+> >
+> > **Initiative:** +6 (16)
+> >
+> > **HP:** 157 (15d10 + 75)
+> >
+> > **Speed:** 30 ft.
+> >
+> > | Ability | Score | Modifier | Save |
+> > | --- | --- | --- | --- |
+> > | STR | 19 | +4 | +7 |
+> > | DEX | 17 | +3 | +3 |
+> > | CON | 20 | +5 | +8 |
+> > | INT | 5 | −3 | −3 |
+> > | WIS | 12 | +1 | +4 |
+> > | CHA | 13 | +1 | +1 |
+> >
+> > **Resistances:** Cold, Fire, Lightning
+> >
+> > **Immunities:** Poison; Poisoned
+> >
+> > **Senses:** Darkvision 120 ft.; Passive Perception 11
+> >
+> > **Languages:** Abyssal; telepathy 120 ft.
+> >
+> > **CR:** 8 (XP 3,900; PB +3)
+> >
+> > #### Traits
+> >
+> > #### Demonic Restoration
+> >
+> > If the hezrou dies outside the Abyss, its body dissolves into ichor, and it gains a new body instantly, reviving with all its Hit Points somewhere in the Abyss.
+> >
+> > #### Magic Resistance
+> >
+> > The hezrou has Advantage on saving throws against spells and other magical effects.
+> >
+> > #### Stench
+> >
+> > Constitution Saving Throw: DC 16, any creature that starts its turn in a 10-foot Emanation originating from the hezrou. Failure: The target has the Poisoned condition until the start of its next turn.
+> >
+> > #### Actions
+> >
+> > #### Multiattack
+> >
+> > The hezrou makes three Rend attacks.
+> >
+> > #### Rend
+> >
+> > Melee Attack Roll: +7, reach 5 ft. Hit: 6 (1d4 + 4) Slashing damage plus 9 (2d8) Poison damage.
+> >
+> > #### Bonus Actions
+> >
+> > #### Leap
+> >
+> > The hezrou jumps up to 30 feet by spending 10 feet of movement.
+> >
+> > > [!player-reference]- Source reference
+> > > [System Reference Document 5.2.1, p. 298](https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf#page=298)
+> > >
+> > > This work includes material from the System Reference Document 5.2.1 ("SRD 5.2.1") by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.
+
+<!-- dnd-compendium:end creatures-hezrou/srd-5.2.1 -->

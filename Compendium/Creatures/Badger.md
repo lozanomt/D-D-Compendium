@@ -1,118 +1,62 @@
 ---
-tags:
-  - creature
-cssclasses:
-  - "dnd-book"
-  - "dnd-mm"
-entity_id: 533387b9-1ec2-5880-91b9-0aba2c6ce0c0
-entity_type: creature
-source_ids: ["mm-2025", "phb-2024", "srd-5.2.1"]
-source_versions: ["Monster Manual", "Player's Handbook", "SRD 5.2.1"]
-srd_5_2_1_pages: [345]
+compendium-id: creatures-badger
+kind: "Creatures"
 ---
 
 # Badger
 
-One creature entry with separately labeled source versions. Each book’s chapter links to its own version.
-
-## Monster Manual
-
-> [!statblock]
-> ### Badger
-> *Tiny Beast, Unaligned*
->
-> ![[Placeholder.png|320]]
->
-> **AC:** 11  
-> **Initiative:** +0 (10)  
-> **HP:** 5 (1d4 + 3)  
-> **Speed:** 20 ft., [[Burrowing|Burrow]] 5 ft.  
->
-> | | | MOD | SAVE | | | MOD | SAVE | | | MOD | SAVE |
-> |:--|--:|--:|--:|:--|--:|--:|--:|:--|--:|--:|--:|
-> | **Str** | 10 | +0 | +0 | **Dex** | 11 | +0 | +0 | **Con** | 16 | +3 | +3 |
-> | **Int** | 2 | -4 | -4 | **Wis** | 12 | +1 | +1 | **Cha** | 5 | -3 | -3 |
->
-> **Skills:** [[Perception|Perception]] +3  
-> **Resistances:** Poison  
-> **Senses:** [[Compendium/Rules/Senses/Darkvision|Darkvision]] 30 ft.; [[Passive Perception|Passive Perception]] 13  
-> **Languages:** None  
-> **CR:** 0 (XP 10; PB +2)  
->
-> **Habitat** Forest
-> **Treasure** None
->
-> #### Actions
->
-> ***Bite.*** *Melee Attack Roll:* +2, reach 5 ft. *Hit:* 1 Piercing damage.
->
-> **Source:** [[D&D 5.5E - Monster Manual.pdf|Monster Manual]]
-
-## Player's Handbook
-
-> [!statblock]
-> ### Badger
-> *Tiny Beast, Unaligned*
->
-> ![[Placeholder.png|320]]
->
-> **AC:** 11  
-> **Initiative:** +0 (10)  
-> **HP:** 5 (1d4 + 3)  
-> **Speed:** 20 ft., Burrow 5 ft.  
->
-> | | | MOD | SAVE | | | MOD | SAVE | | | MOD | SAVE |
-> |:--|--:|--:|--:|:--|--:|--:|--:|:--|--:|--:|--:|
-> | **Str** | 10 | +0 | +0 | **Dex** | 11 | +0 | +0 | **Con** | 16 | +3 | +3 |
-> | **Int** | 2 | -4 | -4 | **Wis** | 12 | +1 | +1 | **Cha** | 5 | -3 | -3 |
->
-> **Skills:** Perception +3  
-> **Resistances:** Poison  
-> **Senses:** [[Compendium/Rules/Senses/Darkvision|Darkvision]] 30 ft.; [[Passive Perception|Passive Perception]] 13  
-> **Languages:** None  
-> **CR:** 0 (XP 10; PB +2)  
->
-> #### Actions
->
-> ***Bite.*** *Melee [[Attack|Attack]] Roll:* +2, reach 5 ft. *Hit:* 1 Piercing damage.
->
-> [[Appendix B - Creature Stat Blocks|Appendix B — Creature Stat Blocks]] · [[Badger#Monster Manual|Monster Manual version]]
->
-> **Source:** [[D&D 5.5E - Player's Handbook.pdf#page=349|Player's Handbook]]
+<!-- dnd-compendium:begin creatures-badger/srd-5.2.1 -->
 
 ## SRD 5.2.1
 
-> [!statblock]
-> ### Badger
-> *Tiny Beast, Unaligned*
+> [!player-character]
+> ```dnd-compendium-entry
+> creatures-badger
+> ```
 >
-> ![[Placeholder.png|320]]
->
-> **AC:** 11  
-> **Initiative:** +0 (10)  
-> **HP:** 5 (1d4 + 3)  
-> **Speed:** 20 ft., [[Burrowing|Burrow]] 5 ft.  
->
-> | | | MOD | SAVE | | | MOD | SAVE | | | MOD | SAVE |
-> |:--|--:|--:|--:|:--|--:|--:|--:|:--|--:|--:|--:|
-> | **Str** | 10 | +0 | +0 | **Dex** | 11 | +0 | +0 | **Con** | 16 | +3 | +3 |
-> | **Int** | 2 | -4 | -4 | **Wis** | 12 | +1 | +1 | **Cha** | 5 | -3 | -3 |
->
-> **Skills:** [[Perception|Perception]] +3  
-> **Resistances:** Poison  
-> **Senses:** [[Compendium/Rules/Senses/Darkvision|Darkvision]] 30 ft.; [[Passive Perception|Passive Perception]] 13  
-> **Languages:** None  
-> **CR:** 0 (XP 10; PB +2)  
->
-> **Habitat** Forest
-> **Treasure** None
->
-> #### Actions
->
-> ***Bite.*** *Melee Attack Roll:* +2, reach 5 ft. *Hit:* 1 Piercing damage.
->
-> **Source:** [[SRD_CC_v5.2.1.pdf#page=345|SRD 5.2.1, p. 345]]
+> > [!player-reference]- Imported source reference
+> > ### Badger
+> >
+> > *Creatures · SRD 5.2.1*
+> >
+> > Tiny Beast, Unaligned
+> >
+> > **AC:** 11
+> >
+> > **Initiative:** +0 (10)
+> >
+> > **HP:** 5 (1d4 + 3)
+> >
+> > **Speed:** 20 ft., Burrow 5 ft.
+> >
+> > | Ability | Score | Modifier | Save |
+> > | --- | --- | --- | --- |
+> > | STR | 10 | +0 | +0 |
+> > | DEX | 11 | +0 | +0 |
+> > | CON | 16 | +3 | +3 |
+> > | INT | 2 | −4 | −4 |
+> > | WIS | 12 | +1 | +1 |
+> > | CHA | 5 | −3 | −3 |
+> >
+> > **Skills:** Perception +3
+> >
+> > **Resistances:** Poison
+> >
+> > **Senses:** Darkvision 30 ft.; Passive Perception 13
+> >
+> > **Languages:** None
+> >
+> > **CR:** 0 (XP 10; PB +2)
+> >
+> > #### Actions
+> >
+> > #### Bite
+> >
+> > Melee Attack Roll: +2, reach 5 ft. Hit: 1 Piercing damage.
+> >
+> > > [!player-reference]- Source reference
+> > > [System Reference Document 5.2.1, p. 345](https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf#page=345)
+> > >
+> > > This work includes material from the System Reference Document 5.2.1 ("SRD 5.2.1") by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.
 
-## Source References
-
-- [[Appendix B - Creature Stat Blocks|Player's Handbook — Appendix B - Creature Stat Blocks]]
+<!-- dnd-compendium:end creatures-badger/srd-5.2.1 -->

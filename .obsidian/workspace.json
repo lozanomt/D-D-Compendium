@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "572809195f9763b7",
+        "id": "bb566f05f6f6cdd1",
         "type": "tabs",
         "children": [
           {
-            "id": "8b3d114af4928cc7",
+            "id": "bbf87ddc14e37d6d",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Compendium/Creatures/Yuan-ti Malison.md",
+                "file": "Compendium/Spells/Animate Objects.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Yuan-ti Malison"
+              "title": "Animate Objects"
             }
           }
         ]
@@ -56,7 +56,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "{{Title}}",
+                "query": "Sprite",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -80,8 +80,7 @@
               "title": "Bookmarks"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       },
       {
         "id": "d2fd2c75ee31ec09",
@@ -121,7 +120,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Homebrew/Player Characters/יִדְרֹשׁ־אֵל (YiḏrōšʾĒl).md",
+                "file": "Player Characters/יִדְרֹשׁ־אֵל (YiḏrōšʾĒl).md",
                 "mode": "preview",
                 "source": false
               },
@@ -211,8 +210,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 534.5,
-    "collapsed": true
+    "width": 534.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -222,56 +220,58 @@
       "templates:Insert template": true,
       "switcher:Open quick switcher": false,
       "command-palette:Open command palette": false,
-      "daily-notes:Open today's daily note": true
+      "daily-notes:Open today's daily note": true,
+      "dndbeyond-importer-custom:Custom: Import D&D Beyond character": false,
+      "dndbeyond-importer-custom:Custom: Open Dice Roller": false
     }
   },
-  "active": "8b3d114af4928cc7",
+  "active": "bbf87ddc14e37d6d",
   "lastOpenFiles": [
-    "Homebrew/Player Characters/יִדְרֹשׁ־אֵל (YiḏrōšʾĒl).md",
-    "Compendium/Creatures/Yuan-ti Malison.md",
-    "Compendium/Creatures/Yuan-ti Infiltrator.md",
-    "Compendium/Creatures/Yuan-ti Abomination.md",
-    "Compendium/Creatures/Young Remorhaz.md",
-    "Compendium/Creatures/Yochlol.md",
-    "Compendium/Creatures/Yeti.md",
-    "Compendium/Creatures/Winged Kobold.md",
-    "Compendium/Creatures/Water Weird.md",
-    "Compendium/Creatures/Warrior Commander.md",
-    "Compendium/Creatures/Violet Fungus Necrohulk.md",
-    "Compendium/Creatures/Vine Blight.md",
-    "Compendium/Creatures/Violet Fungus.md",
-    "Compendium/Creatures/Vampire Umbral Lord.md",
-    "Compendium/Creatures/Vampire Spawn.md",
-    "Compendium/Creatures/Vampire Nightbringer.md",
-    "Compendium/Creatures/Umber Hulk.md",
-    "Compendium/Creatures/Ultroloth.md",
-    "Compendium/Creatures/Troglodyte 1.md",
-    "Compendium/Creatures/Tree Blight.md",
-    "Compendium/Creatures/Treant.md",
+    "Compendium/Creatures/Wolf.md",
+    "Compendium/Creatures/Weasel.md",
+    "Compendium/Creatures/Warhorse.md",
+    "Compendium/Creatures/Vulture.md",
+    "Compendium/Creatures/Venomous Snake.md",
+    "Compendium/Creatures/Tyrannosaurus Rex.md",
+    "Compendium/Creatures/Triceratops.md",
     "Compendium/Creatures/Tiger.md",
-    "Compendium/Creatures/Thri-kreen Psion.md",
-    "Compendium/Creatures/Thri-kreen Marauder.md",
-    "Compendium/Creatures/Tarrasque.md",
-    "Compendium/Creatures/Swarm of Venomous Snakes.md",
-    "Sources/5.5e/Monster Manual/D&D 5.5E - Monster Manual.pdf",
-    "Sources/Templates",
-    "Audits/Monster-Manual-Single-Document.json",
-    "== SRDs ==/Sources",
-    "== SRDs ==",
-    "Untitled",
-    "Sources/5.5e/System Reference Document/Tables/srd-p005-table-1.png",
-    "Sources/5.5e/System Reference Document/SRD_CC_v5.2.1.pdf",
-    "Sources/5.5e/Player's Handbook/D&D 5.5E - Player's Handbook.pdf",
-    "Attachments/Artwork/phb-p345-multiverse.png",
-    "Sources/5.5e/System Reference Document/Tables/srd-p026-table-1-inline-1.png",
-    "Sources/5.5e/System Reference Document/Tables/srd-p019-table-2-inline-1.png",
-    "Sources/5.5e/System Reference Document/Tables/srd-p207-table-1-inline-2.png",
-    "Sources/5.5e/System Reference Document/Tables/srd-p204-table-1-inline-1.png",
-    "Sources/5.5e/System Reference Document/Tables/srd-p021-table-1-inline-2.png",
-    "Sources/5.5e/System Reference Document/Tables/srd-p204-table-1-inline-2.png",
-    "Sources/5.5e/System Reference Document/Tables/srd-p207-table-1-inline-1.png",
-    "Sources/5.5e/System Reference Document/Tables/srd-p021-table-1-inline-1.png",
-    "Compendium/Spells/PHB References",
-    "Compendium/Spells/Level 9"
+    "Compendium/Creatures/Swarm Of Venomous Snakes.md",
+    "Compendium/Creatures/Swarm Of Ravens.md",
+    "Compendium/Creatures/Swarm Of Rats.md",
+    "Compendium/Creatures/Swarm Of Piranhas.md",
+    "Compendium/Creatures/Swarm Of Insects.md",
+    "Compendium/Creatures/Swarm Of Bats.md",
+    "Compendium/Creatures/Spider.md",
+    "Compendium/Creatures/Seahorse.md",
+    "Compendium/Creatures/Scorpion.md",
+    "Compendium/Creatures/Saber-Toothed Tiger.md",
+    "Compendium/Creatures/Riding Horse.md",
+    "Compendium/Creatures/Rhinoceros.md",
+    "Compendium/Creatures/Reef Shark.md",
+    "Compendium/Creatures/Raven.md",
+    "Compendium/Creatures/Rat.md",
+    "Compendium/Creatures/Pteranodon.md",
+    "Compendium/Creatures/Pony.md",
+    "Compendium/Creatures/Polar Bear.md",
+    "Compendium/Creatures",
+    "Compendium/Items/Magic Items",
+    "Compendium/Spells",
+    "Compendium/Items/Armor",
+    "Compendium/Items/Weapons",
+    "Compendium/Items/Adventuring Gear",
+    "Compendium/Items/Tools",
+    "Compendium/Items",
+    "Compendium/Character Options/Feats",
+    "Compendium/Character Options/Species",
+    "Sources/SRD Tables/SRD-5.2.1-p256-1-1922-2826.png",
+    "Sources/SRD Tables/SRD-5.2.1-p256-1-560-1008.png",
+    "Sources/SRD Tables/SRD-5.2.1-p256-0-4727-7145.png",
+    "Sources/SRD Tables/SRD-5.2.1-p255-0-1860-3068.png",
+    "Sources/SRD Tables/SRD-5.2.1-p208-1-415-2736.png",
+    "Sources/SRD Tables/SRD-5.2.1-p208-0-4954-6626.png",
+    "Sources/SRD Tables/SRD-5.2.1-p208-0-3951-4859.png",
+    "Sources/SRD Tables/SRD-5.2.1-p208-0-2724-3856.png",
+    "Sources/SRD Tables/SRD-5.2.1-p208-0-1569-2629.png",
+    "Sources/SRD Tables/SRD-5.2.1-p207-1-367-1682.png"
   ]
 }

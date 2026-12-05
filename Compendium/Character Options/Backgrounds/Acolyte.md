@@ -1,47 +1,37 @@
 ---
-cssclasses:
-  - "dnd-book"
-  - "dnd-phb"
-entity_id: 3a8d80ff-4d0e-5f52-a12f-76f3f1667905
-entity_type: character-option
-source_ids: ["phb-2024", "srd-5.2.1"]
-srd_5_2_1_pages: [83]
-source_versions: ["Player's Handbook", "SRD 5.2.1"]
+compendium-id: backgrounds-acolyte
+kind: "Backgrounds"
 ---
 
 # Acolyte
 
-## Player's Handbook
-
-> [!info]
-> ### Acolyte
->
-> ![[phb-p181-acolyte.png|320]]
->
-> **Ability Scores:** Intelligence, Wisdom, Charisma  
-> **Feat:** [[Magic Initiate|Magic Initiate]] (Cleric)  
-> **Skill Proficiencies:** [[Insight|Insight]] and [[Religion|Religion]]  
-> **Tool Proficiency:** [[Calligrapher's Supplies|Calligrapher's Supplies]]  
-> **Equipment:** *Choose A or B:* (A) [[Calligrapher's Supplies|Calligrapher's Supplies]], [[Book|Book]] (prayers), [[Holy Symbol|Holy Symbol]], [[Parchment|Parchment]] (10 sheets), [[Robe|Robe]], 8 GP; or (B) 50 GP  
->
-> **Source:** [[D&D 5.5E - Player's Handbook.pdf|Player's Handbook]]
+<!-- dnd-compendium:begin backgrounds-acolyte/srd-5.2.1 -->
 
 ## SRD 5.2.1
 
-> [!info]
-> ### Acolyte
+> [!player-character]
+> ```dnd-compendium-entry
+> backgrounds-acolyte
+> ```
 >
-> ![[phb-p181-acolyte.png|320]]
->
-> **Ability Scores:** Intelligence, Wisdom, Charisma  
-> **Feat:** [[Magic|Magic]] Initiate (Cleric) (see "Feats")  
-> **Skill Proficiencies:** Insight and Religion  
-> **Tool Proficiency:** Calligrapher's Supplies  
-> **Equipment:** Choose A or B: (A) Calligrapher's Supplies, Book (prayers), Holy [[Symbol|Symbol]], Parchment (10 sheets), Robe, 8 GP; or (B) 50 GP  
+> > [!player-reference]- Imported source reference
+> > ### Acolyte
 > >
->
-> **Source:** [[SRD_CC_v5.2.1.pdf#page=83|SRD 5.2.1, p. 83]]
+> > *Backgrounds · SRD 5.2.1*
+> >
+> > **Ability Scores:** Intelligence, Wisdom, Charisma
+> >
+> > **Feat:** Magic Initiate (Cleric) (see “Feats”)
+> >
+> > **Skill Proficiencies:** Insight and Religion
+> >
+> > **Tool Proficiency:** Calligrapher’s Supplies
+> >
+> > **Equipment:** Choose A or B: (A) Calligrapher’s Supplies, Book (prayers), Holy Symbol, Parchment (10 sheets), Robe, 8 GP; or (B) 50 GP
+> >
+> > > [!player-reference]- Source reference
+> > > [System Reference Document 5.2.1, p. 83](https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf#page=83)
+> > >
+> > > This work includes material from the System Reference Document 5.2.1 ("SRD 5.2.1") by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.
 
-## Source References
-
-- [[Chapter 4 - Character Origins|Player's Handbook — Chapter 4 - Character Origins]]
+<!-- dnd-compendium:end backgrounds-acolyte/srd-5.2.1 -->

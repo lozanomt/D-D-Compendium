@@ -1,42 +1,31 @@
 ---
-tags:
-  - equipment
-cssclasses:
-  - "dnd-book"
-  - "dnd-phb"
-entity_id: f00ef992-9d32-506c-b2e1-e0cc2261731c
-entity_type: item
-source_ids: ["phb-2024", "srd-5.2.1"]
-srd_5_2_1_pages: [96]
-source_versions: ["Player's Handbook", "SRD 5.2.1"]
+compendium-id: adventuring-gear-antitoxin
+kind: "Adventuring Gear"
 ---
 
 # Antitoxin
 
-## Player's Handbook
-
-> [!info]
-> ### Antitoxin [[Antitoxin|(50 GP)]]
->
-> ![[Placeholder.png|320]]
->
-> As a Bonus Action, you can drink a vial of Antitoxin to gain [[Advantage|Advantage]] on saving throws to avoid or end the [[Poisoned|Poisoned]] condition for 1 hour.
->
-> **Weight:** -  
->
-> **Source:** [[D&D 5.5E - Player's Handbook.pdf|Player's Handbook]]
+<!-- dnd-compendium:begin adventuring-gear-antitoxin/srd-5.2.1 -->
 
 ## SRD 5.2.1
 
-> [!info]
-> ### Antitoxin
+> [!player-character]
+> ```dnd-compendium-entry
+> adventuring-gear-antitoxin
+> ```
 >
-> ![[Placeholder.png|320]]
->
-> As a [[Bonus Action|Bonus Action]], you can drink a vial of Antitoxin to gain [[Advantage|Advantage]] on saving throws to avoid or end the [[Poisoned|Poisoned]] condition for 1 hour.
->
-> **Source:** [[SRD_CC_v5.2.1.pdf#page=96|SRD 5.2.1, p. 96]]
+> > [!player-reference]- Imported source reference
+> > ### Antitoxin
+> >
+> > *Adventuring Gear · SRD 5.2.1*
+> >
+> > **Cost:** 50 GP
+> >
+> > As a Bonus Action, you can drink a vial of Antitoxin to gain Advantage on saving throws to avoid or end the Poisoned condition for 1 hour.
+> >
+> > > [!player-reference]- Source reference
+> > > [System Reference Document 5.2.1, p. 96](https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf#page=96)
+> > >
+> > > This work includes material from the System Reference Document 5.2.1 ("SRD 5.2.1") by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.
 
-## Source References
-
-- [[Chapter 6 - Equipment|Player's Handbook — Chapter 6 - Equipment]]
+<!-- dnd-compendium:end adventuring-gear-antitoxin/srd-5.2.1 -->

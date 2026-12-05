@@ -1,74 +1,60 @@
 ---
-tags:
-  - creature
-cssclasses:
-  - "dnd-book"
-  - "dnd-mm"
-entity_id: a90ded12-9587-5c33-8f60-c5b8f21a625e
-entity_type: creature
-source_ids: ["mm-2025", "srd-5.2.1"]
-srd_5_2_1_pages: [342]
-source_versions: ["Monster Manual", "SRD 5.2.1"]
+compendium-id: creatures-worg
+kind: "Creatures"
 ---
 
 # Worg
 
-## Monster Manual
-
-> [!statblock]
-> ### Worg
->
-> *Large Fey, Neutral Evil*
->
-> ![[mm-p337-worg.png|320]]
->
-> **AC:** 13  
-> **Initiative:** +1 (11)  
-> **HP:** 26 (4d10 + 4)  
-> **Speed:** 50 ft.  
->
-> | | | MOD | SAVE | | | MOD | SAVE | | | MOD | SAVE |
-> |:--|--:|--:|--:|:--|--:|--:|--:|:--|--:|--:|--:|
-> | **Str** | 16 | +3 | +3 | **Dex** | 13 | +1 | +1 | **Con** | 13 | +1 | +1 |
-> | **Int** | 7 | -2 | -2 | **Wis** | 11 | +0 | +0 | **Cha** | 8 | -1 | -1 |
->
-> **Skills:** [[Perception|Perception]] +4  
-> **Senses:** [[Compendium/Rules/Senses/Darkvision|Darkvision]] 60 ft.; [[Passive Perception|Passive Perception]] 14  
-> **Languages:** Goblin, Worg  
-> **CR:** 1/2 (XP 100; PB +2)  
->
-> #### Actions
->
-> ***Bite.*** *Melee Attack Roll:* +5, reach 5 ft. *Hit:* 7 (1d8 + 3) Piercing damage, and the next attack roll made against the target before the start of the worg's next turn has Advantage.
->
-> **Source:** [[D&D 5.5E - Monster Manual.pdf|Monster Manual]]
+<!-- dnd-compendium:begin creatures-worg/srd-5.2.1 -->
 
 ## SRD 5.2.1
 
-> [!statblock]
-> ### Worg
+> [!player-character]
+> ```dnd-compendium-entry
+> creatures-worg
+> ```
 >
-> *Large Fey, Neutral Evil*
->
-> ![[mm-p337-worg.png|320]]
->
-> **AC:** 13  
-> **Initiative:** +1 (11)  
-> **HP:** 26 (4d10 + 4)  
-> **Speed:** 50 ft.  
->
-> | | | MOD | SAVE | | | MOD | SAVE | | | MOD | SAVE |
-> |:--|--:|--:|--:|:--|--:|--:|--:|:--|--:|--:|--:|
-> | **Str** | 16 | +3 | +3 | **Dex** | 13 | +1 | +1 | **Con** | 13 | +1 | +1 |
-> | **Int** | 7 | -2 | -2 | **Wis** | 11 | +0 | +0 | **Cha** | 8 | -1 | -1 |
->
-> **Skills:** [[Perception|Perception]] +4  
-> **Senses:** [[Compendium/Rules/Senses/Darkvision|Darkvision]] 60 ft.; [[Passive Perception|Passive Perception]] 14  
-> **Languages:** Goblin, Worg  
-> **CR:** 1/2 (XP 100; PB +2)  
->
-> #### Actions
->
-> ***Bite.*** *Melee Attack Roll:* +5, reach 5 ft. *Hit:* 7 (1d8 + 3) Piercing damage, and the next attack roll made against the target before the start of the worg's next turn has Advantage.
->
-> **Source:** [[SRD_CC_v5.2.1.pdf#page=342|SRD 5.2.1, p. 342]]
+> > [!player-reference]- Imported source reference
+> > ### Worg
+> >
+> > *Creatures · SRD 5.2.1*
+> >
+> > Large Fey, Neutral Evil
+> >
+> > **AC:** 13
+> >
+> > **Initiative:** +1 (11)
+> >
+> > **HP:** 26 (4d10 + 4)
+> >
+> > **Speed:** 50 ft.
+> >
+> > | Ability | Score | Modifier | Save |
+> > | --- | --- | --- | --- |
+> > | STR | 16 | +3 | +3 |
+> > | DEX | 13 | +1 | +1 |
+> > | CON | 13 | +1 | +1 |
+> > | INT | 7 | −2 | −2 |
+> > | WIS | 11 | +0 | +0 |
+> > | CHA | 8 | −1 | −1 |
+> >
+> > **Skills:** Perception +4
+> >
+> > **Senses:** Darkvision 60 ft.; Passive Perception 14
+> >
+> > **Languages:** Goblin, Worg
+> >
+> > **CR:** 1/2 (XP 100; PB +2)
+> >
+> > #### Actions
+> >
+> > #### Bite
+> >
+> > Melee Attack Roll: +5, reach 5 ft. Hit: 7 (1d8 + 3) Piercing damage, and the next attack roll made against the target before the start of the worg’s next turn has Advantage.
+> >
+> > > [!player-reference]- Source reference
+> > > [System Reference Document 5.2.1, p. 342](https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf#page=342)
+> > >
+> > > This work includes material from the System Reference Document 5.2.1 ("SRD 5.2.1") by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.
+
+<!-- dnd-compendium:end creatures-worg/srd-5.2.1 -->

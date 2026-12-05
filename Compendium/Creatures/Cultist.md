@@ -1,76 +1,62 @@
 ---
-tags:
-  - creature
-cssclasses:
-  - "dnd-book"
-  - "dnd-mm"
-entity_id: 3a610e81-6714-5897-a974-f2379e9899d8
-entity_type: creature
-source_ids: ["mm-2025", "srd-5.2.1"]
-srd_5_2_1_pages: [278]
-source_versions: ["Monster Manual", "SRD 5.2.1"]
+compendium-id: creatures-cultist
+kind: "Creatures"
 ---
 
 # Cultist
 
-## Monster Manual
-
-> [!statblock]
-> ### Cultist
->
-> *Medium or Small Humanoid, Neutral*
->
-> ![[mm-p087-cultist.png|320]]
->
-> **AC:** 12  
-> **Initiative:** +1 (11)  
-> **HP:** 9 (2d8)  
-> **Speed:** 30 ft.  
->
-> | | | MOD | SAVE | | | MOD | SAVE | | | MOD | SAVE |
-> |:--|--:|--:|--:|:--|--:|--:|--:|:--|--:|--:|--:|
-> | **Str** | 11 | +0 | +0 | **Dex** | 12 | +1 | +1 | **Con** | 10 | +0 | +0 |
-> | **Int** | 10 | +0 | +0 | **Wis** | 11 | +0 | +2 | **Cha** | 10 | +0 | +0 |
->
-> **Skills:** [[Deception|Deception]] +2, [[Religion|Religion]] +2  
-> **Gear:** Leather Armor, Sickle  
-> **Senses:** [[Passive Perception|Passive Perception]] 10  
-> **Languages:** Common  
-> **CR:** 1/8 (XP 25; PB +2)  
->
-> #### Actions
->
-> ***Ritual Sickle.*** *Melee Attack Roll:* +3, reach 5 ft. *Hit:* 3 (1d4 + 1) Slashing damage plus 1 Necrotic damage.
->
-> **Source:** [[D&D 5.5E - Monster Manual.pdf|Monster Manual]]
+<!-- dnd-compendium:begin creatures-cultist/srd-5.2.1 -->
 
 ## SRD 5.2.1
 
-> [!statblock]
-> ### Cultist
+> [!player-character]
+> ```dnd-compendium-entry
+> creatures-cultist
+> ```
 >
-> *Medium or Small Humanoid, Neutral*
->
-> ![[mm-p087-cultist.png|320]]
->
-> **AC:** 12  
-> **Initiative:** +1 (11)  
-> **HP:** 9 (2d8)  
-> **Speed:** 30 ft.  
->
-> | | | MOD | SAVE | | | MOD | SAVE | | | MOD | SAVE |
-> |:--|--:|--:|--:|:--|--:|--:|--:|:--|--:|--:|--:|
-> | **Str** | 11 | +0 | +0 | **Dex** | 12 | +1 | +1 | **Con** | 10 | +0 | +0 |
-> | **Int** | 10 | +0 | +0 | **Wis** | 11 | +0 | +2 | **Cha** | 10 | +0 | +0 |
->
-> **Skills:** [[Deception|Deception]] +2, [[Religion|Religion]] +2  
-> **Gear:** Leather Armor, Sickle  
-> **Senses:** [[Passive Perception|Passive Perception]] 10  
-> **Languages:** Common  
-> **CR:** 1/8 (XP 25; PB +2)  
->
-> #### Actions
->
-> ***Ritual Sickle.*** *Melee Attack Roll:* +3, reach 5 ft. *Hit:* 3 (1d4 + 1) Slashing damage plus 1 Necrotic damage.
->
-> **Source:** [[SRD_CC_v5.2.1.pdf#page=278|SRD 5.2.1, p. 278]]
+> > [!player-reference]- Imported source reference
+> > ### Cultist
+> >
+> > *Creatures · SRD 5.2.1*
+> >
+> > Medium or Small Humanoid, Neutral
+> >
+> > **AC:** 12
+> >
+> > **Initiative:** +1 (11)
+> >
+> > **HP:** 9 (2d8)
+> >
+> > **Speed:** 30 ft.
+> >
+> > | Ability | Score | Modifier | Save |
+> > | --- | --- | --- | --- |
+> > | STR | 11 | +0 | +0 |
+> > | DEX | 12 | +1 | +1 |
+> > | CON | 10 | +0 | +0 |
+> > | INT | 10 | +0 | +0 |
+> > | WIS | 11 | +0 | +2 |
+> > | CHA | 10 | +0 | +0 |
+> >
+> > **Skills:** Deception +2, Religion +2
+> >
+> > **Gear:** Leather Armor, Sickle
+> >
+> > **Senses:** Passive Perception 10
+> >
+> > **Languages:** Common
+> >
+> > **CR:** 1/8 (XP 25; PB +2)
+> >
+> > #### Actions
+> >
+> > #### Ritual Sickle
+> >
+> > Melee Attack Roll: +3, reach 5 ft. Hit: 3 (1d4 + 1) Slashing damage plus 1 Necrotic damage.
+> >
+> > > [!player-reference]- Source reference
+> > > [System Reference Document 5.2.1, p. 278](https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf#page=278)
+> > >
+> > > This work includes material from the System Reference Document 5.2.1 ("SRD 5.2.1") by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.
+
+<!-- dnd-compendium:end creatures-cultist/srd-5.2.1 -->

@@ -11298,8 +11298,3195 @@
       "original_sha256": "5b3ad51d09ba76d71b32d0672dc86c236c6fcd4c0b28f9d58c0b7ef305d1caac",
       "presentation": "source-card",
       "integrated_note_sha256": "54992e8555c94d362c834207efcba3a7a4c574db06ce2ba5d2d99d0413544044"
+    },
+    {
+      "entity_id": "420f0824-bf33-555d-b5bf-3d4ebbed6245",
+      "entity": "Compendium/Creatures/Belsr oF THr Llruo",
+      "section": "Player's Handbook",
+      "source_heading": "Belsr oF THr Llruo",
+      "source_pages": [
+        126
+      ]
+    },
+    {
+      "entity_id": "5b77e837-a97b-53d0-873f-b79fffeece6e",
+      "entity": "Compendium/Creatures/Belsr oF THr Sra",
+      "section": "Player's Handbook",
+      "source_heading": "Belsr oF THr Sra",
+      "source_pages": [
+        127
+      ]
+    },
+    {
+      "entity_id": "c2865573-b3b4-5003-bbff-893e4ef3856f",
+      "entity": "Compendium/Character Options/Feats/01) Origin Feats/Lucrv",
+      "section": "Player's Handbook",
+      "source_heading": "Lucrv",
+      "source_pages": [
+        204
+      ]
+    },
+    {
+      "entity_id": "a31744c3-16b6-5957-9f70-10137140a752",
+      "entity": "Compendium/Character Options/Feats/01) Origin Feats/Mecrc INrrrerB",
+      "section": "Player's Handbook",
+      "source_heading": "Mecrc INrrrerB",
+      "source_pages": [
+        204
+      ]
+    },
+    {
+      "entity_id": "1dfb90a6-67cb-5354-b32d-c33dce2f2ae1",
+      "entity": "Compendium/Character Options/Feats/01) Origin Feats/MusrcreN",
+      "section": "Player's Handbook",
+      "source_heading": "MusrcreN",
+      "source_pages": [
+        204
+      ]
+    },
+    {
+      "entity_id": "ec051af0-87f0-5995-8bb0-e48c7715cf4a",
+      "entity": "Compendium/Character Options/Feats/01) Origin Feats/Sevl.cn Arrecrrn",
+      "section": "Player's Handbook",
+      "source_heading": "Sevl.cn Arrecrrn",
+      "source_pages": [
+        204
+      ]
+    },
+    {
+      "entity_id": "69aed169-37dc-59dc-9165-da2d7251e563",
+      "entity": "Compendium/Character Options/Feats/01) Origin Feats/Srrrrno",
+      "section": "Player's Handbook",
+      "source_heading": "Srrrrno",
+      "source_pages": [
+        204,
+        205
+      ]
+    },
+    {
+      "entity_id": "4a38e7ca-a98a-5e5b-ad06-05a0339af6a2",
+      "entity": "Compendium/Character Options/Feats/01) Origin Feats/Toucn",
+      "section": "Player's Handbook",
+      "source_heading": "Toucn",
+      "source_pages": [
+        205
+      ]
+    },
+    {
+      "entity_id": "95f0f167-6326-5f50-a9a7-e841789e66bc",
+      "entity": "Compendium/Character Options/Feats/02) General Feats/Cnossnow Exprnr",
+      "section": "Player's Handbook",
+      "source_heading": "Cnossnow Exprnr",
+      "source_pages": [
+        206
+      ]
+    },
+    {
+      "entity_id": "b2135245-68c0-5c01-8fce-a39fb73d9c15",
+      "entity": "Compendium/Character Options/Feats/02) General Feats/DrrrNsrvn Dunrrsr",
+      "section": "Player's Handbook",
+      "source_heading": "DrrrNsrvn Dunrrsr",
+      "source_pages": [
+        206
+      ]
+    },
+    {
+      "entity_id": "30f9d22a-f788-528f-84af-1f48c15f22a2",
+      "entity": "Compendium/Character Options/Feats/02) General Feats/Duar'Wrnrorn",
+      "section": "Player's Handbook",
+      "source_heading": "Duar'Wrnrorn",
+      "source_pages": [
+        206
+      ]
+    },
+    {
+      "entity_id": "65d321ba-1c2f-5234-bc03-d2f21ba76db7",
+      "entity": "Compendium/Character Options/Feats/02) General Feats/Dunanrr",
+      "section": "Player's Handbook",
+      "source_heading": "Dunanrr",
+      "source_pages": [
+        206
+      ]
+    },
+    {
+      "entity_id": "08f23fd7-958d-50d6-9db8-298c96d968ae",
+      "entity": "Compendium/Character Options/Feats/02) General Feats/ErnunNrelADEPT",
+      "section": "Player's Handbook",
+      "source_heading": "ErnunNrelADEPT",
+      "source_pages": [
+        206
+      ]
+    },
+    {
+      "entity_id": "8d7f34fe-4418-56f1-9ef5-f2256c4bb294",
+      "entity": "Compendium/Character Options/Feats/02) General Feats/Fnv-ToucHno",
+      "section": "Player's Handbook",
+      "source_heading": "Fnv-ToucHno",
+      "source_pages": [
+        207
+      ]
+    },
+    {
+      "entity_id": "1297a6fb-34ae-58a1-adc5-b4961e9823ec",
+      "entity": "Compendium/Character Options/Feats/02) General Feats/LrcnrrvAnuonno",
+      "section": "Player's Handbook",
+      "source_heading": "LrcnrrvAnuonno",
+      "source_pages": [
+        208
+      ]
+    },
+    {
+      "entity_id": "b8f9e63f-8dca-5f88-a0cd-c65a4662bf1b",
+      "entity": "Compendium/Character Options/Feats/02) General Feats/Mn»ruu Anuon Mnsrnn",
+      "section": "Player's Handbook",
+      "source_heading": "Mn»ruu Anuon Mnsrnn",
+      "source_pages": [
+        208
+      ]
+    },
+    {
+      "entity_id": "e8be7d7a-109e-5676-8d56-b7722ba2fe6a",
+      "entity": "Compendium/Character Options/Feats/02) General Feats/Snepow-ToucHED",
+      "section": "Player's Handbook",
+      "source_heading": "Snepow-ToucHED",
+      "source_pages": [
+        210
+      ]
+    },
+    {
+      "entity_id": "7c85702a-e065-59dd-8aab-d17870a77691",
+      "entity": "Compendium/Character Options/Feats/02) General Feats/SuanpsuoorER",
+      "section": "Player's Handbook",
+      "source_heading": "SuanpsuoorER",
+      "source_pages": [
+        210
+      ]
+    },
+    {
+      "entity_id": "5cfc9bb4-4230-50d8-bc4e-049f918d2e8d",
+      "entity": "Compendium/Character Options/Feats/02) General Feats/Srrrr Expnnr",
+      "section": "Player's Handbook",
+      "source_heading": "Srrrr Expnnr",
+      "source_pages": [
+        210
+      ]
+    },
+    {
+      "entity_id": "ed81426c-39ed-5dfb-89ae-6e1d5b1a8049",
+      "entity": "Compendium/Character Options/Feats/02) General Feats/Spnnov",
+      "section": "Player's Handbook",
+      "source_heading": "Spnnov",
+      "source_pages": [
+        211
+      ]
+    },
+    {
+      "entity_id": "aab217bb-d0f9-58b2-bb6e-518a72951b6a",
+      "entity": "Compendium/Character Options/Feats/02) General Feats/Cesrnn",
+      "section": "Player's Handbook",
+      "source_heading": "Cesrnn",
+      "source_pages": [
+        212
+      ]
+    },
+    {
+      "entity_id": "6f1c03dd-6654-5670-9371-2fe5d40a63af",
+      "entity": "Compendium/Character Options/Feats/02) General Feats/WrepoN Mesrrn",
+      "section": "Player's Handbook",
+      "source_heading": "WrepoN Mesrrn",
+      "source_pages": [
+        212
+      ]
+    },
+    {
+      "entity_id": "4d03e090-33fa-5ff6-a2d7-25508b08e7a2",
+      "entity": "Compendium/Character Options/Feats/03) Fighting Style Feats/Ancnrnv",
+      "section": "Player's Handbook",
+      "source_heading": "Ancnrnv",
+      "source_pages": [
+        212
+      ]
+    },
+    {
+      "entity_id": "e5af2962-8764-5d08-aecf-d302a18bc84d",
+      "entity": "Compendium/Character Options/Feats/03) Fighting Style Feats/DnrnNsn",
+      "section": "Player's Handbook",
+      "source_heading": "DnrnNsn",
+      "source_pages": [
+        212
+      ]
+    },
+    {
+      "entity_id": "8a6a9ae0-6634-5f14-a103-9fdb721c3d02",
+      "entity": "Compendium/Character Options/Feats/03) Fighting Style Feats/DuBrrNc",
+      "section": "Player's Handbook",
+      "source_heading": "DuBrrNc",
+      "source_pages": [
+        212
+      ]
+    },
+    {
+      "entity_id": "8a762a6d-4536-5d91-8cf9-842c93ebd33f",
+      "entity": "Compendium/Character Options/Feats/03) Fighting Style Feats/Gnner'W-napoN FrcntrNG",
+      "section": "Player's Handbook",
+      "source_heading": "Gnner'W-napoN FrcntrNG",
+      "source_pages": [
+        212
+      ]
+    },
+    {
+      "entity_id": "e369985c-f634-5b9a-a8ee-7625749856d8",
+      "entity": "Compendium/Character Options/Feats/03) Fighting Style Feats/INrnncrprroN",
+      "section": "Player's Handbook",
+      "source_heading": "INrnncrprroN",
+      "source_pages": [
+        212
+      ]
+    },
+    {
+      "entity_id": "dfe04df7-9550-5b39-9e30-a2d6df6c1490",
+      "entity": "Compendium/Character Options/Feats/04) Epic Boon Feats/BooN oF CoMBAT Pnownss",
+      "section": "Player's Handbook",
+      "source_heading": "BooN oF CoMBAT Pnownss",
+      "source_pages": [
+        213
+      ]
+    },
+    {
+      "entity_id": "d257625b-ba7c-5783-9229-49c55a02a699",
+      "entity": "Compendium/Character Options/Feats/04) Epic Boon Feats/Ability Score lncrease. Increase one ability score of",
+      "section": "Player's Handbook",
+      "source_heading": "Ability Score lncrease. Increase one ability score of",
+      "source_pages": [
+        213
+      ]
+    },
+    {
+      "entity_id": "2c15005b-f900-5d92-9a80-69ae44b29e7f",
+      "entity": "Compendium/Character Options/Feats/04) Epic Boon Feats/BooN or InnBsrsrrBLE On'r'nxsn",
+      "section": "Player's Handbook",
+      "source_heading": "BooN or InnBsrsrrBLE On'r'nxsn",
+      "source_pages": [
+        214
+      ]
+    },
+    {
+      "entity_id": "b7d984de-3490-5ada-9b4c-c8dd955ad565",
+      "entity": "Compendium/Character Options/Feats/04) Epic Boon Feats/BooN oF REcovERY",
+      "section": "Player's Handbook",
+      "source_heading": "BooN oF REcovERY",
+      "source_pages": [
+        214
+      ]
+    },
+    {
+      "entity_id": "cdee7fc9-121e-531b-941f-cbf707f3d06f",
+      "entity": "Compendium/Character Options/Feats/04) Epic Boon Feats/BooN oF SKrLL",
+      "section": "Player's Handbook",
+      "source_heading": "BooN oF SKrLL",
+      "source_pages": [
+        214
+      ]
+    },
+    {
+      "entity_id": "8e2c5509-ff88-52e9-9a18-a9d925f808d1",
+      "entity": "Compendium/Character Options/Feats/04) Epic Boon Feats/BooN oF SPELL RBcerr",
+      "section": "Player's Handbook",
+      "source_heading": "BooN oF SPELL RBcerr",
+      "source_pages": [
+        214
+      ]
+    },
+    {
+      "entity_id": "240696c3-7484-5432-b365-d55df1eba1e8",
+      "entity": "Compendium/Character Options/Feats/04) Epic Boon Feats/Boou oF THE Nrcnr Sprnrr",
+      "section": "Player's Handbook",
+      "source_heading": "Boou oF THE Nrcnr Sprnrr",
+      "source_pages": [
+        214
+      ]
+    },
+    {
+      "entity_id": "8eacb310-7c3c-5b82-b478-9c75c36dc9ca",
+      "entity": "Compendium/Spells/Cantrip/Acro Splesu",
+      "section": "Player's Handbook",
+      "source_heading": "Acro Splesu",
+      "source_pages": [
+        242
+      ]
+    },
+    {
+      "entity_id": "d62a45a9-a3f7-592e-9924-17780a963f45",
+      "entity": "Compendium/Spells/Level 1/Arenu",
+      "section": "Player's Handbook",
+      "source_heading": "Arenu",
+      "source_pages": [
+        242
+      ]
+    },
+    {
+      "entity_id": "08548bb6-ab62-54cc-a7f6-d0b5befae67b",
+      "entity": "Compendium/Spells/Level 2/Arrrn Snrr",
+      "section": "Player's Handbook",
+      "source_heading": "Arrrn Snrr",
+      "source_pages": [
+        242,
+        243
+      ]
+    },
+    {
+      "entity_id": "294ccd7f-872f-5ca4-a7d4-af70acf6a7b5",
+      "entity": "Compendium/Spells/Level 5/ANrrurn SuBu",
+      "section": "Player's Handbook",
+      "source_heading": "ANrrurn SuBu",
+      "source_pages": [
+        244
+      ]
+    },
+    {
+      "entity_id": "045aefbe-21b5-5686-a305-9c178536351d",
+      "entity": "Compendium/Spells/Level 8/ANrruecrc Frnr»",
+      "section": "Player's Handbook",
+      "source_heading": "ANrruecrc Frnr»",
+      "source_pages": [
+        244
+      ]
+    },
+    {
+      "entity_id": "9fdb4cc2-666b-5cc3-8190-1c5bddaac61a",
+      "entity": "Compendium/Spells/Level 4/BeNrsnunNr",
+      "section": "Player's Handbook",
+      "source_heading": "BeNrsnunNr",
+      "source_pages": [
+        248
+      ]
+    },
+    {
+      "entity_id": "9da6d7f2-780e-506a-9a2f-e31e1faff5de",
+      "entity": "Compendium/Spells/Level 3/BnacoN oF HoPE",
+      "section": "Player's Handbook",
+      "source_heading": "BnacoN oF HoPE",
+      "source_pages": [
+        248
+      ]
+    },
+    {
+      "entity_id": "a3872a75-b06e-5181-a507-17a4da38a323",
+      "entity": "Compendium/Spells/Level 8/BrnuoprrMENT",
+      "section": "Player's Handbook",
+      "source_heading": "BrnuoprrMENT",
+      "source_pages": [
+        248,
+        249
+      ]
+    },
+    {
+      "entity_id": "fa50e15d-2192-52b0-9bfd-3ea0d5d5fdd9",
+      "entity": "Compendium/Spells/Level 6/Breor Bennrtn",
+      "section": "Player's Handbook",
+      "source_heading": "Breor Bennrtn",
+      "source_pages": [
+        250
+      ]
+    },
+    {
+      "entity_id": "bdd3d912-160b-5c98-81cb-0b86d2eb5a51",
+      "entity": "Compendium/Spells/Level 1/Brrss",
+      "section": "Player's Handbook",
+      "source_heading": "Brrss",
+      "source_pages": [
+        250
+      ]
+    },
+    {
+      "entity_id": "b0b5ee56-c1be-5ce6-bb2c-5d4cd92dea42",
+      "entity": "Compendium/Spells/Level 4/Bucnr",
+      "section": "Player's Handbook",
+      "source_heading": "Bucnr",
+      "source_pages": [
+        250
+      ]
+    },
+    {
+      "entity_id": "b4f5a1b7-4121-5362-9466-67e6bee6eec3",
+      "entity": "Compendium/Spells/Level 3/BrrNorNG Surrn",
+      "section": "Player's Handbook",
+      "source_heading": "BrrNorNG Surrn",
+      "source_pages": [
+        250
+      ]
+    },
+    {
+      "entity_id": "18ffdfc1-dc4e-5900-bcc1-179c73e01889",
+      "entity": "Compendium/Spells/Level 3/Brrrr",
+      "section": "Player's Handbook",
+      "source_heading": "Brrrr",
+      "source_pages": [
+        251,
+        252
+      ]
+    },
+    {
+      "entity_id": "b735f86a-690a-5ed6-97ad-6dc861bd30fd",
+      "entity": "Compendium/Spells/Level 6/CnarN LrcnrNrNc",
+      "section": "Player's Handbook",
+      "source_heading": "CnarN LrcnrNrNc",
+      "source_pages": [
+        252
+      ]
+    },
+    {
+      "entity_id": "78f2bc52-a72b-5f28-a004-92aa7cd034dd",
+      "entity": "Compendium/Spells/Level 8/Cloun",
+      "section": "Player's Handbook",
+      "source_heading": "Cloun",
+      "source_pages": [
+        254
+      ]
+    },
+    {
+      "entity_id": "2a3ab172-4f91-5b31-b27f-f0ca9e0c8a48",
+      "entity": "Compendium/Spells/Level 2/Crouu oF DAGGERs",
+      "section": "Player's Handbook",
+      "source_heading": "Crouu oF DAGGERs",
+      "source_pages": [
+        254
+      ]
+    },
+    {
+      "entity_id": "f0d781fe-b593-5044-a6cc-09e706933be1",
+      "entity": "Compendium/Spells/Level 1/CourrreNo",
+      "section": "Player's Handbook",
+      "source_heading": "CourrreNo",
+      "source_pages": [
+        254
+      ]
+    },
+    {
+      "entity_id": "556f7a88-486e-5e52-93ed-fc7aabb6795e",
+      "entity": "Compendium/Spells/Level 5/CoN;unr ErnunNrar",
+      "section": "Player's Handbook",
+      "source_heading": "CoN;unr ErnunNrar",
+      "source_pages": [
+        257,
+        258
+      ]
+    },
+    {
+      "entity_id": "1a92a2c0-2a83-5d53-bf1f-c40c08b78d54",
+      "entity": "Compendium/Spells/Level 4/CoN;unn MrNon ErnrranNmrs",
+      "section": "Player's Handbook",
+      "source_heading": "CoN;unn MrNon ErnrranNmrs",
+      "source_pages": [
+        258
+      ]
+    },
+    {
+      "entity_id": "b5025766-1bac-5aa7-839f-ab6349467196",
+      "entity": "Compendium/Spells/Level 8/CoNrnor'WrerHnn",
+      "section": "Player's Handbook",
+      "source_heading": "CoNrnor'WrerHnn",
+      "source_pages": [
+        260
+      ]
+    },
+    {
+      "entity_id": "f2520879-33d9-5a13-9982-0228100e82c0",
+      "entity": "Compendium/Spells/Level 2/CnowN oP MADNESS",
+      "section": "Player's Handbook",
+      "source_heading": "CnowN oP MADNESS",
+      "source_pages": [
+        262
+      ]
+    },
+    {
+      "entity_id": "ac14acec-f7c9-503c-9ed5-6510462b5fb1",
+      "entity": "Compendium/Spells/Level 3/Cnusaonn's MeNTtB",
+      "section": "Player's Handbook",
+      "source_heading": "Cnusaonn's MeNTtB",
+      "source_pages": [
+        262
+      ]
+    },
+    {
+      "entity_id": "c62cd00d-8b15-577d-9975-aff1a952c4dd",
+      "entity": "Compendium/Spells/Level 1/Cunn WouNos",
+      "section": "Player's Handbook",
+      "source_heading": "Cunn WouNos",
+      "source_pages": [
+        262
+      ]
+    },
+    {
+      "entity_id": "e4a0da36-fe76-5ceb-8506-37e9c3fede4d",
+      "entity": "Compendium/Spells/Level 4/Dr.a.rn'Wenp",
+      "section": "Player's Handbook",
+      "source_heading": "Dr.a.rn'Wenp",
+      "source_pages": [
+        264
+      ]
+    },
+    {
+      "entity_id": "7ad54695-5c84-5c7a-8928-6b5a52e04211",
+      "entity": "Compendium/Spells/Level 7/Drr,avrp Blesr Frnnnerr",
+      "section": "Player's Handbook",
+      "source_heading": "Drr,avrp Blesr Frnnnerr",
+      "source_pages": [
+        264
+      ]
+    },
+    {
+      "entity_id": "92b790cd-44ab-532b-8921-50350f7153cd",
+      "entity": "Compendium/Spells/Level 8/DnurpreNr",
+      "section": "Player's Handbook",
+      "source_heading": "DnurpreNr",
+      "source_pages": [
+        264
+      ]
+    },
+    {
+      "entity_id": "9ad0b620-b4a5-52d6-a2b8-6ccfacaa5efb",
+      "entity": "Compendium/Spells/Level 5/DnsrnucrrvE WAVE",
+      "section": "Player's Handbook",
+      "source_heading": "DnsrnucrrvE WAVE",
+      "source_pages": [
+        264
+      ]
+    },
+    {
+      "entity_id": "e471692a-7f36-5d97-80bb-75eff4cc12d9",
+      "entity": "Compendium/Spells/Level 1/Dnrncr Evrr eNo Gooo",
+      "section": "Player's Handbook",
+      "source_heading": "Dnrncr Evrr eNo Gooo",
+      "source_pages": [
+        264,
+        265
+      ]
+    },
+    {
+      "entity_id": "4433f7da-8949-510a-a813-3c62eb01ed83",
+      "entity": "Compendium/Spells/Level 8/Douruarr MoNsrnn",
+      "section": "Player's Handbook",
+      "source_heading": "Douruarr MoNsrnn",
+      "source_pages": [
+        268,
+        269
+      ]
+    },
+    {
+      "entity_id": "1c8bcb80-95cb-56ea-9494-5656e2a1176f",
+      "entity": "Compendium/Spells/Level 8/ErnuBNrerrslvt",
+      "section": "Player's Handbook",
+      "source_heading": "ErnuBNrerrslvt",
+      "source_pages": [
+        270
+      ]
+    },
+    {
+      "entity_id": "f6935557-a9d2-527e-92a2-81c4fbf92aee",
+      "entity": "Compendium/Spells/Level 2/ENrHnerr",
+      "section": "Player's Handbook",
+      "source_heading": "ENrHnerr",
+      "source_pages": [
+        272
+      ]
+    },
+    {
+      "entity_id": "05a85178-5930-5cf8-ae3f-8dbacc2d3992",
+      "entity": "Compendium/Spells/Level 7/ErnnnrerNnss",
+      "section": "Player's Handbook",
+      "source_heading": "ErnnnrerNnss",
+      "source_pages": [
+        272
+      ]
+    },
+    {
+      "entity_id": "7e2f83d0-bfb5-5832-8701-864d46001dba",
+      "entity": "Compendium/Spells/Level 4/Fennrcerr",
+      "section": "Player's Handbook",
+      "source_heading": "Fennrcerr",
+      "source_pages": [
+        274
+      ]
+    },
+    {
+      "entity_id": "fb84ae7c-8e23-5dc1-be5f-6811d52e12d8",
+      "entity": "Compendium/Spells/Level 1/F,q.rnrr Frnn",
+      "section": "Player's Handbook",
+      "source_heading": "F,q.rnrr Frnn",
+      "source_pages": [
+        274
+      ]
+    },
+    {
+      "entity_id": "641f0aa1-fe42-5879-88b2-30d18a4af21c",
+      "entity": "Compendium/Spells/Level 3/FBan",
+      "section": "Player's Handbook",
+      "source_heading": "FBan",
+      "source_pages": [
+        274
+      ]
+    },
+    {
+      "entity_id": "263a3371-91ad-5e73-85bc-1f95f086b8f0",
+      "entity": "Compendium/Spells/Level 1/Frarnnn Farr",
+      "section": "Player's Handbook",
+      "source_heading": "Frarnnn Farr",
+      "source_pages": [
+        274,
+        275
+      ]
+    },
+    {
+      "entity_id": "b3c0c4a0-09ab-51ac-a146-e0850833811d",
+      "entity": "Compendium/Spells/Cantrip/In addition, whenever a creature within 5 feet",
+      "section": "Player's Handbook",
+      "source_heading": "In addition, whenever a creature within 5 feet",
+      "source_pages": [
+        277
+      ]
+    },
+    {
+      "entity_id": "21bdb2b5-f293-5b5e-80c1-5c2443046fc3",
+      "entity": "Compendium/Spells/Level 7/Frne Sronld",
+      "section": "Player's Handbook",
+      "source_heading": "Frne Sronld",
+      "source_pages": [
+        278
+      ]
+    },
+    {
+      "entity_id": "edde2d73-ae10-575a-b68a-7b9216d9b024",
+      "entity": "Compendium/Spells/Level 2/Fr,eun Bre»n",
+      "section": "Player's Handbook",
+      "source_heading": "Fr,eun Bre»n",
+      "source_pages": [
+        278
+      ]
+    },
+    {
+      "entity_id": "0ae3bb9c-c795-5c0d-8294-9682ae1b9a3d",
+      "entity": "Compendium/Spells/Level 5/Fraun Srnrrn",
+      "section": "Player's Handbook",
+      "source_heading": "Fraun Srnrrn",
+      "source_pages": [
+        278
+      ]
+    },
+    {
+      "entity_id": "a89a34b9-535f-5116-95c3-37a22454b60e",
+      "entity": "Compendium/Spells/Level 2/FraurNc SpHnnr",
+      "section": "Player's Handbook",
+      "source_heading": "FraurNc SpHnnr",
+      "source_pages": [
+        278,
+        279
+      ]
+    },
+    {
+      "entity_id": "8bef6371-7817-5930-9e14-29692c315370",
+      "entity": "Compendium/Spells/Level 4/FouNr or MooNucnr",
+      "section": "Player's Handbook",
+      "source_heading": "FouNr or MooNucnr",
+      "source_pages": [
+        280
+      ]
+    },
+    {
+      "entity_id": "99c6e406-f819-5f15-b719-de29e23cd949",
+      "entity": "Compendium/Spells/Level 3/Gesnous Fonu",
+      "section": "Player's Handbook",
+      "source_heading": "Gesnous Fonu",
+      "source_pages": [
+        280
+      ]
+    },
+    {
+      "entity_id": "a7d45498-6875-5b84-963f-40d5537d2ff1",
+      "entity": "Compendium/Spells/Level 9/Gerr",
+      "section": "Player's Handbook",
+      "source_heading": "Gerr",
+      "source_pages": [
+        280,
+        281
+      ]
+    },
+    {
+      "entity_id": "d83e09ca-ca3e-58b8-92b1-954c3588f21c",
+      "entity": "Compendium/Spells/Level 4/GreNr INsncr",
+      "section": "Player's Handbook",
+      "source_heading": "GreNr INsncr",
+      "source_pages": [
+        282
+      ]
+    },
+    {
+      "entity_id": "47305a57-37bb-5bd0-80ca-f950b3c82f6e",
+      "entity": "Compendium/Spells/Level 8/GrrnNBss",
+      "section": "Player's Handbook",
+      "source_heading": "GrrnNBss",
+      "source_pages": [
+        282
+      ]
+    },
+    {
+      "entity_id": "6bf5b235-0de1-5552-902e-4e2e0c2ddc29",
+      "entity": "Compendium/Spells/Level 6/Grosr oF INvULNERABILITY",
+      "section": "Player's Handbook",
+      "source_heading": "Grosr oF INvULNERABILITY",
+      "source_pages": [
+        282,
+        283
+      ]
+    },
+    {
+      "entity_id": "225bc3f9-e85b-5308-8d99-5573a9197897",
+      "entity": "Compendium/Spells/Level 1/Herr or TnonNs",
+      "section": "Player's Handbook",
+      "source_heading": "Herr or TnonNs",
+      "source_pages": [
+        286
+      ]
+    },
+    {
+      "entity_id": "4ce5556e-1e50-5d87-af19-a82b82ec07e7",
+      "entity": "Compendium/Spells/Level 4/Herr,uc r NAToRY Tn nner N",
+      "section": "Player's Handbook",
+      "source_heading": "Herr,uc r NAToRY Tn nner N",
+      "source_pages": [
+        286
+      ]
+    },
+    {
+      "entity_id": "48357f86-7473-53aa-8042-e5f08333a4fc",
+      "entity": "Compendium/Spells/Level 6/Henu",
+      "section": "Player's Handbook",
+      "source_heading": "Henu",
+      "source_pages": [
+        286,
+        287
+      ]
+    },
+    {
+      "entity_id": "cce69620-1359-5e49-b05c-21bff5a66b20",
+      "entity": "Compendium/Spells/Level 1/HBx",
+      "section": "Player's Handbook",
+      "source_heading": "HBx",
+      "source_pages": [
+        288
+      ]
+    },
+    {
+      "entity_id": "5d8dea51-55ce-58fc-bffd-430150618a39",
+      "entity": "Compendium/Spells/Level 5/Horp Moxsrnn",
+      "section": "Player's Handbook",
+      "source_heading": "Horp Moxsrnn",
+      "source_pages": [
+        288
+      ]
+    },
+    {
+      "entity_id": "09a88e54-0138-59b0-b7c4-9de26b6c529d",
+      "entity": "Compendium/Spells/Level 1/HuNrun's Menr",
+      "section": "Player's Handbook",
+      "source_heading": "HuNrun's Menr",
+      "source_pages": [
+        290
+      ]
+    },
+    {
+      "entity_id": "436171fd-980a-53c0-8e4f-27ff69ad6863",
+      "entity": "Compendium/Spells/Level 4/Icr Sronu",
+      "section": "Player's Handbook",
+      "source_heading": "Icr Sronu",
+      "source_pages": [
+        290
+      ]
+    },
+    {
+      "entity_id": "b9e21441-d6ac-5127-9188-c13793105c7e",
+      "entity": "Compendium/Spells/Level 1/Ionurrrv",
+      "section": "Player's Handbook",
+      "source_heading": "Ionurrrv",
+      "source_pages": [
+        290,
+        291
+      ]
+    },
+    {
+      "entity_id": "13d7d280-99fe-5bd4-ad6f-1c3931afb60e",
+      "entity": "Compendium/Spells/Level 5/INsncr PracuB",
+      "section": "Player's Handbook",
+      "source_heading": "INsncr PracuB",
+      "source_pages": [
+        292
+      ]
+    },
+    {
+      "entity_id": "2e7c49f9-9017-5ba3-b706-c64fa58ed3ac",
+      "entity": "Compendium/Spells/Level 2/INvrsrnrrrrv",
+      "section": "Player's Handbook",
+      "source_heading": "INvrsrnrrrrv",
+      "source_pages": [
+        292
+      ]
+    },
+    {
+      "entity_id": "f8e402a4-1ff5-5994-9c86-74ca76c5c78e",
+      "entity": "Compendium/Spells/Level 5/Jenenzr's",
+      "section": "Player's Handbook",
+      "source_heading": "Jenenzr's",
+      "source_pages": [
+        292,
+        293
+      ]
+    },
+    {
+      "entity_id": "69008217-9466-5078-ba5d-24668a482643",
+      "entity": "Compendium/Spells/Level 2/Lnvrrern",
+      "section": "Player's Handbook",
+      "source_heading": "Lnvrrern",
+      "source_pages": [
+        294,
+        295
+      ]
+    },
+    {
+      "entity_id": "82f59446-f69a-552e-bae0-eccd707e47f7",
+      "entity": "Compendium/Spells/Level 2/Loceru On;rcr",
+      "section": "Player's Handbook",
+      "source_heading": "Loceru On;rcr",
+      "source_pages": [
+        296
+      ]
+    },
+    {
+      "entity_id": "30ca26ad-d821-5dd1-baa0-95dec3294694",
+      "entity": "Compendium/Spells/Level 1/Mesn Anuon",
+      "section": "Player's Handbook",
+      "source_heading": "Mesn Anuon",
+      "source_pages": [
+        296
+      ]
+    },
+    {
+      "entity_id": "6518a2f6-3e4f-51c9-8e65-59428b97bcdc",
+      "entity": "Compendium/Spells/Cantrip/M,q.cr H,q.No",
+      "section": "Player's Handbook",
+      "source_heading": "M,q.cr H,q.No",
+      "source_pages": [
+        296
+      ]
+    },
+    {
+      "entity_id": "83534fce-9922-5ec5-9963-515b5192dfb2",
+      "entity": "Compendium/Spells/Level 1/Macrc Mrssrrn",
+      "section": "Player's Handbook",
+      "source_heading": "Macrc Mrssrrn",
+      "source_pages": [
+        298
+      ]
+    },
+    {
+      "entity_id": "d9ff7e1d-df41-5cf5-82cb-343547541156",
+      "entity": "Compendium/Spells/Level 2/Macrc WrepoN",
+      "section": "Player's Handbook",
+      "source_heading": "Macrc WrepoN",
+      "source_pages": [
+        298
+      ]
+    },
+    {
+      "entity_id": "8838e249-e701-5e6f-9cd2-7fe575a66fe8",
+      "entity": "Compendium/Spells/Level 3/Melon Irraacn",
+      "section": "Player's Handbook",
+      "source_heading": "Melon Irraacn",
+      "source_pages": [
+        298,
+        299
+      ]
+    },
+    {
+      "entity_id": "d4eae523-1798-5c46-bb15-12c77e8af554",
+      "entity": "Compendium/Spells/Level 2/Mrrr's Acro Annow",
+      "section": "Player's Handbook",
+      "source_heading": "Mrrr's Acro Annow",
+      "source_pages": [
+        300
+      ]
+    },
+    {
+      "entity_id": "c6fdc149-bc96-571f-8f33-b4db9725f1e5",
+      "entity": "Compendium/Spells/Level 7/Mrnecn AncaxB",
+      "section": "Player's Handbook",
+      "source_heading": "Mrnecn AncaxB",
+      "source_pages": [
+        302
+      ]
+    },
+    {
+      "entity_id": "97960880-5f3e-5a3a-bb7b-9c81f75ef506",
+      "entity": "Compendium/Spells/Level 2/Mrnnon Iuacn",
+      "section": "Player's Handbook",
+      "source_heading": "Mrnnon Iuacn",
+      "source_pages": [
+        302
+      ]
+    },
+    {
+      "entity_id": "4b75096d-5577-5ea9-824f-4bf5e2624a06",
+      "entity": "Compendium/Spells/Level 5/Mrslr,q.o",
+      "section": "Player's Handbook",
+      "source_heading": "Mrslr,q.o",
+      "source_pages": [
+        302
+      ]
+    },
+    {
+      "entity_id": "9e6418ac-e343-5713-b787-bac856b7ba5b",
+      "entity": "Compendium/Spells/Level 2/Mrsrv Srnp",
+      "section": "Player's Handbook",
+      "source_heading": "Mrsrv Srnp",
+      "source_pages": [
+        302
+      ]
+    },
+    {
+      "entity_id": "6908f224-dfd4-593d-bd94-1b84775808ca",
+      "entity": "Compendium/Spells/Level 5/Moprrv Mnuonv",
+      "section": "Player's Handbook",
+      "source_heading": "Moprrv Mnuonv",
+      "source_pages": [
+        302
+      ]
+    },
+    {
+      "entity_id": "55bd5f9d-1167-5f14-9f41-324f0446a9e2",
+      "entity": "Compendium/Spells/Level 4/OrrrurE's RnsrrrnNt Spunnn",
+      "section": "Player's Handbook",
+      "source_heading": "OrrrurE's RnsrrrnNt Spunnn",
+      "source_pages": [
+        306
+      ]
+    },
+    {
+      "entity_id": "b7dfeda0-9aea-5536-8d90-02a1b43e0fac",
+      "entity": "Compendium/Spells/Level 5/PreNen BrxorNc",
+      "section": "Player's Handbook",
+      "source_heading": "PreNen BrxorNc",
+      "source_pages": [
+        308
+      ]
+    },
+    {
+      "entity_id": "ab7bf1f7-6e74-5591-8204-3e47daca000f",
+      "entity": "Compendium/Spells/Level 3/PreNr Gnowru",
+      "section": "Player's Handbook",
+      "source_heading": "PreNr Gnowru",
+      "source_pages": [
+        308,
+        309
+      ]
+    },
+    {
+      "entity_id": "c12dae36-9099-5e34-b9c5-88ca379ef751",
+      "entity": "Compendium/Spells/Level 2/Pneyrn or HnerrNc",
+      "section": "Player's Handbook",
+      "source_heading": "Pneyrn or HnerrNc",
+      "source_pages": [
+        310
+      ]
+    },
+    {
+      "entity_id": "da894f06-8b14-57b6-b19a-6e1095fbfa20",
+      "entity": "Compendium/Spells/Level 7/Pno;ecr Iulcr",
+      "section": "Player's Handbook",
+      "source_heading": "Pno;ecr Iulcr",
+      "source_pages": [
+        312
+      ]
+    },
+    {
+      "entity_id": "a8c82aab-6371-5d22-8f43-1f3db94a2d0c",
+      "entity": "Compendium/Spells/Level 3/PnorncrroN FRoM ENnncv",
+      "section": "Player's Handbook",
+      "source_heading": "PnorncrroN FRoM ENnncv",
+      "source_pages": [
+        312
+      ]
+    },
+    {
+      "entity_id": "b09891f9-68a1-5cbc-a12c-1dbbd3fd09ec",
+      "entity": "Compendium/Spells/Level 1/PnorBc'rroN FRoM Evrr eNo Goo»",
+      "section": "Player's Handbook",
+      "source_heading": "PnorBc'rroN FRoM Evrr eNo Goo»",
+      "source_pages": [
+        312
+      ]
+    },
+    {
+      "entity_id": "2dcd0d85-defd-534d-8c6a-7b9a7b5d816a",
+      "entity": "Compendium/Spells/Level 2/Rev op ENrrBsrnMENT",
+      "section": "Player's Handbook",
+      "source_heading": "Rev op ENrrBsrnMENT",
+      "source_pages": [
+        314
+      ]
+    },
+    {
+      "entity_id": "a180c02d-ef7b-5bde-83f4-4580503459d5",
+      "entity": "Compendium/Spells/Cantrip/Rav or Fnosr",
+      "section": "Player's Handbook",
+      "source_heading": "Rav or Fnosr",
+      "source_pages": [
+        314
+      ]
+    },
+    {
+      "entity_id": "7c407d47-3308-5769-9b3a-fcbc7f8d7f54",
+      "entity": "Compendium/Spells/Level 1/Rlv or SrcrNnss",
+      "section": "Player's Handbook",
+      "source_heading": "Rlv or SrcrNnss",
+      "source_pages": [
+        314,
+        315,
+        316
+      ]
+    },
+    {
+      "entity_id": "7f06dac9-52a6-531f-91d3-3853b076a45d",
+      "entity": "Compendium/Spells/Cantrip/SacnBo Fr,q.rrar",
+      "section": "Player's Handbook",
+      "source_heading": "SacnBo Fr,q.rrar",
+      "source_pages": [
+        316
+      ]
+    },
+    {
+      "entity_id": "96f6f3fb-0f03-5fc0-9da9-3aa69298e441",
+      "entity": "Compendium/Spells/Level 1/SeNcruenv",
+      "section": "Player's Handbook",
+      "source_heading": "SeNcruenv",
+      "source_pages": [
+        316
+      ]
+    },
+    {
+      "entity_id": "626ff9a8-facd-5f80-aabd-c67f6b0f28a7",
+      "entity": "Compendium/Spells/Level 2/SconcnrNG RAY",
+      "section": "Player's Handbook",
+      "source_heading": "SconcnrNG RAY",
+      "source_pages": [
+        316
+      ]
+    },
+    {
+      "entity_id": "2c8d8a6d-909d-5646-afe7-50bbabbb03ec",
+      "entity": "Compendium/Spells/Level 7/Snqursrnn",
+      "section": "Player's Handbook",
+      "source_heading": "Snqursrnn",
+      "source_pages": [
+        318
+      ]
+    },
+    {
+      "entity_id": "ab5ff94a-50ee-517a-9258-1ddf08cd6dd9",
+      "entity": "Compendium/Spells/Level 9/Snapncnaucn",
+      "section": "Player's Handbook",
+      "source_heading": "Snapncnaucn",
+      "source_pages": [
+        318
+      ]
+    },
+    {
+      "entity_id": "e67e5ca8-2b70-5331-918a-f9172e6bbb43",
+      "entity": "Compendium/Spells/Level 1/SrrnNr Irraecn",
+      "section": "Player's Handbook",
+      "source_heading": "SrrnNr Irraecn",
+      "source_pages": [
+        320
+      ]
+    },
+    {
+      "entity_id": "5c881d1f-e7fc-5dd2-ba85-9970650eb0a8",
+      "entity": "Compendium/Spells/Level 7/Sruuracnurr,t",
+      "section": "Player's Handbook",
+      "source_heading": "Sruuracnurr,t",
+      "source_pages": [
+        320
+      ]
+    },
+    {
+      "entity_id": "5486e15d-6dcb-518b-90bb-18c0cab3ec5f",
+      "entity": "Compendium/Spells/Level 3/Srnnr Stonu",
+      "section": "Player's Handbook",
+      "source_heading": "Srnnr Stonu",
+      "source_pages": [
+        320,
+        321
+      ]
+    },
+    {
+      "entity_id": "c9b14844-4415-5646-900f-8cd7c8139cc4",
+      "entity": "Compendium/Spells/Level 3/Sppar wrrH PreNrs",
+      "section": "Player's Handbook",
+      "source_heading": "Sppar wrrH PreNrs",
+      "source_pages": [
+        322
+      ]
+    },
+    {
+      "entity_id": "0bbbdfd0-f1d4-5305-a68e-49d775eed359",
+      "entity": "Compendium/Spells/Level 2/Sprrr Gnowrs",
+      "section": "Player's Handbook",
+      "source_heading": "Sprrr Gnowrs",
+      "source_pages": [
+        322
+      ]
+    },
+    {
+      "entity_id": "9a7673b7-95d9-576c-953c-d06f4ad458d9",
+      "entity": "Compendium/Spells/Level 2/Splnrruer Wn,c.poN",
+      "section": "Player's Handbook",
+      "source_heading": "Splnrruer Wn,c.poN",
+      "source_pages": [
+        322
+      ]
+    },
+    {
+      "entity_id": "1a9b70fa-a88c-5d0a-8aeb-5aedb1a5055e",
+      "entity": "Compendium/Spells/Level 3/SrrNxrNc Cloun",
+      "section": "Player's Handbook",
+      "source_heading": "SrrNxrNc Cloun",
+      "source_pages": [
+        324
+      ]
+    },
+    {
+      "entity_id": "395147e6-284d-59e2-8b50-a38850205002",
+      "entity": "Compendium/Spells/Level 9/Sronrra oF VENGEANoE",
+      "section": "Player's Handbook",
+      "source_heading": "Sronrra oF VENGEANoE",
+      "source_pages": [
+        324
+      ]
+    },
+    {
+      "entity_id": "b5461ce2-5598-5e1b-9c20-5379b7b7e3f2",
+      "entity": "Compendium/Spells/Level 2/SuccnsrroN",
+      "section": "Player's Handbook",
+      "source_heading": "SuccnsrroN",
+      "source_pages": [
+        324,
+        325
+      ]
+    },
+    {
+      "entity_id": "5acad7b7-09fe-541d-88f2-260bb3f6dfa2",
+      "entity": "Compendium/Spells/Level 4/Suruuox Er.nunNrl'r",
+      "section": "Player's Handbook",
+      "source_heading": "Suruuox Er.nunNrl'r",
+      "source_pages": [
+        328
+      ]
+    },
+    {
+      "entity_id": "9f417f10-1bf1-54c8-8715-cd39da80ffa9",
+      "entity": "Compendium/Spells/Level 8/SuNnunsr",
+      "section": "Player's Handbook",
+      "source_heading": "SuNnunsr",
+      "source_pages": [
+        332
+      ]
+    },
+    {
+      "entity_id": "4be203bb-2539-5f58-a867-e4dfe2f0f999",
+      "entity": "Compendium/Spells/Level 5/Qurvnn",
+      "section": "Player's Handbook",
+      "source_heading": "Qurvnn",
+      "source_pages": [
+        332
+      ]
+    },
+    {
+      "entity_id": "660cd323-21d4-5fc3-9740-9a4b1dc6ff44",
+      "entity": "Compendium/Spells/Level 5/TntBrrNnsrs",
+      "section": "Player's Handbook",
+      "source_heading": "TntBrrNnsrs",
+      "source_pages": [
+        334
+      ]
+    },
+    {
+      "entity_id": "8fefc55d-5fff-5e19-979a-28fd2a636f24",
+      "entity": "Compendium/Spells/Cantrip/TsonN Wnrp",
+      "section": "Player's Handbook",
+      "source_heading": "TsonN Wnrp",
+      "source_pages": [
+        336
+      ]
+    },
+    {
+      "entity_id": "71682533-7ee9-5433-9dad-71a1931949e2",
+      "entity": "Compendium/Spells/Cantrip/TuuN»nncrep",
+      "section": "Player's Handbook",
+      "source_heading": "TuuN»nncrep",
+      "source_pages": [
+        336
+      ]
+    },
+    {
+      "entity_id": "aead98be-d63c-5346-9a6e-70d4a568e961",
+      "entity": "Compendium/Spells/Level 1/TnuNonnous Srrrttr",
+      "section": "Player's Handbook",
+      "source_heading": "TnuNonnous Srrrttr",
+      "source_pages": [
+        337
+      ]
+    },
+    {
+      "entity_id": "44c52812-8a27-5ce4-8bf5-c07ce75d0c08",
+      "entity": "Compendium/Spells/Level 9/Trur Srop",
+      "section": "Player's Handbook",
+      "source_heading": "Trur Srop",
+      "source_pages": [
+        337
+      ]
+    },
+    {
+      "entity_id": "63f01a71-262e-5cc2-8c9f-4dd8b33ba930",
+      "entity": "Compendium/Spells/Level 5/Tnrn Srnrpn",
+      "section": "Player's Handbook",
+      "source_heading": "Tnrn Srnrpn",
+      "source_pages": [
+        338
+      ]
+    },
+    {
+      "entity_id": "d8caf008-d9b7-5fcb-b3b2-cf2ceda78bd0",
+      "entity": "Compendium/Spells/Level 9/Tnur Porvuonpn",
+      "section": "Player's Handbook",
+      "source_heading": "Tnur Porvuonpn",
+      "source_pages": [
+        338
+      ]
+    },
+    {
+      "entity_id": "2781ac91-5ac3-5e55-9571-ee9d825524f2",
+      "entity": "Compendium/Spells/Level 1/UNsnnN Srnvrc.Nr",
+      "section": "Player's Handbook",
+      "source_heading": "UNsnnN Srnvrc.Nr",
+      "source_pages": [
+        339
+      ]
+    },
+    {
+      "entity_id": "f64e9411-43b3-5fd9-af9c-8258759a2bcb",
+      "entity": "Compendium/Spells/Level 3/Verrrprnrc Toucu",
+      "section": "Player's Handbook",
+      "source_heading": "Verrrprnrc Toucu",
+      "source_pages": [
+        340
+      ]
+    },
+    {
+      "entity_id": "52d6162a-1797-51c3-a437-c8104518c66b",
+      "entity": "Compendium/Spells/Level 4/Vlrnrouc Spnnnr",
+      "section": "Player's Handbook",
+      "source_heading": "Vlrnrouc Spnnnr",
+      "source_pages": [
+        340,
+        341
+      ]
+    },
+    {
+      "entity_id": "1272c4e3-1181-5cfd-b6c8-db24589e9428",
+      "entity": "Compendium/Spells/Level 2/Wl.norNe BoN»",
+      "section": "Player's Handbook",
+      "source_heading": "Wl.norNe BoN»",
+      "source_pages": [
+        343
+      ]
+    },
+    {
+      "entity_id": "3d0f8865-4346-56ca-828f-ae16661a9885",
+      "entity": "Compendium/Spells/Level 3/WrNo Warl",
+      "section": "Player's Handbook",
+      "source_heading": "WrNo Warl",
+      "source_pages": [
+        344
+      ]
+    },
+    {
+      "entity_id": "02b9ac06-e978-5b24-a241-770c1398dc80",
+      "entity": "Compendium/Spells/Level 9/Wrsn",
+      "section": "Player's Handbook",
+      "source_heading": "Wrsn",
+      "source_pages": [
+        344
+      ]
+    },
+    {
+      "entity_id": "b20ba83b-8f89-58ff-91cc-d3114b092851",
+      "entity": "Compendium/Spells/Cantrip/Won» oF RADTANCE",
+      "section": "Player's Handbook",
+      "source_heading": "Won» oF RADTANCE",
+      "source_pages": [
+        346
+      ]
+    },
+    {
+      "entity_id": "ac3939a6-59b2-558a-aa7c-b41605a2077d",
+      "entity": "Compendium/Spells/Level 6/Wono oF RECALL",
+      "section": "Player's Handbook",
+      "source_heading": "Wono oF RECALL",
+      "source_pages": [
+        346
+      ]
+    },
+    {
+      "entity_id": "5a53c090-d4dd-5771-b028-e7a74957ae21",
+      "entity": "Compendium/Spells/Level 1/WnernruL SMITE",
+      "section": "Player's Handbook",
+      "source_heading": "WnernruL SMITE",
+      "source_pages": [
+        346
+      ]
+    },
+    {
+      "entity_id": "7f650c8a-bef1-58b6-8203-27c87153ef0e",
+      "entity": "Compendium/Spells/Level 2/ZoNn oF TRUTH",
+      "section": "Player's Handbook",
+      "source_heading": "ZoNn oF TRUTH",
+      "source_pages": [
+        346
+      ]
+    },
+    {
+      "entity_id": "8b5faeec-35ba-5e77-aa0d-e71189139b05",
+      "entity": "Compendium/Creatures/Crr",
+      "section": "Player's Handbook",
+      "source_heading": "Crr",
+      "source_pages": [
+        350,
+        351
+      ]
+    },
+    {
+      "entity_id": "34c9dfe6-d8ac-55e0-bd45-436470facfa9",
+      "entity": "Compendium/Creatures/Elepnlrut",
+      "section": "Player's Handbook",
+      "source_heading": "Elepnlrut",
+      "source_pages": [
+        352
+      ]
+    },
+    {
+      "entity_id": "ba48009a-05a8-51f6-b9f0-5f2fb8c909f3",
+      "entity": "Compendium/Creatures/Qunsrr",
+      "section": "Player's Handbook",
+      "source_heading": "Qunsrr",
+      "source_pages": [
+        358
+      ]
+    },
+    {
+      "entity_id": "7ce08258-2aa4-5d7c-b983-7bc485d28b27",
+      "entity": "Compendium/Creatures/Suno Taopolr",
+      "section": "Player's Handbook",
+      "source_heading": "Suno Taopolr",
+      "source_pages": [
+        360
+      ]
     }
   ],
   "entity_presentation": "one-note-per-entity; one-card-per-source",
-  "source_pages_policy": "Rules and explanatory material; no generated entity catalogues"
+  "source_pages_policy": "Rules and explanatory material; no generated entity catalogues",
+  "book_import": {
+    "schema": 1,
+    "pdfHash": "3982c081fdf2831a21697bb4f4957dbc0e29452ba6a26cccc4499dc60cacf6a7",
+    "docHash": "6eddd85c724b13b60dde52e61dd3f69216ba6f6a8d065504cdcc9e816ba3e591",
+    "cards": {
+      "420f0824-bf33-555d-b5bf-3d4ebbed6245": {
+        "entityId": "420f0824-bf33-555d-b5bf-3d4ebbed6245",
+        "blockId": "block-1d7968a5b517e78883a0c282c02f6c06",
+        "blockHash": "9b04c3eb826ee696b8ef3b5ef1ba1ac3c9c8125971d5186935e3caafb23b041e",
+        "path": "Compendium/Creatures/Belsr oF THr Llruo.md",
+        "name": "Belsr oF THr Llruo",
+        "kind": "creature",
+        "fileHash": "efac6a86a91c6a9743957e77dab34dfd909794b3aadf9ee231fcbac04b7dccd7"
+      },
+      "5b77e837-a97b-53d0-873f-b79fffeece6e": {
+        "entityId": "5b77e837-a97b-53d0-873f-b79fffeece6e",
+        "blockId": "block-bbaa8eff98d0c42f37cfc3add527e890",
+        "blockHash": "dc96ea5da5bd4ea42e7709130fc02b4b3ecff55a8b6ecfc23c53ca5b52f746c3",
+        "path": "Compendium/Creatures/Belsr oF THr Sra.md",
+        "name": "Belsr oF THr Sra",
+        "kind": "creature",
+        "fileHash": "45a3f46714c45e6f3a0d5f4ff5c138d27375ddb4720879c1dad73e26643788fd"
+      },
+      "c2865573-b3b4-5003-bbff-893e4ef3856f": {
+        "entityId": "c2865573-b3b4-5003-bbff-893e4ef3856f",
+        "blockId": "block-2350642e4dd7cf679b75149fdb3e657c",
+        "blockHash": "c3f47520235f8ca34dbae9bf309460806427098aa3dbb348c8df9468b6687730",
+        "path": "Compendium/Character Options/Feats/01) Origin Feats/Lucrv.md",
+        "name": "Lucrv",
+        "kind": "feat",
+        "fileHash": "997cd26b35f7b184d97cefa70565bb4e1021d5ffe8ea7bd2881bc752f1497974"
+      },
+      "a31744c3-16b6-5957-9f70-10137140a752": {
+        "entityId": "a31744c3-16b6-5957-9f70-10137140a752",
+        "blockId": "block-0a82acc4ae49e3f5d0490b90daacbf71",
+        "blockHash": "0a5552a05ba815b8bac056315150939f60ac6c0084ea7996842275d50958495d",
+        "path": "Compendium/Character Options/Feats/01) Origin Feats/Mecrc INrrrerB.md",
+        "name": "Mecrc INrrrerB",
+        "kind": "feat",
+        "fileHash": "171aa35d6779a1bb88a5bf9bfa81d733ce4cf6b9d57a197db35fe5041114e079"
+      },
+      "1dfb90a6-67cb-5354-b32d-c33dce2f2ae1": {
+        "entityId": "1dfb90a6-67cb-5354-b32d-c33dce2f2ae1",
+        "blockId": "block-6d0f8208f66ab5141dcc3c64e3215ea2",
+        "blockHash": "6e017bc0af530058f3d6791f8911e8194df61021bea5be86ac88965508475450",
+        "path": "Compendium/Character Options/Feats/01) Origin Feats/MusrcreN.md",
+        "name": "MusrcreN",
+        "kind": "feat",
+        "fileHash": "ee479cf8dfad1ba4924bf0d038284ec8a775f3286df01e623a725d285364ef82"
+      },
+      "ec051af0-87f0-5995-8bb0-e48c7715cf4a": {
+        "entityId": "ec051af0-87f0-5995-8bb0-e48c7715cf4a",
+        "blockId": "block-33a5c6d2820d900c239b5fb640d91562",
+        "blockHash": "7eb83e856e24f5ab662e393a6d725c93981045d3994e5d8fdb5d88a33e431dc3",
+        "path": "Compendium/Character Options/Feats/01) Origin Feats/Sevl.cn Arrecrrn.md",
+        "name": "Sevl.cn Arrecrrn",
+        "kind": "feat",
+        "fileHash": "71e75b7497fe49f6abfdad9be411cb79925e864fcf07501946bf52a81dda4d73"
+      },
+      "69aed169-37dc-59dc-9165-da2d7251e563": {
+        "entityId": "69aed169-37dc-59dc-9165-da2d7251e563",
+        "blockId": "block-53468e46878d95770d8b32a2cd57e947",
+        "blockHash": "5b2d15805618449399acfa0b141a40d5bd4f1a078e1d0aa074734e57c5d3a352",
+        "path": "Compendium/Character Options/Feats/01) Origin Feats/Srrrrno.md",
+        "name": "Srrrrno",
+        "kind": "feat",
+        "fileHash": "8a1c104f8ab1abbfa7f4c4f43351ffefc9cdd1727a84067e4cb40572a5a57615"
+      },
+      "4a38e7ca-a98a-5e5b-ad06-05a0339af6a2": {
+        "entityId": "4a38e7ca-a98a-5e5b-ad06-05a0339af6a2",
+        "blockId": "block-2e56a61dbea0132c467780ee9497418e",
+        "blockHash": "06fea3a3c1ee2a8b5c33aa8e06f2aeaaa0868ec452d1faa7577b27156b097f68",
+        "path": "Compendium/Character Options/Feats/01) Origin Feats/Toucn.md",
+        "name": "Toucn",
+        "kind": "feat",
+        "fileHash": "3b9fb2b971c6b8d78abc7684071831e33f0bb8a4090ceabc8535e8d544ca7125"
+      },
+      "95f0f167-6326-5f50-a9a7-e841789e66bc": {
+        "entityId": "95f0f167-6326-5f50-a9a7-e841789e66bc",
+        "blockId": "block-313c9cbc1a90da999e195906ae4bed14",
+        "blockHash": "597b0b3f022bf49f97ac8b54c39193678588793a38778955f5c17247f246408e",
+        "path": "Compendium/Character Options/Feats/02) General Feats/Cnossnow Exprnr.md",
+        "name": "Cnossnow Exprnr",
+        "kind": "feat",
+        "fileHash": "3e56fe4656f25ace0b5b3ee138dba30e61b284b605a1cff18233021935793354"
+      },
+      "b2135245-68c0-5c01-8fce-a39fb73d9c15": {
+        "entityId": "b2135245-68c0-5c01-8fce-a39fb73d9c15",
+        "blockId": "block-8b1e0848a1e460ad085b9ba1f122b29f",
+        "blockHash": "fea516c22e95a4ac4baf6f51c37f1d345dd323e66bfc486403f19e7a9d91b0a4",
+        "path": "Compendium/Character Options/Feats/02) General Feats/DrrrNsrvn Dunrrsr.md",
+        "name": "DrrrNsrvn Dunrrsr",
+        "kind": "feat",
+        "fileHash": "249cc438758cf05c0553c41a317d9c5321b6db08c770c7879569a9ae2b6eea6b"
+      },
+      "30f9d22a-f788-528f-84af-1f48c15f22a2": {
+        "entityId": "30f9d22a-f788-528f-84af-1f48c15f22a2",
+        "blockId": "block-fcefb353c207e14aa3d68d211da3bffe",
+        "blockHash": "2c9790c2b5edd39ab202a42915b2205a28eaf4843bea3817d3a2925a6d0dba62",
+        "path": "Compendium/Character Options/Feats/02) General Feats/Duar'Wrnrorn.md",
+        "name": "Duar'Wrnrorn",
+        "kind": "feat",
+        "fileHash": "18ab2858f1cde9f010634652eeee76a80a981b9ecab0504ab828b79076aff187"
+      },
+      "65d321ba-1c2f-5234-bc03-d2f21ba76db7": {
+        "entityId": "65d321ba-1c2f-5234-bc03-d2f21ba76db7",
+        "blockId": "block-8b1779ea79fe559aa07fb15e45ea6189",
+        "blockHash": "fc4743a08a11ef99c96793e4a70c673684dc6670d1bedf75793aeb44fda51eb3",
+        "path": "Compendium/Character Options/Feats/02) General Feats/Dunanrr.md",
+        "name": "Dunanrr",
+        "kind": "feat",
+        "fileHash": "8c54bf3e7280ed0f9ba02dfabd8f3925a4808d9cd6960bf3d256c017503d33b3"
+      },
+      "08f23fd7-958d-50d6-9db8-298c96d968ae": {
+        "entityId": "08f23fd7-958d-50d6-9db8-298c96d968ae",
+        "blockId": "block-7eab5a89a7d7b75886fcc1eaa3c8ef97",
+        "blockHash": "9a483f38ba335c076033681ac15086ff8dab0918372b5edef4b2046ce3b6a648",
+        "path": "Compendium/Character Options/Feats/02) General Feats/ErnunNrelADEPT.md",
+        "name": "ErnunNrelADEPT",
+        "kind": "feat",
+        "fileHash": "3bf836f00389435edc57899e0ea39c75244426aae794d24f33572e9a01f7ec98"
+      },
+      "8d7f34fe-4418-56f1-9ef5-f2256c4bb294": {
+        "entityId": "8d7f34fe-4418-56f1-9ef5-f2256c4bb294",
+        "blockId": "block-1932468451942b3922fea8ab7680b687",
+        "blockHash": "029ea3a5578c1f7bf77bda29982aacbf9eb960baa6f9abf87df4303c292615cf",
+        "path": "Compendium/Character Options/Feats/02) General Feats/Fnv-ToucHno.md",
+        "name": "Fnv-ToucHno",
+        "kind": "feat",
+        "fileHash": "8b7703b217e96c0f6e5548fafdcdebcc716d0d40a6e8ed97d50fd0babae884a3"
+      },
+      "1297a6fb-34ae-58a1-adc5-b4961e9823ec": {
+        "entityId": "1297a6fb-34ae-58a1-adc5-b4961e9823ec",
+        "blockId": "block-08309c8d44fd119f14e594389c042b9c",
+        "blockHash": "434efdd30583c0e17be6464300364d1fdd6cbc333d4328f95bf78004fb907f6c",
+        "path": "Compendium/Character Options/Feats/02) General Feats/LrcnrrvAnuonno.md",
+        "name": "LrcnrrvAnuonno",
+        "kind": "feat",
+        "fileHash": "a4010822dc7ce1f7f3ff3294707c1df7b312c6b75a9b7eaa9c4156f7eb102d4b"
+      },
+      "b8f9e63f-8dca-5f88-a0cd-c65a4662bf1b": {
+        "entityId": "b8f9e63f-8dca-5f88-a0cd-c65a4662bf1b",
+        "blockId": "block-a7fa7c302179f4b9d7a0edcb270d0e5b",
+        "blockHash": "b3362e653939dfa4e78d0a8d5d8045b3ca2b691fe5f3a0da3cabc4630572ad52",
+        "path": "Compendium/Character Options/Feats/02) General Feats/Mn»ruu Anuon Mnsrnn.md",
+        "name": "Mn»ruu Anuon Mnsrnn",
+        "kind": "feat",
+        "fileHash": "341ca03de6668187e41f50e71da8763d4d994fe6faa3d6f5ac0c336f1be9b608"
+      },
+      "e8be7d7a-109e-5676-8d56-b7722ba2fe6a": {
+        "entityId": "e8be7d7a-109e-5676-8d56-b7722ba2fe6a",
+        "blockId": "block-db0e0ecf8e4c5eb556233232e3028572",
+        "blockHash": "c5d5a0e9416b468f75e5beeacb568673575b46127738244a7a2008fc13acce30",
+        "path": "Compendium/Character Options/Feats/02) General Feats/Snepow-ToucHED.md",
+        "name": "Snepow-ToucHED",
+        "kind": "feat",
+        "fileHash": "b121dd3bd34c351f69fbf503de4515009a1bf68a6397c8f0dbaa3ce96940b6c8"
+      },
+      "7c85702a-e065-59dd-8aab-d17870a77691": {
+        "entityId": "7c85702a-e065-59dd-8aab-d17870a77691",
+        "blockId": "block-8b11535523be58d8dae5b1e861e3920c",
+        "blockHash": "92bd037179b75bde0b451d4b710e74d8807ae02cfa0f573ccd2d7c163a28cde5",
+        "path": "Compendium/Character Options/Feats/02) General Feats/SuanpsuoorER.md",
+        "name": "SuanpsuoorER",
+        "kind": "feat",
+        "fileHash": "de7219830f4c0ede8142499bba90430a7d90d572be855388d16bdb431259194c"
+      },
+      "5cfc9bb4-4230-50d8-bc4e-049f918d2e8d": {
+        "entityId": "5cfc9bb4-4230-50d8-bc4e-049f918d2e8d",
+        "blockId": "block-2bab30712b28016370df5a1d7cc2c509",
+        "blockHash": "9aa4e30c2e713af8e9b6c28df63e8e401bcd02b58e8b28a952564be1f94c9ebf",
+        "path": "Compendium/Character Options/Feats/02) General Feats/Srrrr Expnnr.md",
+        "name": "Srrrr Expnnr",
+        "kind": "feat",
+        "fileHash": "c9b60523e7aa66b2c8f2116fb8c32cad3d680f81746f6373d404a7738b4cfb0e"
+      },
+      "ed81426c-39ed-5dfb-89ae-6e1d5b1a8049": {
+        "entityId": "ed81426c-39ed-5dfb-89ae-6e1d5b1a8049",
+        "blockId": "block-53d64e8a2aeda3c9cfeb4f9da77756ee",
+        "blockHash": "fe0b14f4d6d55c47c16c63169fe7de2ef31843bea7762d2a55f2dbf49410c46f",
+        "path": "Compendium/Character Options/Feats/02) General Feats/Spnnov.md",
+        "name": "Spnnov",
+        "kind": "feat",
+        "fileHash": "cfb081d6821369f8b08d61f857ca9fef33ac8513146fd70d8215cef121db555c"
+      },
+      "aab217bb-d0f9-58b2-bb6e-518a72951b6a": {
+        "entityId": "aab217bb-d0f9-58b2-bb6e-518a72951b6a",
+        "blockId": "block-4408f1abc0f8a6d73db5192cd92ea513",
+        "blockHash": "243bd31bb9a087e085e5dfc28d2c85cc3ac6d834c98768e97abb1748abbbf1c5",
+        "path": "Compendium/Character Options/Feats/02) General Feats/Cesrnn.md",
+        "name": "Cesrnn",
+        "kind": "feat",
+        "fileHash": "d2d46316457e8a4104995c26d2fc4d6e449d4288b4dfa0278591da0e727f5ba4"
+      },
+      "6f1c03dd-6654-5670-9371-2fe5d40a63af": {
+        "entityId": "6f1c03dd-6654-5670-9371-2fe5d40a63af",
+        "blockId": "block-7d0ef5b8337a40469df0172c6818cbc3",
+        "blockHash": "af19bfc655c46558f92762c5e9db91b6d9b8caff9d17cf1a6e596dd320139c1e",
+        "path": "Compendium/Character Options/Feats/02) General Feats/WrepoN Mesrrn.md",
+        "name": "WrepoN Mesrrn",
+        "kind": "feat",
+        "fileHash": "dc7f50023bade286b1a0da580a300b8e7cb9c37486fa7f497667ddb8b49c3157"
+      },
+      "4d03e090-33fa-5ff6-a2d7-25508b08e7a2": {
+        "entityId": "4d03e090-33fa-5ff6-a2d7-25508b08e7a2",
+        "blockId": "block-94d25d6ff80eacdaf44ec0f0abe6f0bd",
+        "blockHash": "469c5473658ff890e5d6a3a52bda17c20ebdb3ab1f58eeaf191e6a0f0de7c9cd",
+        "path": "Compendium/Character Options/Feats/03) Fighting Style Feats/Ancnrnv.md",
+        "name": "Ancnrnv",
+        "kind": "feat",
+        "fileHash": "7506c826edb976bd8e4a904a7d79788b1ca2456c8dda91d1e211f3cf4a9b67c7"
+      },
+      "e5af2962-8764-5d08-aecf-d302a18bc84d": {
+        "entityId": "e5af2962-8764-5d08-aecf-d302a18bc84d",
+        "blockId": "block-ce487fc156deddb22111d67b56ab3a8d",
+        "blockHash": "4220f6ca6770dbbf062be9c319cb368d7ac0fb1477d1d87e9da2f338705961b1",
+        "path": "Compendium/Character Options/Feats/03) Fighting Style Feats/DnrnNsn.md",
+        "name": "DnrnNsn",
+        "kind": "feat",
+        "fileHash": "6cb08ba7d1a732f7bb16a8cfc6301975c129866be86aefeee5b23fe3a015fff4"
+      },
+      "8a6a9ae0-6634-5f14-a103-9fdb721c3d02": {
+        "entityId": "8a6a9ae0-6634-5f14-a103-9fdb721c3d02",
+        "blockId": "block-73ac95aa07662b2aa6183e07dc1a0d2c",
+        "blockHash": "b8908e4412c42432aeb283decd71a54738a133e7e90389aba8c4a52e23d81af3",
+        "path": "Compendium/Character Options/Feats/03) Fighting Style Feats/DuBrrNc.md",
+        "name": "DuBrrNc",
+        "kind": "feat",
+        "fileHash": "0965e6dc968e54a1de6441b617f93b4f5774316a160a15c7939cdb7c9c1e3856"
+      },
+      "8a762a6d-4536-5d91-8cf9-842c93ebd33f": {
+        "entityId": "8a762a6d-4536-5d91-8cf9-842c93ebd33f",
+        "blockId": "block-3cde104b459580f31c3ea5b7bda91cb4",
+        "blockHash": "2df37fbb57851d514c7ac97197e63a81ea3e3b26d0314cc7769821d258fb013f",
+        "path": "Compendium/Character Options/Feats/03) Fighting Style Feats/Gnner'W-napoN FrcntrNG.md",
+        "name": "Gnner'W-napoN FrcntrNG",
+        "kind": "feat",
+        "fileHash": "edca7286918be0c7a6f5b8af07d18a2739a361ce0c349459e52450e9a167e3b4"
+      },
+      "e369985c-f634-5b9a-a8ee-7625749856d8": {
+        "entityId": "e369985c-f634-5b9a-a8ee-7625749856d8",
+        "blockId": "block-7540d3fa5df1b6ac4e8b3fa59e6be475",
+        "blockHash": "72d93960e611fb152072a9a40023ff13d768f8046cc7b74f640f708d46585d1d",
+        "path": "Compendium/Character Options/Feats/03) Fighting Style Feats/INrnncrprroN.md",
+        "name": "INrnncrprroN",
+        "kind": "feat",
+        "fileHash": "b30de4606031bd9ac0898cdbe1fbbcc7271c22481ea1171292c39edc0824d953"
+      },
+      "dfe04df7-9550-5b39-9e30-a2d6df6c1490": {
+        "entityId": "dfe04df7-9550-5b39-9e30-a2d6df6c1490",
+        "blockId": "block-6d8c208edaa86ec2bdd8cff8961c70a0",
+        "blockHash": "29659bf9f02f2cc2b0f0d0532fa3859c67b10df38378e2e3fd5e1b6ac3f08a52",
+        "path": "Compendium/Character Options/Feats/04) Epic Boon Feats/BooN oF CoMBAT Pnownss.md",
+        "name": "BooN oF CoMBAT Pnownss",
+        "kind": "feat",
+        "fileHash": "1ef964df8a349aebe60f0984540b9b3def3797ffe490a83876e7adfb5a22c23d"
+      },
+      "d257625b-ba7c-5783-9229-49c55a02a699": {
+        "entityId": "d257625b-ba7c-5783-9229-49c55a02a699",
+        "blockId": "block-05f81f68c5a7c642d5eaeb0c380a167b",
+        "blockHash": "13ba550dffa45d06f4e89dd8687051c99c6fd06b64acb6cdbbe8f06608c7294a",
+        "path": "Compendium/Character Options/Feats/04) Epic Boon Feats/Ability Score lncrease. Increase one ability score of.md",
+        "name": "Ability Score lncrease. Increase one ability score of",
+        "kind": "feat",
+        "fileHash": "c3276ab0903a9b09f5e2df8c2ada89ea6a34ba8560848982ee866cd62c84c7f2"
+      },
+      "2c15005b-f900-5d92-9a80-69ae44b29e7f": {
+        "entityId": "2c15005b-f900-5d92-9a80-69ae44b29e7f",
+        "blockId": "block-8d987ed382fcd7bc68e8241940b2ffea",
+        "blockHash": "1614da7f0b60cc60a22ecabc1af1298dd4c1a8ba271642ff147016a2ab4c6b17",
+        "path": "Compendium/Character Options/Feats/04) Epic Boon Feats/BooN or InnBsrsrrBLE On'r'nxsn.md",
+        "name": "BooN or InnBsrsrrBLE On'r'nxsn",
+        "kind": "feat",
+        "fileHash": "ca0b54bb0bfe3a9cccfb6d9dfd71f2610e10f4d859c757275bdb813f35fa167e"
+      },
+      "b7d984de-3490-5ada-9b4c-c8dd955ad565": {
+        "entityId": "b7d984de-3490-5ada-9b4c-c8dd955ad565",
+        "blockId": "block-530dceed845218facf74b7b03230c3d6",
+        "blockHash": "71fba132137698376aa673c2b5735edc5fb3e5a7118400ab8c94573c3e276c1c",
+        "path": "Compendium/Character Options/Feats/04) Epic Boon Feats/BooN oF REcovERY.md",
+        "name": "BooN oF REcovERY",
+        "kind": "feat",
+        "fileHash": "779ec022b21530b955df508e62bba01dec6b3f517457289e1450958aeb7e6438"
+      },
+      "cdee7fc9-121e-531b-941f-cbf707f3d06f": {
+        "entityId": "cdee7fc9-121e-531b-941f-cbf707f3d06f",
+        "blockId": "block-f76cc0264f9a4fb4dc7864e0740b89f0",
+        "blockHash": "80f0eef68388a0cce96b5ba92972b99ab86b790367d12953b2a6d7374d8349b9",
+        "path": "Compendium/Character Options/Feats/04) Epic Boon Feats/BooN oF SKrLL.md",
+        "name": "BooN oF SKrLL",
+        "kind": "feat",
+        "fileHash": "af2c4e44cbd3b45505c19cdfd748a9d7fbe56d6dc03de676b591eebe59019ed0"
+      },
+      "8e2c5509-ff88-52e9-9a18-a9d925f808d1": {
+        "entityId": "8e2c5509-ff88-52e9-9a18-a9d925f808d1",
+        "blockId": "block-a663e4c9abb0e45f3959b3f889e3557b",
+        "blockHash": "a7d35d22245879ccba00c7fc6127a0a298c2e96c8015cb0980856a5857fcc709",
+        "path": "Compendium/Character Options/Feats/04) Epic Boon Feats/BooN oF SPELL RBcerr.md",
+        "name": "BooN oF SPELL RBcerr",
+        "kind": "feat",
+        "fileHash": "698d4584748fd1dc0d09da8c23ec81645ad9edc910c0bf36f64321294b360398"
+      },
+      "240696c3-7484-5432-b365-d55df1eba1e8": {
+        "entityId": "240696c3-7484-5432-b365-d55df1eba1e8",
+        "blockId": "block-4550b01c9be3f0a7594aa2b0473fd6fd",
+        "blockHash": "f2b8b23b3d28c5c74acd0a0316d25bc09a7839e4e8189f9f0d3b91d31f278abe",
+        "path": "Compendium/Character Options/Feats/04) Epic Boon Feats/Boou oF THE Nrcnr Sprnrr.md",
+        "name": "Boou oF THE Nrcnr Sprnrr",
+        "kind": "feat",
+        "fileHash": "1ebb2ccb6b9ef286fafdce551680cc331ca45f1f7ea9f63a63300bd050bb6d38"
+      },
+      "7e54a6d7-0060-50dd-897f-1248f6e5000a": {
+        "entityId": "7e54a6d7-0060-50dd-897f-1248f6e5000a",
+        "blockId": "block-8fa0fe2ab8bc421b33cc9d2a3d08c4eb",
+        "blockHash": "f77521f666dbe96d782df69c841c95ce6028282f2beb1f56927b375e6f77a6e4",
+        "path": "Compendium/Character Options/Feats/04) Epic Boon Feats/Boon of Truesight.md",
+        "name": "BooN oF TRUESIGHT",
+        "kind": "feat",
+        "adopted": true,
+        "extractedHash": "fc69d9e463f1b3cd3c27eca67f087faba8a9ba0418ee3586fc929e4563f4ba94"
+      },
+      "8eacb310-7c3c-5b82-b478-9c75c36dc9ca": {
+        "entityId": "8eacb310-7c3c-5b82-b478-9c75c36dc9ca",
+        "blockId": "block-fc97f75002ef1eb0b5e360ceaf426e33",
+        "blockHash": "a0786a21b1026b3b80db43f3f9a08de9b9df87854fde1dd0a19868b947ec9e27",
+        "path": "Compendium/Spells/Cantrip/Acro Splesu.md",
+        "name": "Acro Splesu",
+        "kind": "spell",
+        "fileHash": "a2fe3615abc2e1e29b63ff0e8652c20e7408549c281648c6031d647085063bde"
+      },
+      "d62a45a9-a3f7-592e-9924-17780a963f45": {
+        "entityId": "d62a45a9-a3f7-592e-9924-17780a963f45",
+        "blockId": "block-f0ab06fc94de9b6905654f1fb126751b",
+        "blockHash": "b449318e6b3a3ecb03e438f0c0e2092457dfaa7a4f400377978af3e494dc8eca",
+        "path": "Compendium/Spells/Level 1/Arenu.md",
+        "name": "Arenu",
+        "kind": "spell",
+        "fileHash": "42026a40d25a5c39a3f5965d57608bf505b5deb43be742c0f3f8b94583ee2510"
+      },
+      "08548bb6-ab62-54cc-a7f6-d0b5befae67b": {
+        "entityId": "08548bb6-ab62-54cc-a7f6-d0b5befae67b",
+        "blockId": "block-115659980ced4e66cf4da65d1f37e74d",
+        "blockHash": "057d067375253d8b107e31a7e6cb1f4c19c822e95e2664771211bf1e3ae374b0",
+        "path": "Compendium/Spells/Level 2/Arrrn Snrr.md",
+        "name": "Arrrn Snrr",
+        "kind": "spell",
+        "fileHash": "273fc54a08eba85f26b7818c6f2987ee5c8d083ad73117bba485d070051a01d1"
+      },
+      "294ccd7f-872f-5ca4-a7d4-af70acf6a7b5": {
+        "entityId": "294ccd7f-872f-5ca4-a7d4-af70acf6a7b5",
+        "blockId": "block-115edc33d5970df9550b8e7bba76ce62",
+        "blockHash": "ee5b4460236e4e94924fb6e2fd5c78b9c5972172ee11b7766b3fa5c980eaa49d",
+        "path": "Compendium/Spells/Level 5/ANrrurn SuBu.md",
+        "name": "ANrrurn SuBu",
+        "kind": "spell",
+        "fileHash": "c6bc01ed92b628c590deb7618dccb3c6b4a1e74fed63c1c033a1e850efe192a8"
+      },
+      "045aefbe-21b5-5686-a305-9c178536351d": {
+        "entityId": "045aefbe-21b5-5686-a305-9c178536351d",
+        "blockId": "block-337e32b2165283c1c0a0ba3afc587220",
+        "blockHash": "0122da1cc696cc35ceff4ab378a35ccb603dfc1cca21f36f932b66c8b862fea0",
+        "path": "Compendium/Spells/Level 8/ANrruecrc Frnr».md",
+        "name": "ANrruecrc Frnr»",
+        "kind": "spell",
+        "fileHash": "c83fae84aaa8d29cd0fd481faa544f5b24ebeba7ab9150f9555d9d61c403f378"
+      },
+      "9fdb4cc2-666b-5cc3-8190-1c5bddaac61a": {
+        "entityId": "9fdb4cc2-666b-5cc3-8190-1c5bddaac61a",
+        "blockId": "block-88329533a7e2c472c8ae6c1a4b28d26a",
+        "blockHash": "c93ffbecfd46d4135e695bd5e9202792b78e6b9161f2774ab39843f52f808e07",
+        "path": "Compendium/Spells/Level 4/BeNrsnunNr.md",
+        "name": "BeNrsnunNr",
+        "kind": "spell",
+        "fileHash": "e28f5ae30e513ec0c88d7e5bc82661a476b56818b305e39c3d3fcae19e822882"
+      },
+      "9da6d7f2-780e-506a-9a2f-e31e1faff5de": {
+        "entityId": "9da6d7f2-780e-506a-9a2f-e31e1faff5de",
+        "blockId": "block-4884083550dd3f9227a3fbea360d027b",
+        "blockHash": "25f4f4cf4557ba6f56b13939f3c35992eb028a637dd58afae10787aadf06c706",
+        "path": "Compendium/Spells/Level 3/BnacoN oF HoPE.md",
+        "name": "BnacoN oF HoPE",
+        "kind": "spell",
+        "fileHash": "1090a8efe892de48b1cca3df39d96b3f39f9373cc518c7023eaa6d1396ae15de"
+      },
+      "a3872a75-b06e-5181-a507-17a4da38a323": {
+        "entityId": "a3872a75-b06e-5181-a507-17a4da38a323",
+        "blockId": "block-e20a38b6b388a1cdfccf658f20adcd38",
+        "blockHash": "ecb1d1888e5cf11014976e8950d86b0b57096fc3acaf40a7cb2b7bc7441cb86c",
+        "path": "Compendium/Spells/Level 8/BrnuoprrMENT.md",
+        "name": "BrnuoprrMENT",
+        "kind": "spell",
+        "fileHash": "c5d7ec0f2bc692cc129262253a9c76fe9687a727925e4b2ac61fc1f9142bd2d5"
+      },
+      "fa50e15d-2192-52b0-9bfd-3ea0d5d5fdd9": {
+        "entityId": "fa50e15d-2192-52b0-9bfd-3ea0d5d5fdd9",
+        "blockId": "block-69fcdf20feb7d2465e44b899f9b8c89a",
+        "blockHash": "eb4ff11c68da8e44edb2cbf86194e2a99cb3e4b46d84dd720666cde77cf221b3",
+        "path": "Compendium/Spells/Level 6/Breor Bennrtn.md",
+        "name": "Breor Bennrtn",
+        "kind": "spell",
+        "fileHash": "1617748bfd34464c18770d6bd17251814650d6f183eb786746022b4eafb80f36"
+      },
+      "bdd3d912-160b-5c98-81cb-0b86d2eb5a51": {
+        "entityId": "bdd3d912-160b-5c98-81cb-0b86d2eb5a51",
+        "blockId": "block-a1f6423b920b3b22f3ebcdfd0f044ea8",
+        "blockHash": "028d413c2c4d9aebccfbe6d3d2c4762f8b323e14d1f46d11cb5cf8ebbe258bc2",
+        "path": "Compendium/Spells/Level 1/Brrss.md",
+        "name": "Brrss",
+        "kind": "spell",
+        "fileHash": "86078eb022bc6fca5e77de6eb7b85d62ad6dbf08d86229770dcd731cfc73524d"
+      },
+      "b0b5ee56-c1be-5ce6-bb2c-5d4cd92dea42": {
+        "entityId": "b0b5ee56-c1be-5ce6-bb2c-5d4cd92dea42",
+        "blockId": "block-2c31422d2662ad038715237091ef092a",
+        "blockHash": "24fc49c17397e921c501ef79184f461f3b27b1ce03a813f6f11772a5e6fafe35",
+        "path": "Compendium/Spells/Level 4/Bucnr.md",
+        "name": "Bucnr",
+        "kind": "spell",
+        "fileHash": "51aee3b2f3c2be3de9d5a7273571b0b1474c0a454cb4381ccf3af05b8e90ef04"
+      },
+      "b4f5a1b7-4121-5362-9466-67e6bee6eec3": {
+        "entityId": "b4f5a1b7-4121-5362-9466-67e6bee6eec3",
+        "blockId": "block-9767b1eeee18fae5351fe4795c1fe258",
+        "blockHash": "af6d052ef5c509dfbe42d6fbe66522d884d00cb89128a3e7cf0dfe4d9b6fab5f",
+        "path": "Compendium/Spells/Level 3/BrrNorNG Surrn.md",
+        "name": "BrrNorNG Surrn",
+        "kind": "spell",
+        "fileHash": "f5cc9a05cb93b7ebb6c403e3e072532a277ea5eef9093044a4ffcadaf3f7531a"
+      },
+      "18ffdfc1-dc4e-5900-bcc1-179c73e01889": {
+        "entityId": "18ffdfc1-dc4e-5900-bcc1-179c73e01889",
+        "blockId": "block-1b9c6e1263142134115e4569e40ac06f",
+        "blockHash": "61ee2b58dd81c48a8047173186fa1db8e8036a498befb3de19cf64884097117b",
+        "path": "Compendium/Spells/Level 3/Brrrr.md",
+        "name": "Brrrr",
+        "kind": "spell",
+        "fileHash": "fe0e4bc26ce3401a5858d9c9e95e885b90d068e7a9ee968e235e9174bd7a0391"
+      },
+      "b735f86a-690a-5ed6-97ad-6dc861bd30fd": {
+        "entityId": "b735f86a-690a-5ed6-97ad-6dc861bd30fd",
+        "blockId": "block-37019cfc40c42d5b3d8e251d06895578",
+        "blockHash": "5b486c27651b361b74038e41bb0271454a0ed7914c020320caf39da299e48ec0",
+        "path": "Compendium/Spells/Level 6/CnarN LrcnrNrNc.md",
+        "name": "CnarN LrcnrNrNc",
+        "kind": "spell",
+        "fileHash": "ca61ab2bc64f7388787b7eeec896b0aa06e2cdc2ad9ef4349010f15ba4f63a6f"
+      },
+      "78f2bc52-a72b-5f28-a004-92aa7cd034dd": {
+        "entityId": "78f2bc52-a72b-5f28-a004-92aa7cd034dd",
+        "blockId": "block-53896f79e66430ea71cc93c9cfa7602e",
+        "blockHash": "f75c960ad637588590febcf2971a3579f591aaa2c788d84db7b247fa32ed714a",
+        "path": "Compendium/Spells/Level 8/Cloun.md",
+        "name": "Cloun",
+        "kind": "spell",
+        "fileHash": "5d6225da29ac54faedf6e44baa0297e99288c6f189852eca1671dd8bb3a870d9"
+      },
+      "2a3ab172-4f91-5b31-b27f-f0ca9e0c8a48": {
+        "entityId": "2a3ab172-4f91-5b31-b27f-f0ca9e0c8a48",
+        "blockId": "block-d800a4dcefe5038d76cd44347c309b76",
+        "blockHash": "9c45550ebd0a4e893ee955b52382b5d3f2527d062751163749cf013cb1ef191c",
+        "path": "Compendium/Spells/Level 2/Crouu oF DAGGERs.md",
+        "name": "Crouu oF DAGGERs",
+        "kind": "spell",
+        "fileHash": "4bed2444bd9dcedcf302d7e9701720772a03f34033a86d65d16958be0170c8cd"
+      },
+      "f0d781fe-b593-5044-a6cc-09e706933be1": {
+        "entityId": "f0d781fe-b593-5044-a6cc-09e706933be1",
+        "blockId": "block-ba4abc19aeb94cf3e5ac63ecdb6f8ab8",
+        "blockHash": "0c85ac4917909e0b99852006e8e880af508dbd189400b9b054457fc73400f43c",
+        "path": "Compendium/Spells/Level 1/CourrreNo.md",
+        "name": "CourrreNo",
+        "kind": "spell",
+        "fileHash": "7ae3afd3470ca29e47bd71e7ef6cbe259e7a8d0dab87d6dba3e750749496da2d"
+      },
+      "556f7a88-486e-5e52-93ed-fc7aabb6795e": {
+        "entityId": "556f7a88-486e-5e52-93ed-fc7aabb6795e",
+        "blockId": "block-52e3bade90f6cfc77df9f8e311b0795e",
+        "blockHash": "5615b4f7d8765ca24176b501ad909e403b26414d5df908f82c7b91e1a68a4762",
+        "path": "Compendium/Spells/Level 5/CoN;unr ErnunNrar.md",
+        "name": "CoN;unr ErnunNrar",
+        "kind": "spell",
+        "fileHash": "a54885806f073f4427d207c2b63e081c47c81fc9f576dc508af8e948f1c52676"
+      },
+      "1a92a2c0-2a83-5d53-bf1f-c40c08b78d54": {
+        "entityId": "1a92a2c0-2a83-5d53-bf1f-c40c08b78d54",
+        "blockId": "block-c126c6c6754ec51853936a9fc596ed22",
+        "blockHash": "9d1cc43f7356dca15fc0a8ad7b555e85a10bfc83585b9fce207d93daa6f4ea3d",
+        "path": "Compendium/Spells/Level 4/CoN;unn MrNon ErnrranNmrs.md",
+        "name": "CoN;unn MrNon ErnrranNmrs",
+        "kind": "spell",
+        "fileHash": "8abdbb29a2089093e9cd80a349e4a59e0ec478ac205d806a3ee0233979282e3e"
+      },
+      "b5025766-1bac-5aa7-839f-ab6349467196": {
+        "entityId": "b5025766-1bac-5aa7-839f-ab6349467196",
+        "blockId": "block-f90e358b0b76bd6c187a05636fa73e6c",
+        "blockHash": "f64a5961981715ce4a1c13db8046272f8bb5ea54c72aa2f272ca9d2514c5fd23",
+        "path": "Compendium/Spells/Level 8/CoNrnor'WrerHnn.md",
+        "name": "CoNrnor'WrerHnn",
+        "kind": "spell",
+        "fileHash": "a2116a73c0d4d92891acc0b752be7f08c29b2b8d6563d55ae2dd75f4e21ffd7c"
+      },
+      "f2520879-33d9-5a13-9982-0228100e82c0": {
+        "entityId": "f2520879-33d9-5a13-9982-0228100e82c0",
+        "blockId": "block-2af68242cfe1f0b74a30d2eb2ab1981c",
+        "blockHash": "b3daa653f1ca81a4b2120f4f868c97a3419b610662277384d5f7c250a5a1341d",
+        "path": "Compendium/Spells/Level 2/CnowN oP MADNESS.md",
+        "name": "CnowN oP MADNESS",
+        "kind": "spell",
+        "fileHash": "19783dff8431d6df1bc8f0151f0eda855e171e3255e52fb42ac43b585fd0b76d"
+      },
+      "ac14acec-f7c9-503c-9ed5-6510462b5fb1": {
+        "entityId": "ac14acec-f7c9-503c-9ed5-6510462b5fb1",
+        "blockId": "block-b9a9f70ef4109d860391f92f270eb757",
+        "blockHash": "b767b55814031013b8141ec763edfa1fbf4801859e18caf4fe34c8b7c70b2326",
+        "path": "Compendium/Spells/Level 3/Cnusaonn's MeNTtB.md",
+        "name": "Cnusaonn's MeNTtB",
+        "kind": "spell",
+        "fileHash": "3a06a5ff9b2966c9837c29c85b3b1d463ac6cdf5d385ca5070c310e16f10a661"
+      },
+      "c62cd00d-8b15-577d-9975-aff1a952c4dd": {
+        "entityId": "c62cd00d-8b15-577d-9975-aff1a952c4dd",
+        "blockId": "block-c56c77a109dc01b8a46b602464d0206a",
+        "blockHash": "385ffc43508af02f35b416d563ee6c28e1852a3ab0de0e515316f5a89d91f62b",
+        "path": "Compendium/Spells/Level 1/Cunn WouNos.md",
+        "name": "Cunn WouNos",
+        "kind": "spell",
+        "fileHash": "f6c0a36c01b1e24d9d46e87a72102cbf3c1960d369f86f84251808d45a9d594e"
+      },
+      "e4a0da36-fe76-5ceb-8506-37e9c3fede4d": {
+        "entityId": "e4a0da36-fe76-5ceb-8506-37e9c3fede4d",
+        "blockId": "block-1e230064b84957526b0dec7366bc1d30",
+        "blockHash": "604c8fca1b51739f54a829123110cabc19eeb69199abbfa9de210d46085cfb54",
+        "path": "Compendium/Spells/Level 4/Dr.a.rn'Wenp.md",
+        "name": "Dr.a.rn'Wenp",
+        "kind": "spell",
+        "fileHash": "0485df904502d433c979db1750b255fbd2d9008382c697c8648861426fd87e93"
+      },
+      "7ad54695-5c84-5c7a-8928-6b5a52e04211": {
+        "entityId": "7ad54695-5c84-5c7a-8928-6b5a52e04211",
+        "blockId": "block-5edbedeb638ab33647ac6b5d7d198a73",
+        "blockHash": "c4e1c48f7bc5772092a3908f35d9aa1b3893b6f904be59981078498e493fd915",
+        "path": "Compendium/Spells/Level 7/Drr,avrp Blesr Frnnnerr.md",
+        "name": "Drr,avrp Blesr Frnnnerr",
+        "kind": "spell",
+        "fileHash": "3ed62df65c1a6c29d370481b829e323b9f42175a568b5d3b8bbc8b3b29f4e215"
+      },
+      "92b790cd-44ab-532b-8921-50350f7153cd": {
+        "entityId": "92b790cd-44ab-532b-8921-50350f7153cd",
+        "blockId": "block-2761762b629bd6eb9a12b5bf5a2537ee",
+        "blockHash": "3bf24f1ba470c5de983dee261c3cb102373b10198da47d4d829d6e5d0ab3c9e2",
+        "path": "Compendium/Spells/Level 8/DnurpreNr.md",
+        "name": "DnurpreNr",
+        "kind": "spell",
+        "fileHash": "b8a88b94c2ce25e24506eb1b42af42e55c036b7225563ebb3802653908f608e6"
+      },
+      "9ad0b620-b4a5-52d6-a2b8-6ccfacaa5efb": {
+        "entityId": "9ad0b620-b4a5-52d6-a2b8-6ccfacaa5efb",
+        "blockId": "block-2be4d62679baeb0723bebad7f8d8048c",
+        "blockHash": "9e042f8abc6be5dc50a59d7a0fffe151fc6982cf677eb41f3ae9efc9208e333f",
+        "path": "Compendium/Spells/Level 5/DnsrnucrrvE WAVE.md",
+        "name": "DnsrnucrrvE WAVE",
+        "kind": "spell",
+        "fileHash": "d6893bc33f3a698adf291a0c60421fb277a8e2f41e0039d8c5f22e792e314409"
+      },
+      "e471692a-7f36-5d97-80bb-75eff4cc12d9": {
+        "entityId": "e471692a-7f36-5d97-80bb-75eff4cc12d9",
+        "blockId": "block-0cf535bfcdf45e785a58d3f2a2ec6a64",
+        "blockHash": "7541babab79a51ce235e4187088e77384b0092e733825f50a7a95cbcec7e06d3",
+        "path": "Compendium/Spells/Level 1/Dnrncr Evrr eNo Gooo.md",
+        "name": "Dnrncr Evrr eNo Gooo",
+        "kind": "spell",
+        "fileHash": "4069742b208bc2cdde7c7f4dca9b295b5608a1bdf64269825df165fbc715b464"
+      },
+      "4433f7da-8949-510a-a813-3c62eb01ed83": {
+        "entityId": "4433f7da-8949-510a-a813-3c62eb01ed83",
+        "blockId": "block-a999c9e766a3da4d86048339c4b2bfdd",
+        "blockHash": "9e8234b1eaa441772738f3925a804a9db20ffc2adb2b60531cdb76b7e498af90",
+        "path": "Compendium/Spells/Level 8/Douruarr MoNsrnn.md",
+        "name": "Douruarr MoNsrnn",
+        "kind": "spell",
+        "fileHash": "21cd350e46c5ff1c33349b1c2720e88152918560b910b50c497ffdade75ef689"
+      },
+      "1c8bcb80-95cb-56ea-9494-5656e2a1176f": {
+        "entityId": "1c8bcb80-95cb-56ea-9494-5656e2a1176f",
+        "blockId": "block-9dde8232082876d0d28a6eeaddc15249",
+        "blockHash": "eca5cd24ba367ce7b4f3cdabd94134e15f5a2d741ff44f331516e4f0d9190208",
+        "path": "Compendium/Spells/Level 8/ErnuBNrerrslvt.md",
+        "name": "ErnuBNrerrslvt",
+        "kind": "spell",
+        "fileHash": "3dcdea7757bac421b91ab2e98a7ccf77a666434ed097ffa09ff9f7472461c09e"
+      },
+      "f6935557-a9d2-527e-92a2-81c4fbf92aee": {
+        "entityId": "f6935557-a9d2-527e-92a2-81c4fbf92aee",
+        "blockId": "block-b9d66abb27d1491b214faae743a45a00",
+        "blockHash": "704957f39b1d7979e06a9a08d9813bc452665a8c5c2ed4a74da04809aa814a53",
+        "path": "Compendium/Spells/Level 2/ENrHnerr.md",
+        "name": "ENrHnerr",
+        "kind": "spell",
+        "fileHash": "61958bcc1f966d4b7500e2276a6c4356f215d7cf7824ec7678f5029e11af1736"
+      },
+      "05a85178-5930-5cf8-ae3f-8dbacc2d3992": {
+        "entityId": "05a85178-5930-5cf8-ae3f-8dbacc2d3992",
+        "blockId": "block-47a1079e7a498cf941b96ece8d2e5507",
+        "blockHash": "e937fc6bb5dacdca11f9973eaea7251b01da731be2f123228f64603909a6c558",
+        "path": "Compendium/Spells/Level 7/ErnnnrerNnss.md",
+        "name": "ErnnnrerNnss",
+        "kind": "spell",
+        "fileHash": "71ddf77c248a7636a69bc760e517f1914380da7c1b8d1d7f45766dfc1caa8f4e"
+      },
+      "7e2f83d0-bfb5-5832-8701-864d46001dba": {
+        "entityId": "7e2f83d0-bfb5-5832-8701-864d46001dba",
+        "blockId": "block-b1b5b6e738b5f1a14a4561252a213f2c",
+        "blockHash": "a8e1721dede8c7d710bf07f49d5e86f5734feee83cc9f8d604dd6e6ff5f8a217",
+        "path": "Compendium/Spells/Level 4/Fennrcerr.md",
+        "name": "Fennrcerr",
+        "kind": "spell",
+        "fileHash": "3b000d3c80c120dd341e8d00ed4d48855daca87a092559d090517035d4561086"
+      },
+      "fb84ae7c-8e23-5dc1-be5f-6811d52e12d8": {
+        "entityId": "fb84ae7c-8e23-5dc1-be5f-6811d52e12d8",
+        "blockId": "block-a599376f337fd5fa9994976bddfee78c",
+        "blockHash": "06e1cecc8b3980806c77e642abf6b18d58c2c10f5cb1368b1150be3c9fc1941c",
+        "path": "Compendium/Spells/Level 1/F,q.rnrr Frnn.md",
+        "name": "F,q.rnrr Frnn",
+        "kind": "spell",
+        "fileHash": "004ccad169bed2cd9d0c870748283770f1dfb12f5079a76e9d4eb4139b4f84cb"
+      },
+      "641f0aa1-fe42-5879-88b2-30d18a4af21c": {
+        "entityId": "641f0aa1-fe42-5879-88b2-30d18a4af21c",
+        "blockId": "block-5e7500df5e489724bf5f92477204df76",
+        "blockHash": "e03e7b006742ed0a37873876cceb0ee294fce84e330887b069229ed538805fdf",
+        "path": "Compendium/Spells/Level 3/FBan.md",
+        "name": "FBan",
+        "kind": "spell",
+        "fileHash": "f2394c5b1a28d0a141a7555e1bf7395abcebe788b4f8b2a0f29ec91639ff5a90"
+      },
+      "263a3371-91ad-5e73-85bc-1f95f086b8f0": {
+        "entityId": "263a3371-91ad-5e73-85bc-1f95f086b8f0",
+        "blockId": "block-374a82d23129497d9e7ab471ef5e0a33",
+        "blockHash": "cf557f58259cce5c9020e7fc2054bdec35ab1e2d857dddd270c1d9240bc02e56",
+        "path": "Compendium/Spells/Level 1/Frarnnn Farr.md",
+        "name": "Frarnnn Farr",
+        "kind": "spell",
+        "fileHash": "30d0c87f80b62e844c5db47a18fec33981bf63b18402d9de013e64c1ef7d38d3"
+      },
+      "b3c0c4a0-09ab-51ac-a146-e0850833811d": {
+        "entityId": "b3c0c4a0-09ab-51ac-a146-e0850833811d",
+        "blockId": "block-f687956c3b37d7e3707066148195bb84",
+        "blockHash": "ab09f6332387940cc896b0838ab9ff637b8e59921264bbf78197f3af43fd0a90",
+        "path": "Compendium/Spells/Cantrip/In addition, whenever a creature within 5 feet.md",
+        "name": "In addition, whenever a creature within 5 feet",
+        "kind": "spell",
+        "fileHash": "802e469c14c5c78b318671f9ebae650bd4d5912228689857c92f24289d7e5fa2"
+      },
+      "21bdb2b5-f293-5b5e-80c1-5c2443046fc3": {
+        "entityId": "21bdb2b5-f293-5b5e-80c1-5c2443046fc3",
+        "blockId": "block-26e865a8c1be9eb9a80fcee10e5b2e77",
+        "blockHash": "fe414e280d6aa9d2aef7c6685c680c755ab1ef1ddd5f0cf2130dbe6cbcea277a",
+        "path": "Compendium/Spells/Level 7/Frne Sronld.md",
+        "name": "Frne Sronld",
+        "kind": "spell",
+        "fileHash": "acdab9ab7b78f549f4e336f4daeaf750d05487e6f569b243bbef18c261d9ca7f"
+      },
+      "edde2d73-ae10-575a-b68a-7b9216d9b024": {
+        "entityId": "edde2d73-ae10-575a-b68a-7b9216d9b024",
+        "blockId": "block-bdebd13a81fdc44f77e27e371972e9ff",
+        "blockHash": "605e06efc44abeb61131d57c580c3fce848982e2c91a92a3e1b0486a7ae17345",
+        "path": "Compendium/Spells/Level 2/Fr,eun Bre»n.md",
+        "name": "Fr,eun Bre»n",
+        "kind": "spell",
+        "fileHash": "be438cc8e7bd7a9a3b8b1197ee390a975e11a4808248573571628c0ab16fc303"
+      },
+      "0ae3bb9c-c795-5c0d-8294-9682ae1b9a3d": {
+        "entityId": "0ae3bb9c-c795-5c0d-8294-9682ae1b9a3d",
+        "blockId": "block-7d0a2c9850f5e4a79a834f955fb7632b",
+        "blockHash": "5ea955aa2e64a1038d150632f32f2245c7c5d547b9e8013621072797a0c19e07",
+        "path": "Compendium/Spells/Level 5/Fraun Srnrrn.md",
+        "name": "Fraun Srnrrn",
+        "kind": "spell",
+        "fileHash": "1013a455a23090e21bdb41c9d35043865c1661304a129a8feeeb4e2cab9cce33"
+      },
+      "a89a34b9-535f-5116-95c3-37a22454b60e": {
+        "entityId": "a89a34b9-535f-5116-95c3-37a22454b60e",
+        "blockId": "block-1354f81fa53e569cf753ec72edabdfad",
+        "blockHash": "c29ca063d0c58d6ad310c0ee2ebe1627c0c85e12ba3d5710fe67f4e3384d1206",
+        "path": "Compendium/Spells/Level 2/FraurNc SpHnnr.md",
+        "name": "FraurNc SpHnnr",
+        "kind": "spell",
+        "fileHash": "dad238080080f98689744afa287338c97c7bb28e3e694fe796885627fe4e220c"
+      },
+      "8bef6371-7817-5930-9e14-29692c315370": {
+        "entityId": "8bef6371-7817-5930-9e14-29692c315370",
+        "blockId": "block-4dd3094d9d9ebad911c7e8ea3cdbed42",
+        "blockHash": "3af0a4cf245f75a1f5357ca3280d3851e1927a620e45925e93a538f7514473e0",
+        "path": "Compendium/Spells/Level 4/FouNr or MooNucnr.md",
+        "name": "FouNr or MooNucnr",
+        "kind": "spell",
+        "fileHash": "e1bd79bb50444044735cb3cb92f44e7a85e360da77094be1dec887677b974877"
+      },
+      "99c6e406-f819-5f15-b719-de29e23cd949": {
+        "entityId": "99c6e406-f819-5f15-b719-de29e23cd949",
+        "blockId": "block-b425791d9e1200d5e8b76d1527d951cc",
+        "blockHash": "218b197a23aed2da236163907c039d0d63be85fbfe1693b59f61a74a496fdc30",
+        "path": "Compendium/Spells/Level 3/Gesnous Fonu.md",
+        "name": "Gesnous Fonu",
+        "kind": "spell",
+        "fileHash": "e45dbdc7c508645ebfd0d927d023a0ceefc2fed0df9afa20da8464374cff2a8b"
+      },
+      "a7d45498-6875-5b84-963f-40d5537d2ff1": {
+        "entityId": "a7d45498-6875-5b84-963f-40d5537d2ff1",
+        "blockId": "block-24ae9968e408d1c6ecdd715965025377",
+        "blockHash": "8fcca0c72fa91c1a9f43a02c3c016285bec2f037e5e3989cf6dd9d653dc8db18",
+        "path": "Compendium/Spells/Level 9/Gerr.md",
+        "name": "Gerr",
+        "kind": "spell",
+        "fileHash": "e1e8608c61a11dfcf945bbdadadc24cf29428fcfb10faeaef21917c8876ef150"
+      },
+      "d83e09ca-ca3e-58b8-92b1-954c3588f21c": {
+        "entityId": "d83e09ca-ca3e-58b8-92b1-954c3588f21c",
+        "blockId": "block-0676180123f50f1dc8bc0a35f08d2616",
+        "blockHash": "9d00258992fb254ec56577cdf23b8c9366a338e33760de1cdf1a33439693c14d",
+        "path": "Compendium/Spells/Level 4/GreNr INsncr.md",
+        "name": "GreNr INsncr",
+        "kind": "spell",
+        "fileHash": "c92e8f53ebde8a047ab1fcb1a2e6b5e58a50617d5111b7b48d7e215de3ca9995"
+      },
+      "47305a57-37bb-5bd0-80ca-f950b3c82f6e": {
+        "entityId": "47305a57-37bb-5bd0-80ca-f950b3c82f6e",
+        "blockId": "block-57b0e03d990eb204775a6ae6f9a6d059",
+        "blockHash": "303241fbc6974c85a2dd458b5cd5f6aff7bce69b7a98f858eed8aae872afb9ef",
+        "path": "Compendium/Spells/Level 8/GrrnNBss.md",
+        "name": "GrrnNBss",
+        "kind": "spell",
+        "fileHash": "18d82b45f2143065c849f30ad7e94e682ae6f52128959cec8a81b7acfb967881"
+      },
+      "6bf5b235-0de1-5552-902e-4e2e0c2ddc29": {
+        "entityId": "6bf5b235-0de1-5552-902e-4e2e0c2ddc29",
+        "blockId": "block-96d9ffa70f5e6640cd079037d05f3138",
+        "blockHash": "886291dbc9410377faba9f46c9699df4ea996bb9feb0ff1a83c89d71f151b28f",
+        "path": "Compendium/Spells/Level 6/Grosr oF INvULNERABILITY.md",
+        "name": "Grosr oF INvULNERABILITY",
+        "kind": "spell",
+        "fileHash": "9a29b8d89da0efc20e2162940591b3eab5030be27d3fa2515d5d284c80833c26"
+      },
+      "225bc3f9-e85b-5308-8d99-5573a9197897": {
+        "entityId": "225bc3f9-e85b-5308-8d99-5573a9197897",
+        "blockId": "block-8ab9230c58ab3c8baadff9909177bcff",
+        "blockHash": "bb2b95b72f63258a28e6c9544212cbe8511e2f17176a4faa703b6d2b3ac82ae8",
+        "path": "Compendium/Spells/Level 1/Herr or TnonNs.md",
+        "name": "Herr or TnonNs",
+        "kind": "spell",
+        "fileHash": "3d74bcd6747521cb95e910252f187c692809b9b170c0e95df0e4fd4eb65f6fc5"
+      },
+      "4ce5556e-1e50-5d87-af19-a82b82ec07e7": {
+        "entityId": "4ce5556e-1e50-5d87-af19-a82b82ec07e7",
+        "blockId": "block-51d83761af5eb73c6aa09f20f045b801",
+        "blockHash": "4a25f275a1e90deb7c8446152cd526482cdbf7b045fce0f9939cbe57019e4a3a",
+        "path": "Compendium/Spells/Level 4/Herr,uc r NAToRY Tn nner N.md",
+        "name": "Herr,uc r NAToRY Tn nner N",
+        "kind": "spell",
+        "fileHash": "5c1863202523063ed8500ae86b865be28ed058f5011ab0482ad6b994159931cb"
+      },
+      "48357f86-7473-53aa-8042-e5f08333a4fc": {
+        "entityId": "48357f86-7473-53aa-8042-e5f08333a4fc",
+        "blockId": "block-65ab5ea7b35b581690eff1b9a76977ad",
+        "blockHash": "b87368211897425deb8cb53ff66ca7e1d7a85076bc6bce30ab5da172b50eb1d4",
+        "path": "Compendium/Spells/Level 6/Henu.md",
+        "name": "Henu",
+        "kind": "spell",
+        "fileHash": "f59d9e0a05f47efd1161b9dd636c4a44b8e6487ba5884e279cfb76bd088f895a"
+      },
+      "cce69620-1359-5e49-b05c-21bff5a66b20": {
+        "entityId": "cce69620-1359-5e49-b05c-21bff5a66b20",
+        "blockId": "block-c0a8cbd8ffb176f0bb31efd4fb571cb4",
+        "blockHash": "4966f3118a0058053d3261931ae475aca254be029cd99c43e049fd8848d5eaec",
+        "path": "Compendium/Spells/Level 1/HBx.md",
+        "name": "HBx",
+        "kind": "spell",
+        "fileHash": "f90e1a6fef061b900a17f2c2b1a4500de382d1be50d43911cf893cb8d1d47510"
+      },
+      "5d8dea51-55ce-58fc-bffd-430150618a39": {
+        "entityId": "5d8dea51-55ce-58fc-bffd-430150618a39",
+        "blockId": "block-6f1b2be8734ffe2ea6ba73dfd6250953",
+        "blockHash": "3030e9684f41092b5e24c99d2d18a85f32240d774a73cecab8fbfc8683b661f0",
+        "path": "Compendium/Spells/Level 5/Horp Moxsrnn.md",
+        "name": "Horp Moxsrnn",
+        "kind": "spell",
+        "fileHash": "d68859ac1f50be245d2574abadfd8f16446ef31933064c3133739e40351e1867"
+      },
+      "09a88e54-0138-59b0-b7c4-9de26b6c529d": {
+        "entityId": "09a88e54-0138-59b0-b7c4-9de26b6c529d",
+        "blockId": "block-0f39683d83e6ce9279c0523b1826a600",
+        "blockHash": "daba84bb3deff360e429932894a2d91e6d3a04c05261de927ae5d76132d4bf34",
+        "path": "Compendium/Spells/Level 1/HuNrun's Menr.md",
+        "name": "HuNrun's Menr",
+        "kind": "spell",
+        "fileHash": "b0e244d8620a428b4a5c5653861d4a48a668877761e494210f536035c426fc91"
+      },
+      "436171fd-980a-53c0-8e4f-27ff69ad6863": {
+        "entityId": "436171fd-980a-53c0-8e4f-27ff69ad6863",
+        "blockId": "block-446d77235504ad8aa5cc3345c8cd445c",
+        "blockHash": "6d219593dec20e6bfb2c294828b4d8ebca59984c732cb5a1b2819c13b5abe63f",
+        "path": "Compendium/Spells/Level 4/Icr Sronu.md",
+        "name": "Icr Sronu",
+        "kind": "spell",
+        "fileHash": "f96dd287a11a1a9d3157878c681949119bd30825ff2d391e34ae6b63746abb7d"
+      },
+      "b9e21441-d6ac-5127-9188-c13793105c7e": {
+        "entityId": "b9e21441-d6ac-5127-9188-c13793105c7e",
+        "blockId": "block-ed45801c622b06535ef54792c365e47c",
+        "blockHash": "ca8a74bef929e4a8ba33f7e8e2c33a1b40f32e4a3af18c8cbde09fb760e83dde",
+        "path": "Compendium/Spells/Level 1/Ionurrrv.md",
+        "name": "Ionurrrv",
+        "kind": "spell",
+        "fileHash": "c5289d9298d58c9f7697ccf1e9d26755cf1f08369eef17ca1e9177db130171cc"
+      },
+      "13d7d280-99fe-5bd4-ad6f-1c3931afb60e": {
+        "entityId": "13d7d280-99fe-5bd4-ad6f-1c3931afb60e",
+        "blockId": "block-6056013bd4eb89e45c57e40440b202e4",
+        "blockHash": "306cf4f0a7be82f3f160dafb71daa1eba394811741778af021965e03b9c77f16",
+        "path": "Compendium/Spells/Level 5/INsncr PracuB.md",
+        "name": "INsncr PracuB",
+        "kind": "spell",
+        "fileHash": "00c43c765e64dd75e37f259e47076e9c23876c732be6368479f19033af30dbff"
+      },
+      "2e7c49f9-9017-5ba3-b706-c64fa58ed3ac": {
+        "entityId": "2e7c49f9-9017-5ba3-b706-c64fa58ed3ac",
+        "blockId": "block-aafc1b36987244ad30d962f0fec00982",
+        "blockHash": "fede851d26814dd76c2b533599f728291a577ccb1d2025ba1532c34f1b378b5e",
+        "path": "Compendium/Spells/Level 2/INvrsrnrrrrv.md",
+        "name": "INvrsrnrrrrv",
+        "kind": "spell",
+        "fileHash": "e0d8419bc376b3f2f7062c818d2331e6975148abb19762ca12df46ce4da4da8e"
+      },
+      "f8e402a4-1ff5-5994-9c86-74ca76c5c78e": {
+        "entityId": "f8e402a4-1ff5-5994-9c86-74ca76c5c78e",
+        "blockId": "block-75a2480eec83e49e07f61b11a81cd117",
+        "blockHash": "8ea79c0b91dcd02a15cd469a97cc4dac49afafdaafe16f6e6a19089ae4e1e275",
+        "path": "Compendium/Spells/Level 5/Jenenzr's.md",
+        "name": "Jenenzr's",
+        "kind": "spell",
+        "fileHash": "ff951f385fc9f8d9e7b4623e6bd09b8125a7a04e34c038008e6a01befcbda721"
+      },
+      "69008217-9466-5078-ba5d-24668a482643": {
+        "entityId": "69008217-9466-5078-ba5d-24668a482643",
+        "blockId": "block-1cc5f7d36605298720723fc65efdbd91",
+        "blockHash": "b3229ec1713de53a0f8fd68eb32b4960c40a3714a5656383fccafa3fec17bdcf",
+        "path": "Compendium/Spells/Level 2/Lnvrrern.md",
+        "name": "Lnvrrern",
+        "kind": "spell",
+        "fileHash": "dfbedd1bbf4d14ba34789868f7fb77a1fc751048ed49c2a5f481f3bc7fa093a3"
+      },
+      "82f59446-f69a-552e-bae0-eccd707e47f7": {
+        "entityId": "82f59446-f69a-552e-bae0-eccd707e47f7",
+        "blockId": "block-f6a569f33cbcc540a860f4e4d1cdea44",
+        "blockHash": "f68d98ab968ccfac57d41b53e047379ad9f9e2059c2759545039089a9630a91c",
+        "path": "Compendium/Spells/Level 2/Loceru On;rcr.md",
+        "name": "Loceru On;rcr",
+        "kind": "spell",
+        "fileHash": "5c834c0039ef5df13c1685a62e7de63c20b8f2a0c82538a2f0e8d7996df8e349"
+      },
+      "30ca26ad-d821-5dd1-baa0-95dec3294694": {
+        "entityId": "30ca26ad-d821-5dd1-baa0-95dec3294694",
+        "blockId": "block-48b3c87a260819b8ff147fb5278e64dc",
+        "blockHash": "148484ef8e372262db7836b869537200b03d94d04f3319747ef35be93879c56d",
+        "path": "Compendium/Spells/Level 1/Mesn Anuon.md",
+        "name": "Mesn Anuon",
+        "kind": "spell",
+        "fileHash": "35eb18039f263316e8413a20fb120bd7c8786886a81c59aeeb7acbe1b1919179"
+      },
+      "6518a2f6-3e4f-51c9-8e65-59428b97bcdc": {
+        "entityId": "6518a2f6-3e4f-51c9-8e65-59428b97bcdc",
+        "blockId": "block-032d45a9865a12e648179a16c4011bda",
+        "blockHash": "d825ffe916d67093d3353edb9da22c6f46dfdda418945d3094062790ce3089a9",
+        "path": "Compendium/Spells/Cantrip/M,q.cr H,q.No.md",
+        "name": "M,q.cr H,q.No",
+        "kind": "spell",
+        "fileHash": "95958414ebb9c2bb2a2d6cf988f5ee5aec57f529b2dc781e2859d175c3a58301"
+      },
+      "83534fce-9922-5ec5-9963-515b5192dfb2": {
+        "entityId": "83534fce-9922-5ec5-9963-515b5192dfb2",
+        "blockId": "block-33f83da8e7789934a9d107b4f3784a27",
+        "blockHash": "2152e1537973a43fb2f774de106dbae429da791b6e95205e2fee8cd76f90c3d4",
+        "path": "Compendium/Spells/Level 1/Macrc Mrssrrn.md",
+        "name": "Macrc Mrssrrn",
+        "kind": "spell",
+        "fileHash": "6a9f3eeecfb22e5be662503894c5d80e85411efd88e498e4b894fa9dee8187e8"
+      },
+      "d9ff7e1d-df41-5cf5-82cb-343547541156": {
+        "entityId": "d9ff7e1d-df41-5cf5-82cb-343547541156",
+        "blockId": "block-91b5551aaf69297ffe4a0d13fbaa8217",
+        "blockHash": "81cba377215210d51849e78a8b2976bd22d03541a9112395b865deae30fcc374",
+        "path": "Compendium/Spells/Level 2/Macrc WrepoN.md",
+        "name": "Macrc WrepoN",
+        "kind": "spell",
+        "fileHash": "637d3cd42ce20a448eec253e32bdd47a1db70f7155294e8310b46c82b43ab319"
+      },
+      "8838e249-e701-5e6f-9cd2-7fe575a66fe8": {
+        "entityId": "8838e249-e701-5e6f-9cd2-7fe575a66fe8",
+        "blockId": "block-7f36d25e877175badb21fe621d9abd10",
+        "blockHash": "a690570abbf5520ba867a9e9ba9e99350d1b86dbfafebddb2a8a17c0d6415f72",
+        "path": "Compendium/Spells/Level 3/Melon Irraacn.md",
+        "name": "Melon Irraacn",
+        "kind": "spell",
+        "fileHash": "f6a39a1f80fc9fbe4da5526b8f52aa6ae64b6c5ad6b4c42008df0855a4f5bf97"
+      },
+      "d4eae523-1798-5c46-bb15-12c77e8af554": {
+        "entityId": "d4eae523-1798-5c46-bb15-12c77e8af554",
+        "blockId": "block-fae9c4ddb428be530fe4f20098db2950",
+        "blockHash": "c0a1cfe6e97bade58a6d4022b5f8a0ae614ea1635ab414ab5d8f9b499a82a79e",
+        "path": "Compendium/Spells/Level 2/Mrrr's Acro Annow.md",
+        "name": "Mrrr's Acro Annow",
+        "kind": "spell",
+        "fileHash": "076415c3e8c7bdaaeca12d4aeefdda5bc4cfc396ca414fa7ab935e66d08e40e1"
+      },
+      "c6fdc149-bc96-571f-8f33-b4db9725f1e5": {
+        "entityId": "c6fdc149-bc96-571f-8f33-b4db9725f1e5",
+        "blockId": "block-3cd38ffb5c48725ba54eaec9cfb89545",
+        "blockHash": "1d34d390392748297b7b8b110bc1d531bcaca1480b82d224767c6064a50800f6",
+        "path": "Compendium/Spells/Level 7/Mrnecn AncaxB.md",
+        "name": "Mrnecn AncaxB",
+        "kind": "spell",
+        "fileHash": "75389ee7d75e1244bb8daefc34a9a70abab4db4ac1322ca2bf06f9c004edcdab"
+      },
+      "97960880-5f3e-5a3a-bb7b-9c81f75ef506": {
+        "entityId": "97960880-5f3e-5a3a-bb7b-9c81f75ef506",
+        "blockId": "block-732fe4c91bd3d4a79dfe20f695b48052",
+        "blockHash": "fb5f21380b13853890d4a5e57d4ee83ba60ee6c89806dad38bf0fbdc6219bed7",
+        "path": "Compendium/Spells/Level 2/Mrnnon Iuacn.md",
+        "name": "Mrnnon Iuacn",
+        "kind": "spell",
+        "fileHash": "e9375658a1ab79ff0467fd27bef0e3eebead70eb0358cb4f42a2d485f4e3fb87"
+      },
+      "4b75096d-5577-5ea9-824f-4bf5e2624a06": {
+        "entityId": "4b75096d-5577-5ea9-824f-4bf5e2624a06",
+        "blockId": "block-25b7bc4152b92895995b87f92eb0b8c6",
+        "blockHash": "91f546543da679571d1281159300401f0026dd03eb8f2a10903eaaccd61f9512",
+        "path": "Compendium/Spells/Level 5/Mrslr,q.o.md",
+        "name": "Mrslr,q.o",
+        "kind": "spell",
+        "fileHash": "1433bd23c57f5cf9c056b03094358795657708fcdf50baf45cbb7ce26da0e686"
+      },
+      "9e6418ac-e343-5713-b787-bac856b7ba5b": {
+        "entityId": "9e6418ac-e343-5713-b787-bac856b7ba5b",
+        "blockId": "block-4bc383f692928ed7e7eec1f0e653cd79",
+        "blockHash": "c5dcfa637d36719a1e3a73c67bde26a98bb0f4d4cba0ece034ab16a649c88779",
+        "path": "Compendium/Spells/Level 2/Mrsrv Srnp.md",
+        "name": "Mrsrv Srnp",
+        "kind": "spell",
+        "fileHash": "4a31359bdba7178462dddf375596298be5e3326cae412eaed42ead80b91af09e"
+      },
+      "6908f224-dfd4-593d-bd94-1b84775808ca": {
+        "entityId": "6908f224-dfd4-593d-bd94-1b84775808ca",
+        "blockId": "block-78d2b9352e890f19b8c2556f0d4f9b6c",
+        "blockHash": "6adfd6c0cb03c4c48cf57b62d73a1812791254ec7b7c634fe353a249c4937b91",
+        "path": "Compendium/Spells/Level 5/Moprrv Mnuonv.md",
+        "name": "Moprrv Mnuonv",
+        "kind": "spell",
+        "fileHash": "3502e2762da1234fd9d9d413c57f2d934e1586e339f0f75d5bfe648f3f5e7e47"
+      },
+      "55bd5f9d-1167-5f14-9f41-324f0446a9e2": {
+        "entityId": "55bd5f9d-1167-5f14-9f41-324f0446a9e2",
+        "blockId": "block-4387bd93095a81ba08fa652650e8ea45",
+        "blockHash": "35cc5185e370df357f195366be67979acb3619800b21711d0bd5dd4db0a1fd07",
+        "path": "Compendium/Spells/Level 4/OrrrurE's RnsrrrnNt Spunnn.md",
+        "name": "OrrrurE's RnsrrrnNt Spunnn",
+        "kind": "spell",
+        "fileHash": "deb154cbd26da7b8cbba9b9da970dc0d956412062b091a16d8ff65c7ef0f1c4e"
+      },
+      "b7dfeda0-9aea-5536-8d90-02a1b43e0fac": {
+        "entityId": "b7dfeda0-9aea-5536-8d90-02a1b43e0fac",
+        "blockId": "block-e12d6f09471f5bdb0e4831524f6294f2",
+        "blockHash": "b19a5272deb2131267adb66ec1ea0ac3d378a9b236ecdd6ec8bb134213583d02",
+        "path": "Compendium/Spells/Level 5/PreNen BrxorNc.md",
+        "name": "PreNen BrxorNc",
+        "kind": "spell",
+        "fileHash": "cd8eb8fef8e08e36099498530accd99fc0485282fc1ad3186a564a09738dedf4"
+      },
+      "ab7bf1f7-6e74-5591-8204-3e47daca000f": {
+        "entityId": "ab7bf1f7-6e74-5591-8204-3e47daca000f",
+        "blockId": "block-209bc3311f6d52cb43b8dda5b6ca346e",
+        "blockHash": "d4635284400eebbef3909c5c1aadd9869d8e25e0bc9fe2aadb832aa96c553edb",
+        "path": "Compendium/Spells/Level 3/PreNr Gnowru.md",
+        "name": "PreNr Gnowru",
+        "kind": "spell",
+        "fileHash": "1cc5387ceb9643c51159d20fff98e86254a872566272250b7991540f96fd1026"
+      },
+      "c12dae36-9099-5e34-b9c5-88ca379ef751": {
+        "entityId": "c12dae36-9099-5e34-b9c5-88ca379ef751",
+        "blockId": "block-25586bbfe73aca375073e9fe83883377",
+        "blockHash": "260982587ab4be117a5b8a8441adcbe2a5371b42c51fffd3775096251e7108df",
+        "path": "Compendium/Spells/Level 2/Pneyrn or HnerrNc.md",
+        "name": "Pneyrn or HnerrNc",
+        "kind": "spell",
+        "fileHash": "c8b8d681420fb4d5c50b475f5da2169d5698269cb7df408d2c8bb54dbdc67d77"
+      },
+      "da894f06-8b14-57b6-b19a-6e1095fbfa20": {
+        "entityId": "da894f06-8b14-57b6-b19a-6e1095fbfa20",
+        "blockId": "block-16e8ab0f2db98d411fe1b2a2b69a82cd",
+        "blockHash": "6ce11cdaca26cd13033ff11810af12608b4f78035b1a835df80e5e8b9ccbc143",
+        "path": "Compendium/Spells/Level 7/Pno;ecr Iulcr.md",
+        "name": "Pno;ecr Iulcr",
+        "kind": "spell",
+        "fileHash": "0a42fcc58b0701c12f4d09e34f8cb5f8b96cabca2ad4846296c15c9707b3a93b"
+      },
+      "a8c82aab-6371-5d22-8f43-1f3db94a2d0c": {
+        "entityId": "a8c82aab-6371-5d22-8f43-1f3db94a2d0c",
+        "blockId": "block-22aebb81de4c602ed8096ad9298dad24",
+        "blockHash": "4240a60b6f8e1b029ab65340ec1c99a175e53de6f3f17adfabe1b40febc123e7",
+        "path": "Compendium/Spells/Level 3/PnorncrroN FRoM ENnncv.md",
+        "name": "PnorncrroN FRoM ENnncv",
+        "kind": "spell",
+        "fileHash": "aa14278aa8ecb2739c24b19b541fc4575ab1997fe009ddde48c8708c39be3619"
+      },
+      "b09891f9-68a1-5cbc-a12c-1dbbd3fd09ec": {
+        "entityId": "b09891f9-68a1-5cbc-a12c-1dbbd3fd09ec",
+        "blockId": "block-59e65e55b7714d0d1a7584c7508c6b8b",
+        "blockHash": "2eb5a4949f35dbe05e239d83a58b345be2c1f6439412231b58373932c15b0518",
+        "path": "Compendium/Spells/Level 1/PnorBc'rroN FRoM Evrr eNo Goo».md",
+        "name": "PnorBc'rroN FRoM Evrr eNo Goo»",
+        "kind": "spell",
+        "fileHash": "fad955aa12ec60794e8ee9780758f22e5cf771346cc16c11c54eff34bcc95aeb"
+      },
+      "2dcd0d85-defd-534d-8c6a-7b9a7b5d816a": {
+        "entityId": "2dcd0d85-defd-534d-8c6a-7b9a7b5d816a",
+        "blockId": "block-76aa229ebd5a8c79d6d3194993371644",
+        "blockHash": "c99c58e4f12f7c23bd3464d85fe1388975b2c16d95d2bebe4f33c0726aa270d8",
+        "path": "Compendium/Spells/Level 2/Rev op ENrrBsrnMENT.md",
+        "name": "Rev op ENrrBsrnMENT",
+        "kind": "spell",
+        "fileHash": "014af5aa24820e7049e27db9eebaf701f8e8f608219ae2914c4d8963a000d07e"
+      },
+      "a180c02d-ef7b-5bde-83f4-4580503459d5": {
+        "entityId": "a180c02d-ef7b-5bde-83f4-4580503459d5",
+        "blockId": "block-90f8689f5aeb2361498ab45544415937",
+        "blockHash": "af651c1d93d260427bded3e58e756710eee17d7e75cfcb41a32cf588b6958d68",
+        "path": "Compendium/Spells/Cantrip/Rav or Fnosr.md",
+        "name": "Rav or Fnosr",
+        "kind": "spell",
+        "fileHash": "0ff45eeea0369401f0624406cca78905351e67b9e7b2e51cdb5b682580c80ad1"
+      },
+      "7c407d47-3308-5769-9b3a-fcbc7f8d7f54": {
+        "entityId": "7c407d47-3308-5769-9b3a-fcbc7f8d7f54",
+        "blockId": "block-73cb0b71f0288006cd2c6b2745370f47",
+        "blockHash": "30adae68bab537640d52fb4fc03c365769745259daafcbd18a4a4f69a6afc5b0",
+        "path": "Compendium/Spells/Level 1/Rlv or SrcrNnss.md",
+        "name": "Rlv or SrcrNnss",
+        "kind": "spell",
+        "fileHash": "e7fb0a2b9f9a8956acba7f66d389e6380cc7b9a49d9549ecedebbe851efed14e"
+      },
+      "7f06dac9-52a6-531f-91d3-3853b076a45d": {
+        "entityId": "7f06dac9-52a6-531f-91d3-3853b076a45d",
+        "blockId": "block-85fd08d4c233cf8921a9d33fc7d13cf2",
+        "blockHash": "a0f3b7389ed55f92b909d2dc361641483ec67604d39cbc8ef67faa494119a735",
+        "path": "Compendium/Spells/Cantrip/SacnBo Fr,q.rrar.md",
+        "name": "SacnBo Fr,q.rrar",
+        "kind": "spell",
+        "fileHash": "a98a0361da21d0bb4528c0be93e56c412dc7330a8c94a56c802e393838d313cf"
+      },
+      "96f6f3fb-0f03-5fc0-9da9-3aa69298e441": {
+        "entityId": "96f6f3fb-0f03-5fc0-9da9-3aa69298e441",
+        "blockId": "block-a94d67c3e039c0f0d3b7316bb5d5198c",
+        "blockHash": "3c3c797c630ef71ed0191aa7defac2a16cd6b4f47074a01d99585a40193b8819",
+        "path": "Compendium/Spells/Level 1/SeNcruenv.md",
+        "name": "SeNcruenv",
+        "kind": "spell",
+        "fileHash": "c2a16aa95a771b216303593d1246d0ec6a689f19b8c1c6d3ac614913fd90f83a"
+      },
+      "626ff9a8-facd-5f80-aabd-c67f6b0f28a7": {
+        "entityId": "626ff9a8-facd-5f80-aabd-c67f6b0f28a7",
+        "blockId": "block-bc4882e77b53c14f3dedab4404587f80",
+        "blockHash": "3f212e89f5c33dc2850ea02af4eb6157690a18d3c624048a8c4d71ce58433f81",
+        "path": "Compendium/Spells/Level 2/SconcnrNG RAY.md",
+        "name": "SconcnrNG RAY",
+        "kind": "spell",
+        "fileHash": "dfdefbdc7f3bcd2ab5f09a28f6cef568a1bb06b72f4384b6a35fca0b59e5d017"
+      },
+      "2c8d8a6d-909d-5646-afe7-50bbabbb03ec": {
+        "entityId": "2c8d8a6d-909d-5646-afe7-50bbabbb03ec",
+        "blockId": "block-f110637879d6704c32d495752bf9bf9d",
+        "blockHash": "347c1cc439e089cf45b4d351664122d6ce7514e07fcb065355fc938752c3bcf4",
+        "path": "Compendium/Spells/Level 7/Snqursrnn.md",
+        "name": "Snqursrnn",
+        "kind": "spell",
+        "fileHash": "a733796000a5f821bf4fad7f54a793159d58f1bff7936cdf593a0508921a6ea2"
+      },
+      "ab5ff94a-50ee-517a-9258-1ddf08cd6dd9": {
+        "entityId": "ab5ff94a-50ee-517a-9258-1ddf08cd6dd9",
+        "blockId": "block-678e7803afb8030ea11035f0e9f6f951",
+        "blockHash": "f734dc1a63150bdb7d7ce4dcd0b4222931a45dd87a46a210c2ddaa8ccdc89268",
+        "path": "Compendium/Spells/Level 9/Snapncnaucn.md",
+        "name": "Snapncnaucn",
+        "kind": "spell",
+        "fileHash": "f6941096404ce32910e88aa1e7a22f1510c44d0b3fd47601a7de75253de73a01"
+      },
+      "e67e5ca8-2b70-5331-918a-f9172e6bbb43": {
+        "entityId": "e67e5ca8-2b70-5331-918a-f9172e6bbb43",
+        "blockId": "block-13311c0f523facc10b26ffd25d7b13d8",
+        "blockHash": "fdbce2cea6d7e6e4d9953997ca02c3db49f1b1a2ecf19b6331e1f3129d56e491",
+        "path": "Compendium/Spells/Level 1/SrrnNr Irraecn.md",
+        "name": "SrrnNr Irraecn",
+        "kind": "spell",
+        "fileHash": "ff12e1963547708b393504ae4521d1b8d569267f47a5ada3b345946d9e0f6873"
+      },
+      "5c881d1f-e7fc-5dd2-ba85-9970650eb0a8": {
+        "entityId": "5c881d1f-e7fc-5dd2-ba85-9970650eb0a8",
+        "blockId": "block-7d623f2628a27afddcfeebd3f7b8fed8",
+        "blockHash": "995ea289ce22c9152f8c62e6e0fbb4d9d3dcc7d0c31c53627b5c2eb9fd43badc",
+        "path": "Compendium/Spells/Level 7/Sruuracnurr,t.md",
+        "name": "Sruuracnurr,t",
+        "kind": "spell",
+        "fileHash": "edae57c73fbb0d023697ed084f36688047a2b36dc50ba74e040a21d03f842f82"
+      },
+      "5486e15d-6dcb-518b-90bb-18c0cab3ec5f": {
+        "entityId": "5486e15d-6dcb-518b-90bb-18c0cab3ec5f",
+        "blockId": "block-1e2d7275e67292ad004ed9c439c80ea5",
+        "blockHash": "06b55f7800b4bd1ad33eaa1246b6ea67bfbe392ad53117c2ca598af0569dc6a8",
+        "path": "Compendium/Spells/Level 3/Srnnr Stonu.md",
+        "name": "Srnnr Stonu",
+        "kind": "spell",
+        "fileHash": "231776f922cc4f8c94edfb3afae8ec554667b6e9d5368a92bd71cf5b77b8a263"
+      },
+      "c9b14844-4415-5646-900f-8cd7c8139cc4": {
+        "entityId": "c9b14844-4415-5646-900f-8cd7c8139cc4",
+        "blockId": "block-89244a873b4b477fb3b4173673b92bac",
+        "blockHash": "ec1ca3035346a8acb7d08df46b6e827605b7e71f19341a2ab8721512839dfe59",
+        "path": "Compendium/Spells/Level 3/Sppar wrrH PreNrs.md",
+        "name": "Sppar wrrH PreNrs",
+        "kind": "spell",
+        "fileHash": "6ec80bbc5cea15e059a47b97f8d5cc6914b7892fdd1d4c144cce0477808d8b47"
+      },
+      "0bbbdfd0-f1d4-5305-a68e-49d775eed359": {
+        "entityId": "0bbbdfd0-f1d4-5305-a68e-49d775eed359",
+        "blockId": "block-1bd3bb34c3e2302a9c5ca533f65c3687",
+        "blockHash": "6fcdd734b509deb0fb8d109ac91931ef69183c3069f8d282234ece4a42d27dea",
+        "path": "Compendium/Spells/Level 2/Sprrr Gnowrs.md",
+        "name": "Sprrr Gnowrs",
+        "kind": "spell",
+        "fileHash": "938000739f396bb6581fcb50835c07ae251d8c72a962ecee3048f95d5472a367"
+      },
+      "9a7673b7-95d9-576c-953c-d06f4ad458d9": {
+        "entityId": "9a7673b7-95d9-576c-953c-d06f4ad458d9",
+        "blockId": "block-aebf4e5d584c1e412e42701f80c9035d",
+        "blockHash": "9e71626965283a01c0d4561bddcbb7d6d6e6359be5a45ef3a89c567a241f2445",
+        "path": "Compendium/Spells/Level 2/Splnrruer Wn,c.poN.md",
+        "name": "Splnrruer Wn,c.poN",
+        "kind": "spell",
+        "fileHash": "29a772fff67c43865d9042bc9885ca3d896d26b5f2144268f48121990d09ec28"
+      },
+      "1a9b70fa-a88c-5d0a-8aeb-5aedb1a5055e": {
+        "entityId": "1a9b70fa-a88c-5d0a-8aeb-5aedb1a5055e",
+        "blockId": "block-3a161a3f00c9fee08bc9c9e27204b911",
+        "blockHash": "12202c6e3d52c8de5ed178a63f2220805b5ae552669c043d28738d325765ce28",
+        "path": "Compendium/Spells/Level 3/SrrNxrNc Cloun.md",
+        "name": "SrrNxrNc Cloun",
+        "kind": "spell",
+        "fileHash": "66639acf3dc49ecb38bba62ea33ae688525ae8d3a212240fab3a5e34832b96bf"
+      },
+      "395147e6-284d-59e2-8b50-a38850205002": {
+        "entityId": "395147e6-284d-59e2-8b50-a38850205002",
+        "blockId": "block-35974f93d584766d28b358e2d0206bc6",
+        "blockHash": "9450092813f5aaae42db779ede5e3e99bd1fe262482819807dc8294b027b631f",
+        "path": "Compendium/Spells/Level 9/Sronrra oF VENGEANoE.md",
+        "name": "Sronrra oF VENGEANoE",
+        "kind": "spell",
+        "fileHash": "ce6fbf7daf8b9d976c86104f9c2c6f43378bcdb6d8bf661c75e276d38ae17ca3"
+      },
+      "b5461ce2-5598-5e1b-9c20-5379b7b7e3f2": {
+        "entityId": "b5461ce2-5598-5e1b-9c20-5379b7b7e3f2",
+        "blockId": "block-5e610239cc9ed1ac3e0d7e502222b089",
+        "blockHash": "a2a6b227a434448736211b44ec04e793c35a24809c0b35b0e4ec3a0c8731b79b",
+        "path": "Compendium/Spells/Level 2/SuccnsrroN.md",
+        "name": "SuccnsrroN",
+        "kind": "spell",
+        "fileHash": "7ec30a4327ed4fe7360a8e3fad8f1a3d733a22599d3a991772d37a4aabcc0158"
+      },
+      "5acad7b7-09fe-541d-88f2-260bb3f6dfa2": {
+        "entityId": "5acad7b7-09fe-541d-88f2-260bb3f6dfa2",
+        "blockId": "block-d407f77e20b474bf70b6826a5d9bf433",
+        "blockHash": "282d93d2ca5f7d88926329835dbf17ec7a2b476fee5c3c18f1ed8e3ba7097335",
+        "path": "Compendium/Spells/Level 4/Suruuox Er.nunNrl'r.md",
+        "name": "Suruuox Er.nunNrl'r",
+        "kind": "spell",
+        "fileHash": "f51aaffdeb934bc131f4dca6b8e5dc34800091eab94a64e32e4d66dcd65c21c6"
+      },
+      "9f417f10-1bf1-54c8-8715-cd39da80ffa9": {
+        "entityId": "9f417f10-1bf1-54c8-8715-cd39da80ffa9",
+        "blockId": "block-d8e1ee62ccaa2009ac0babcfa67e373f",
+        "blockHash": "16d79adbe70af66a17a2f2ad0e811eaf54fd5f93585bc8d22b2332cc4d81ba55",
+        "path": "Compendium/Spells/Level 8/SuNnunsr.md",
+        "name": "SuNnunsr",
+        "kind": "spell",
+        "fileHash": "52d39cfc9eaa24fcd892a4fb9ef07709e9e763604c07b3f600204e583d59db44"
+      },
+      "4be203bb-2539-5f58-a867-e4dfe2f0f999": {
+        "entityId": "4be203bb-2539-5f58-a867-e4dfe2f0f999",
+        "blockId": "block-bfcbe26370978c8f967b4e6be04583a2",
+        "blockHash": "81d78861e18bbcbfd3b8f43cde8fb72f1095f9e50a1a4493e827b5d92866de2b",
+        "path": "Compendium/Spells/Level 5/Qurvnn.md",
+        "name": "Qurvnn",
+        "kind": "spell",
+        "fileHash": "358e94a4bdf8b199658e07e963b60e6edd9aea4e74668082f3c4b0648b692a1c"
+      },
+      "660cd323-21d4-5fc3-9740-9a4b1dc6ff44": {
+        "entityId": "660cd323-21d4-5fc3-9740-9a4b1dc6ff44",
+        "blockId": "block-f2090a879d00ff020cc4802b2656bd75",
+        "blockHash": "e98b0c88337356e32d9923f1b594426d08155066ec53c5821edec961e7859ff6",
+        "path": "Compendium/Spells/Level 5/TntBrrNnsrs.md",
+        "name": "TntBrrNnsrs",
+        "kind": "spell",
+        "fileHash": "da5a581820b7b3bca22ad3ccd87818ac4080a329e07d80c92cbf78a93f6df37b"
+      },
+      "8fefc55d-5fff-5e19-979a-28fd2a636f24": {
+        "entityId": "8fefc55d-5fff-5e19-979a-28fd2a636f24",
+        "blockId": "block-5d71d171ef1d1b821ede17b6172a0a9d",
+        "blockHash": "57f4f4a18829d8b247af53891977e837db3adb4dab96308d210511a5cf39f426",
+        "path": "Compendium/Spells/Cantrip/TsonN Wnrp.md",
+        "name": "TsonN Wnrp",
+        "kind": "spell",
+        "fileHash": "81209ce47b859f15afe1894e87f115f21298cba50d56aa4ecc53e88f99c94f40"
+      },
+      "71682533-7ee9-5433-9dad-71a1931949e2": {
+        "entityId": "71682533-7ee9-5433-9dad-71a1931949e2",
+        "blockId": "block-f42967ef0d18effe0014fbe50f25547c",
+        "blockHash": "dbeeee3795205c30c2cf21830bab07f89d84574ac2c1cdb31b8dd46a86984332",
+        "path": "Compendium/Spells/Cantrip/TuuN»nncrep.md",
+        "name": "TuuN»nncrep",
+        "kind": "spell",
+        "fileHash": "6e3c5e4a8248bdd28f3421d5b984f381b1f32932526bc1a8e0ffcc66bdbf5232"
+      },
+      "aead98be-d63c-5346-9a6e-70d4a568e961": {
+        "entityId": "aead98be-d63c-5346-9a6e-70d4a568e961",
+        "blockId": "block-963472dfad0eabd09fa694eb93a19397",
+        "blockHash": "8522e71198819cbfb2934dbaba01efe24a429da55a89266a9ed70b21285e9e4a",
+        "path": "Compendium/Spells/Level 1/TnuNonnous Srrrttr.md",
+        "name": "TnuNonnous Srrrttr",
+        "kind": "spell",
+        "fileHash": "6d5bc47250d8b0b4757d5037591e1133e4302ee7158f864e85142b37cee6c288"
+      },
+      "44c52812-8a27-5ce4-8bf5-c07ce75d0c08": {
+        "entityId": "44c52812-8a27-5ce4-8bf5-c07ce75d0c08",
+        "blockId": "block-d765cec4d7dd8700e46509e4c4a9e167",
+        "blockHash": "d4804ea9c5ac8f5721c623418b41a8ececbfd314f6c73680662ba6915491fd93",
+        "path": "Compendium/Spells/Level 9/Trur Srop.md",
+        "name": "Trur Srop",
+        "kind": "spell",
+        "fileHash": "1e293a08fedb796e09bbc5ef7e0e82c8c3365467665ab734b42df44ddf71e97f"
+      },
+      "63f01a71-262e-5cc2-8c9f-4dd8b33ba930": {
+        "entityId": "63f01a71-262e-5cc2-8c9f-4dd8b33ba930",
+        "blockId": "block-fea8eb26da2e7e8ab668291316424a54",
+        "blockHash": "703985ae53920a730e2ba4ba9cbba2de8e07f9aeb7329a376bdb668c4d41b145",
+        "path": "Compendium/Spells/Level 5/Tnrn Srnrpn.md",
+        "name": "Tnrn Srnrpn",
+        "kind": "spell",
+        "fileHash": "718b220a41778e533e1a014e0a8ae2af095f301ff53baa41fc526490492c4a1c"
+      },
+      "d8caf008-d9b7-5fcb-b3b2-cf2ceda78bd0": {
+        "entityId": "d8caf008-d9b7-5fcb-b3b2-cf2ceda78bd0",
+        "blockId": "block-033347bb5573503d46f5dd28275e2899",
+        "blockHash": "55f7b4850dfe6d5b7f82929f493e0b835bf38b8719df520b7dee5d1273ea10f5",
+        "path": "Compendium/Spells/Level 9/Tnur Porvuonpn.md",
+        "name": "Tnur Porvuonpn",
+        "kind": "spell",
+        "fileHash": "d94c6d7f381728e179edc3b05e7c88abd6af8f147336bfbb3455f4b0e810e207"
+      },
+      "2781ac91-5ac3-5e55-9571-ee9d825524f2": {
+        "entityId": "2781ac91-5ac3-5e55-9571-ee9d825524f2",
+        "blockId": "block-b0e0850068e1ea254f7a2d951a809bca",
+        "blockHash": "70fe7665d746664eafb4886714401fa4207423082aee48eebe94cb2f2ae6b1c2",
+        "path": "Compendium/Spells/Level 1/UNsnnN Srnvrc.Nr.md",
+        "name": "UNsnnN Srnvrc.Nr",
+        "kind": "spell",
+        "fileHash": "4745e1d8381da3503be8fdebebff0a1bae7b8d9cc07bd5de9e6384e999e77d49"
+      },
+      "f64e9411-43b3-5fd9-af9c-8258759a2bcb": {
+        "entityId": "f64e9411-43b3-5fd9-af9c-8258759a2bcb",
+        "blockId": "block-0e73a4b1ddae61610cfc269eb14e6459",
+        "blockHash": "aa30ea162304c4cc57bc397184437a572302cd80f61418b438b9e8656101da33",
+        "path": "Compendium/Spells/Level 3/Verrrprnrc Toucu.md",
+        "name": "Verrrprnrc Toucu",
+        "kind": "spell",
+        "fileHash": "0ae196491c56304dd8d4c425e5bdc10081c608ed20e2a55a7080b51393bbdce5"
+      },
+      "52d6162a-1797-51c3-a437-c8104518c66b": {
+        "entityId": "52d6162a-1797-51c3-a437-c8104518c66b",
+        "blockId": "block-70073b1664f1968d0de93978614830dd",
+        "blockHash": "798b3020314c70dd25cc5530681c1e574a9e281be2d4244e8f375de1aa4c1b01",
+        "path": "Compendium/Spells/Level 4/Vlrnrouc Spnnnr.md",
+        "name": "Vlrnrouc Spnnnr",
+        "kind": "spell",
+        "fileHash": "dd7d2ce5a4b22a2577a122fa8dfed0ce6f6084f76e025520bd7d458d7357de3d"
+      },
+      "1272c4e3-1181-5cfd-b6c8-db24589e9428": {
+        "entityId": "1272c4e3-1181-5cfd-b6c8-db24589e9428",
+        "blockId": "block-f7b98947b1bc7683513e9ed3dcbf52a5",
+        "blockHash": "a0b4864128b32eeee15db9cf97c26be6300df7d2b818aaf301a3a528493e5933",
+        "path": "Compendium/Spells/Level 2/Wl.norNe BoN».md",
+        "name": "Wl.norNe BoN»",
+        "kind": "spell",
+        "fileHash": "db69f786c85233fae19a987df6bdb3cb6b7c9973560d26bac01d2f098208c58b"
+      },
+      "3d0f8865-4346-56ca-828f-ae16661a9885": {
+        "entityId": "3d0f8865-4346-56ca-828f-ae16661a9885",
+        "blockId": "block-1ded48ffdc9c129acbe09b648beee78f",
+        "blockHash": "b111f110cfecd17566f57b25ba87748440178470d9f2afca2d6f377e32bf023e",
+        "path": "Compendium/Spells/Level 3/WrNo Warl.md",
+        "name": "WrNo Warl",
+        "kind": "spell",
+        "fileHash": "1cd728e774fbd2609dd45a4fa043c9127198180b9d006d7db3633311a2ca776d"
+      },
+      "02b9ac06-e978-5b24-a241-770c1398dc80": {
+        "entityId": "02b9ac06-e978-5b24-a241-770c1398dc80",
+        "blockId": "block-78594944bf597cc07d0af01f759a4f9e",
+        "blockHash": "93e8a7dd825c393856df4e67a9a5af6b4cb0efe6c98ac6957fa3c28ba378dfd5",
+        "path": "Compendium/Spells/Level 9/Wrsn.md",
+        "name": "Wrsn",
+        "kind": "spell",
+        "fileHash": "b309967df827234ab63a5bd2260525ef7739772da0dd3a7afe45d95f4725844d"
+      },
+      "b20ba83b-8f89-58ff-91cc-d3114b092851": {
+        "entityId": "b20ba83b-8f89-58ff-91cc-d3114b092851",
+        "blockId": "block-9a620e73d05b86b9253dc87824f376ff",
+        "blockHash": "e5e7fbe355b8d1951456387ab901127b51aca32c560010343955040b09f3d15e",
+        "path": "Compendium/Spells/Cantrip/Won» oF RADTANCE.md",
+        "name": "Won» oF RADTANCE",
+        "kind": "spell",
+        "fileHash": "4927a6e95844b7f184b59c204f5886a0e533d0dbf0c6668e564ac883c3cd54d2"
+      },
+      "ac3939a6-59b2-558a-aa7c-b41605a2077d": {
+        "entityId": "ac3939a6-59b2-558a-aa7c-b41605a2077d",
+        "blockId": "block-a43373596da1065352ad04731ab23c92",
+        "blockHash": "e99499680d4a3d811fd09c51d0ac3535a03e3bb4a0f0d4128922a0c158c0cafc",
+        "path": "Compendium/Spells/Level 6/Wono oF RECALL.md",
+        "name": "Wono oF RECALL",
+        "kind": "spell",
+        "fileHash": "2a3022113fa1ca58d57ffd8c8e4387d0eb803552fd4b9f663a881c68285c6239"
+      },
+      "5a53c090-d4dd-5771-b028-e7a74957ae21": {
+        "entityId": "5a53c090-d4dd-5771-b028-e7a74957ae21",
+        "blockId": "block-d6e49cfb4c9095c7234e59badca42c25",
+        "blockHash": "61da4ef5eb3529cb9e70e9a52f296697aac4b6b7525a1ed01799b5db73b7351f",
+        "path": "Compendium/Spells/Level 1/WnernruL SMITE.md",
+        "name": "WnernruL SMITE",
+        "kind": "spell",
+        "fileHash": "ec8e3938b44e650e3eda25721d2271be7a5cc267ce39b2f5669751bf9ae3e173"
+      },
+      "7f650c8a-bef1-58b6-8203-27c87153ef0e": {
+        "entityId": "7f650c8a-bef1-58b6-8203-27c87153ef0e",
+        "blockId": "block-4265eabb76739279ccce824e4660f98e",
+        "blockHash": "b1f24267751cd73b4c61283a94c77dd42f6ae930faffdb3381c70d071ea8eaec",
+        "path": "Compendium/Spells/Level 2/ZoNn oF TRUTH.md",
+        "name": "ZoNn oF TRUTH",
+        "kind": "spell",
+        "fileHash": "7e3a88d5875264ec63694cc4f13fc30ecffe3dba90ba708d68679d035a440f9e"
+      },
+      "8b5faeec-35ba-5e77-aa0d-e71189139b05": {
+        "entityId": "8b5faeec-35ba-5e77-aa0d-e71189139b05",
+        "blockId": "block-8a2fe90867eba2a112a86b8e351c6a19",
+        "blockHash": "417d0e81a1b49fa10466c4a454e945ee4fb612db1e8379e08925a5fcea8bda9f",
+        "path": "Compendium/Creatures/Crr.md",
+        "name": "Crr",
+        "kind": "creature",
+        "fileHash": "757c7ccb0200a1636f8ce1a4080964ca8616a465a6c9e17e36c7825d0408be8c"
+      },
+      "34c9dfe6-d8ac-55e0-bd45-436470facfa9": {
+        "entityId": "34c9dfe6-d8ac-55e0-bd45-436470facfa9",
+        "blockId": "block-68e36d161ad7bd831a042fa433cc4136",
+        "blockHash": "4b38267802d30b99963da90c2a6a16583f842348b3015f1f76a478bff7694a09",
+        "path": "Compendium/Creatures/Elepnlrut.md",
+        "name": "Elepnlrut",
+        "kind": "creature",
+        "fileHash": "333a5ecc2242839c11fe4ab17cf53eda91c38faf1b5fb3922cd9770f3c1fd27b"
+      },
+      "ba48009a-05a8-51f6-b9f0-5f2fb8c909f3": {
+        "entityId": "ba48009a-05a8-51f6-b9f0-5f2fb8c909f3",
+        "blockId": "block-6abecf7e68b82c5909f770b64230b7c3",
+        "blockHash": "56e254be9bb513e2c0fd751a20e791f3f78f195ea30218b2781ff29d2bf7b006",
+        "path": "Compendium/Creatures/Qunsrr.md",
+        "name": "Qunsrr",
+        "kind": "creature",
+        "fileHash": "f41659567b63739a479417d2281481b0c50bec4dc34dc2316ef01a5c454bcaa1"
+      },
+      "7ce08258-2aa4-5d7c-b983-7bc485d28b27": {
+        "entityId": "7ce08258-2aa4-5d7c-b983-7bc485d28b27",
+        "blockId": "block-0066dce3e18af6573fdca68a848de427",
+        "blockHash": "c44144590834ebac837c5320e165062fd42cf9f5c2eef437440f9e6cc2a13358",
+        "path": "Compendium/Creatures/Suno Taopolr.md",
+        "name": "Suno Taopolr",
+        "kind": "creature",
+        "fileHash": "ef34ddec39ead56c85addb446ec690168dfd9bdc8e0ff77aef12722bd4f523b0"
+      }
+    },
+    "assets": {
+      "f58b8990ec85137b53c79fea0bae00451202291e3dbc8fdbf4fc35358900ba6d.jpg": "f58b8990ec85137b53c79fea0bae00451202291e3dbc8fdbf4fc35358900ba6d",
+      "e77462f77dde994ce910d496a3b05bc4690367cfc8aeefb8d03122514ea4be83.jpg": "e77462f77dde994ce910d496a3b05bc4690367cfc8aeefb8d03122514ea4be83",
+      "de8fc3859efadf5a8ce47877dc3fefd166433b37bdc125d598d1218676bef908.jpg": "de8fc3859efadf5a8ce47877dc3fefd166433b37bdc125d598d1218676bef908",
+      "ceebae49b1c63835214749f73e528be633949bcb5ab63ff99f4c70cc82a06dc4.jpg": "ceebae49b1c63835214749f73e528be633949bcb5ab63ff99f4c70cc82a06dc4",
+      "8dacfc63e22fad8b502028738b05997be50e2f41935e203ab5e17f551f741bc3.jpg": "8dacfc63e22fad8b502028738b05997be50e2f41935e203ab5e17f551f741bc3",
+      "daf564e4b11e93f74c9f90280718f7e6f62b03825bdaa5be9503073921254b15.jpg": "daf564e4b11e93f74c9f90280718f7e6f62b03825bdaa5be9503073921254b15",
+      "cd2055004b5f1e38e2a22450281740de018a98b2e6d9e32fb96728f97f1c3e78.jpg": "cd2055004b5f1e38e2a22450281740de018a98b2e6d9e32fb96728f97f1c3e78",
+      "85d7e371c90092fd2a69cd31b10d44aae6167c38c668fa3d5c0f8480f7a8ef93.jpg": "85d7e371c90092fd2a69cd31b10d44aae6167c38c668fa3d5c0f8480f7a8ef93",
+      "4152dd79176a7d310e395c699608f91812a30e691bb21c6c77dd1299b7705acb.jpg": "4152dd79176a7d310e395c699608f91812a30e691bb21c6c77dd1299b7705acb",
+      "77638accb9e39d5a2e998748ac222763ad2898d3a908f8e1c916b9f9033f5909.jpg": "77638accb9e39d5a2e998748ac222763ad2898d3a908f8e1c916b9f9033f5909",
+      "d183956a6958eccef3ffd6bc8ca35e3e382c0c7d75e65b338adcf94981655603.jpg": "d183956a6958eccef3ffd6bc8ca35e3e382c0c7d75e65b338adcf94981655603",
+      "a91513a6bcff780508539d2b19409310439bad48810c7387e9dd11ee5f0ec1b9.jpg": "a91513a6bcff780508539d2b19409310439bad48810c7387e9dd11ee5f0ec1b9",
+      "0139619f4a14e86206be01f64371a784b3461e351d0bde76842a1b56c9188f94.jpg": "0139619f4a14e86206be01f64371a784b3461e351d0bde76842a1b56c9188f94",
+      "8ef53731583de9cb4813e823ab381d6bd0efe3c0728d297a929b316aadc18a90.jpg": "8ef53731583de9cb4813e823ab381d6bd0efe3c0728d297a929b316aadc18a90",
+      "6f65a28ab80436bb58296e2cac8965fa8776e2a756820d024eea88a549ebf20e.jpg": "6f65a28ab80436bb58296e2cac8965fa8776e2a756820d024eea88a549ebf20e",
+      "08130e433f1577ba2a87d934cd77fa333db8c2985b5600ef2d94fd809282629d.jpg": "08130e433f1577ba2a87d934cd77fa333db8c2985b5600ef2d94fd809282629d",
+      "26441662a34b4bb794024c439f10552246a951135e6863464d0b9a7f250ab976.jpg": "26441662a34b4bb794024c439f10552246a951135e6863464d0b9a7f250ab976",
+      "a8558cb9044c8da741722f6a94168b0ca8df94a6c7eb8dd53535e2f6a111c946.jpg": "a8558cb9044c8da741722f6a94168b0ca8df94a6c7eb8dd53535e2f6a111c946",
+      "189cef666d697dc871800369a1e6478c6e492628bbc8ecf53f4a40778304404d.jpg": "189cef666d697dc871800369a1e6478c6e492628bbc8ecf53f4a40778304404d",
+      "255aee46af6dea9ced5d1ec2285217a2653fd37691e39c3e0d5ea8b914b1f24e.jpg": "255aee46af6dea9ced5d1ec2285217a2653fd37691e39c3e0d5ea8b914b1f24e",
+      "8af4cd7fded068d91ccdd52087fdf7ac78e3c431ba48bcc5c491951f27259a39.jpg": "8af4cd7fded068d91ccdd52087fdf7ac78e3c431ba48bcc5c491951f27259a39",
+      "daeed37cdd05890a87929f122daf0cc9eab7d91f056e1b4727321642bb80fd50.jpg": "daeed37cdd05890a87929f122daf0cc9eab7d91f056e1b4727321642bb80fd50",
+      "8deea20f620e36db9bb9d8e3ebac08806315b97edd8b3d3f5a938d5d9cb2c026.jpg": "8deea20f620e36db9bb9d8e3ebac08806315b97edd8b3d3f5a938d5d9cb2c026",
+      "e4c996e9534d4c3584b6e8d385c7a0675077a7b827935893afa8f49ecbe61299.jpg": "e4c996e9534d4c3584b6e8d385c7a0675077a7b827935893afa8f49ecbe61299",
+      "36054142268992ec4ba54c863056c179ef49315a20ad3ff0fc1a979e1c918816.jpg": "36054142268992ec4ba54c863056c179ef49315a20ad3ff0fc1a979e1c918816",
+      "6cfec2787ebe0524a7152de90b36ef5e54ed995cbe15505e21a0772f20040d86.jpg": "6cfec2787ebe0524a7152de90b36ef5e54ed995cbe15505e21a0772f20040d86",
+      "d46984306dc2945beb7eac97d9d4762f9812fab98132c41c9f01c2f508821dc9.jpg": "d46984306dc2945beb7eac97d9d4762f9812fab98132c41c9f01c2f508821dc9",
+      "38d38858a741ceffb60db89f87412a36d9b1c25e33dd25d176f983bf41c8be4f.jpg": "38d38858a741ceffb60db89f87412a36d9b1c25e33dd25d176f983bf41c8be4f",
+      "ff89737e17f26ba106033e40a05c53a0fe3d4c1a2596528a4e41ce5023650081.jpg": "ff89737e17f26ba106033e40a05c53a0fe3d4c1a2596528a4e41ce5023650081",
+      "9b61f45cf270712028cceebc8eca9472386af8b15ab5aefab4f5369fd81d4323.jpg": "9b61f45cf270712028cceebc8eca9472386af8b15ab5aefab4f5369fd81d4323",
+      "472f91dda3b7abbb666d9f071295655c8773d56e630848f6dc1f9468dbfb421e.jpg": "472f91dda3b7abbb666d9f071295655c8773d56e630848f6dc1f9468dbfb421e",
+      "0117a2bfd01c9d0dbdcc9ead7b7fb27ad67ba0e9800553fe348b27df16d2174c.jpg": "0117a2bfd01c9d0dbdcc9ead7b7fb27ad67ba0e9800553fe348b27df16d2174c",
+      "2f87e6e0e2fde5cbd17aec09ef1b03525571bc5d1a0d5cf26c455b8dc55c4dbb.jpg": "2f87e6e0e2fde5cbd17aec09ef1b03525571bc5d1a0d5cf26c455b8dc55c4dbb",
+      "6a3637cbd171b2a5e81d0db157079d5ad4121aaf04ba3567f30eb86b4a7c3db0.jpg": "6a3637cbd171b2a5e81d0db157079d5ad4121aaf04ba3567f30eb86b4a7c3db0",
+      "052b9ca92b5417e830b841c08fcd33e26dccf2957f3f10c66557267c00d5ba7a.jpg": "052b9ca92b5417e830b841c08fcd33e26dccf2957f3f10c66557267c00d5ba7a",
+      "38457e6618e6f857272744e6ad8b3beb502787dc0fd93b10e9266aee2e563764.jpg": "38457e6618e6f857272744e6ad8b3beb502787dc0fd93b10e9266aee2e563764",
+      "ace9b243931e44a3d14970c287ac7f0bf87520ee4e3b61425b05eeaef2a973fa.jpg": "ace9b243931e44a3d14970c287ac7f0bf87520ee4e3b61425b05eeaef2a973fa",
+      "6c2bef568f3bd30f58841064032d6ad5dcb8ee657497e5cb98a0a1af7a9ba1ac.jpg": "6c2bef568f3bd30f58841064032d6ad5dcb8ee657497e5cb98a0a1af7a9ba1ac",
+      "fa0805b72245082b71779ecaa9cb18860c11e4a3e0dd2b40a0d52bdb3c1d712c.jpg": "fa0805b72245082b71779ecaa9cb18860c11e4a3e0dd2b40a0d52bdb3c1d712c",
+      "15478db5ed777d2a4fee8927cf27ab82d997d1deb9d6004a429034efd89effe6.jpg": "15478db5ed777d2a4fee8927cf27ab82d997d1deb9d6004a429034efd89effe6",
+      "8acd77f5913a0c9f9baf21893dcbd67f3614135f07f09626d2d0bc2c491d73f0.jpg": "8acd77f5913a0c9f9baf21893dcbd67f3614135f07f09626d2d0bc2c491d73f0",
+      "9a7a466c662a46b493bb3f4dfc983c449c91a97b43e950c4176e001f4b237dc0.jpg": "9a7a466c662a46b493bb3f4dfc983c449c91a97b43e950c4176e001f4b237dc0",
+      "5552072da7bd8faf919e15f639011e3e6787ba67092aa44c1dc0a9f10100cf68.jpg": "5552072da7bd8faf919e15f639011e3e6787ba67092aa44c1dc0a9f10100cf68",
+      "6f5db80e70b9bcabd5dfb83e04085e0c8c5a90d84b236f85ae486704c37c81e7.jpg": "6f5db80e70b9bcabd5dfb83e04085e0c8c5a90d84b236f85ae486704c37c81e7",
+      "20076d7a30d107a6cfae874ae763f88defe0e2b3b245087017ffcead4f1ef9f0.jpg": "20076d7a30d107a6cfae874ae763f88defe0e2b3b245087017ffcead4f1ef9f0",
+      "b83bbd1010f0512957ed9984937746d67d5cc5a35e0ee10fc12fb830ea43f012.jpg": "b83bbd1010f0512957ed9984937746d67d5cc5a35e0ee10fc12fb830ea43f012",
+      "5575264971eab460b91578a735553e0b2d68f1ba56c08abede3a780e8a3650f3.jpg": "5575264971eab460b91578a735553e0b2d68f1ba56c08abede3a780e8a3650f3",
+      "215994990d00d499c8e592772472cf960cdafe244cba1ec7adc07bf5b0e7a38e.jpg": "215994990d00d499c8e592772472cf960cdafe244cba1ec7adc07bf5b0e7a38e",
+      "59745dd5c31d30204c2af7c7ce2c9e4d1153e2256c567f0fea3771fc75356e7e.jpg": "59745dd5c31d30204c2af7c7ce2c9e4d1153e2256c567f0fea3771fc75356e7e",
+      "bd044f5e21e7ae0367a92b701740ff90acfc0a37c51d672046ac1711090c8cac.jpg": "bd044f5e21e7ae0367a92b701740ff90acfc0a37c51d672046ac1711090c8cac",
+      "20fa065e937a7ec394bae4c315185e2576f1bbd997460006b21cbdb81c88cf46.jpg": "20fa065e937a7ec394bae4c315185e2576f1bbd997460006b21cbdb81c88cf46",
+      "2ff68c02aceb4a0e1f6dc6619a25d1c3a93fd270e97eb199403e2d006b3838c2.jpg": "2ff68c02aceb4a0e1f6dc6619a25d1c3a93fd270e97eb199403e2d006b3838c2",
+      "1354beba86adf6c540a98c6ab6a12c3e7a5025ca389e39527d284a5488d0c6c1.jpg": "1354beba86adf6c540a98c6ab6a12c3e7a5025ca389e39527d284a5488d0c6c1",
+      "32c83b464455eb764d8d76a2289c2f8ef31b918fb4b7df8cf0b347ae99488135.jpg": "32c83b464455eb764d8d76a2289c2f8ef31b918fb4b7df8cf0b347ae99488135",
+      "0e971ba03194045d4b27a7fbe5b46536d06dd1b657b5a1381c42973e28996814.jpg": "0e971ba03194045d4b27a7fbe5b46536d06dd1b657b5a1381c42973e28996814",
+      "6d91f8bdee4dafffd8b3b64c44574efdcccb33f09680d6556a54c08173a14bf4.jpg": "6d91f8bdee4dafffd8b3b64c44574efdcccb33f09680d6556a54c08173a14bf4",
+      "b28067a7c4e2b7dbbeea77c0c505093ae1229c360bd014a1003be470226b16d1.jpg": "b28067a7c4e2b7dbbeea77c0c505093ae1229c360bd014a1003be470226b16d1",
+      "554f6442273f236b2e1e8d7f9d95cc8caf2788da07219a76e3097f9ff97242ee.jpg": "554f6442273f236b2e1e8d7f9d95cc8caf2788da07219a76e3097f9ff97242ee",
+      "7de4ac13204b1f7b36397c3d6bcb17bc50e6ad56ad8a2c9db3b0f7ee9ba69ad7.jpg": "7de4ac13204b1f7b36397c3d6bcb17bc50e6ad56ad8a2c9db3b0f7ee9ba69ad7",
+      "4ed1728d1f12e867bf8bd66eceb9b4decc947c258e498e67a6dc1eb04c4fe666.jpg": "4ed1728d1f12e867bf8bd66eceb9b4decc947c258e498e67a6dc1eb04c4fe666",
+      "323fc7e85431cf0fd0ef0ccc967e121c4d3717b22c0d570ba16da9e5e86e1ecc.jpg": "323fc7e85431cf0fd0ef0ccc967e121c4d3717b22c0d570ba16da9e5e86e1ecc",
+      "2b6f185be4ad858e7b4a078f74d963a8dc7399d0d79673e6398c2ae5ee4d0c39.jpg": "2b6f185be4ad858e7b4a078f74d963a8dc7399d0d79673e6398c2ae5ee4d0c39",
+      "3f96465c0c5e6c6a473201dc22accbb5bb4e008d0574355a5ee2363bd6df4a00.jpg": "3f96465c0c5e6c6a473201dc22accbb5bb4e008d0574355a5ee2363bd6df4a00",
+      "f04279df3f5171b71e6f71e1e40895d800a7c0a7ebf517b6184e3622ea49e85a.jpg": "f04279df3f5171b71e6f71e1e40895d800a7c0a7ebf517b6184e3622ea49e85a",
+      "22113cb6da5912b76b0b338114b5eb757d198ff6ef91ebe987f544250a59e117.jpg": "22113cb6da5912b76b0b338114b5eb757d198ff6ef91ebe987f544250a59e117",
+      "d15b0ce220d8a7019b59b6ab4425144a2837bc861fa9d267ca28065f5c68ccb9.jpg": "d15b0ce220d8a7019b59b6ab4425144a2837bc861fa9d267ca28065f5c68ccb9",
+      "c3c85c3f453b2bd2431e68959ccbbed9a695fcbabded4e2b235ba96c56c41374.jpg": "c3c85c3f453b2bd2431e68959ccbbed9a695fcbabded4e2b235ba96c56c41374",
+      "ba1db1ad0a0b7f150475c6f29e34e2b88b1fbe320c2dd2a642f92830d61dfcbc.jpg": "ba1db1ad0a0b7f150475c6f29e34e2b88b1fbe320c2dd2a642f92830d61dfcbc",
+      "702b79b2e8d30d7afdd3c806656c697304dcd735b095b2960411cd582b04c328.jpg": "702b79b2e8d30d7afdd3c806656c697304dcd735b095b2960411cd582b04c328",
+      "42be3ebbfd542d031adfca678ca19c6ee58426ee83cabd89b23def30b091c542.jpg": "42be3ebbfd542d031adfca678ca19c6ee58426ee83cabd89b23def30b091c542",
+      "ce088af47e959a3cb93bdb5047974932f01f72a071d64c894ab7e32748e3be55.jpg": "ce088af47e959a3cb93bdb5047974932f01f72a071d64c894ab7e32748e3be55",
+      "d9187498d4a8b01e318b6c8ff9599e16d87500b3bbf65d36bfc8ada02f036b4d.jpg": "d9187498d4a8b01e318b6c8ff9599e16d87500b3bbf65d36bfc8ada02f036b4d",
+      "bec8b62de1ac93790d9161984bbedf50d2818422f87f3cb6e6371450d1cfd7a5.jpg": "bec8b62de1ac93790d9161984bbedf50d2818422f87f3cb6e6371450d1cfd7a5",
+      "d37fcacc1f1ac7a55b91f8fcd1876482283459a499bb354521b453140cae00f2.jpg": "d37fcacc1f1ac7a55b91f8fcd1876482283459a499bb354521b453140cae00f2",
+      "5a768c2588bb871c5974d63ad1598b281b88a43b79f832b63cc51c26f747a336.jpg": "5a768c2588bb871c5974d63ad1598b281b88a43b79f832b63cc51c26f747a336",
+      "8299df5aeee4311199d8a144b743966382ecf0cb82487f0c6c7a03078caa6642.jpg": "8299df5aeee4311199d8a144b743966382ecf0cb82487f0c6c7a03078caa6642",
+      "bb1d8330db0830a278086e1d0eb8a009654c5899586c4366e9e776164e6cc491.jpg": "bb1d8330db0830a278086e1d0eb8a009654c5899586c4366e9e776164e6cc491",
+      "9342db9c2b8fa50e347c22c0d19658a1dde1374c5b0672a01661f011dfac3f28.jpg": "9342db9c2b8fa50e347c22c0d19658a1dde1374c5b0672a01661f011dfac3f28",
+      "56af55b992e87ff341037a0e241a563493c3724f0794dd0aad7858bc02991fb9.jpg": "56af55b992e87ff341037a0e241a563493c3724f0794dd0aad7858bc02991fb9",
+      "fb267b3a5ea754754a3aad868f5c51e62ddc0d864364be67ba7efa38aa860c54.jpg": "fb267b3a5ea754754a3aad868f5c51e62ddc0d864364be67ba7efa38aa860c54",
+      "cf5ebbeda3be636f142508fad9aa60d474b8cf22bf3fc5204392cbd487932b2c.jpg": "cf5ebbeda3be636f142508fad9aa60d474b8cf22bf3fc5204392cbd487932b2c",
+      "f11b7a6b4741e308e2bc215591b0996e45dff464e1ad470bb245b8f6dac12f85.jpg": "f11b7a6b4741e308e2bc215591b0996e45dff464e1ad470bb245b8f6dac12f85",
+      "c78a3c2a39580f1f4367574f5a18b08e6d59c6c4d4e0161753bb976a52efbcb2.jpg": "c78a3c2a39580f1f4367574f5a18b08e6d59c6c4d4e0161753bb976a52efbcb2",
+      "e84fe6c45efab01b413dc7bd560f8b3248978ae293bae267cf3147009c070e45.jpg": "e84fe6c45efab01b413dc7bd560f8b3248978ae293bae267cf3147009c070e45",
+      "7ca968b22b2b8fcc6a414dc7683c4cad53e7640a795b0f9ef88719f66c08eb0f.jpg": "7ca968b22b2b8fcc6a414dc7683c4cad53e7640a795b0f9ef88719f66c08eb0f",
+      "3e009318215cc1ccc5c29f2e50055ac7b299f13dadcc44e59fa754dea590d7f5.jpg": "3e009318215cc1ccc5c29f2e50055ac7b299f13dadcc44e59fa754dea590d7f5",
+      "677dd0ce7db970c0b694be6d105dbc34ad6bc327492a4ad92d412ada9e127975.jpg": "677dd0ce7db970c0b694be6d105dbc34ad6bc327492a4ad92d412ada9e127975",
+      "f150cdaf836b9d03637888112f40cac4fe76ff61dc62231fe480fc4b1eff071d.jpg": "f150cdaf836b9d03637888112f40cac4fe76ff61dc62231fe480fc4b1eff071d",
+      "f82febf7604cae167fb133f49aa378861dca5fd3698407455b76d3a6cd9f8c49.jpg": "f82febf7604cae167fb133f49aa378861dca5fd3698407455b76d3a6cd9f8c49",
+      "95cac62df5c0b27b0fb55399b1e47f9606ad160111d434d4eaa9517a9e5e09f6.jpg": "95cac62df5c0b27b0fb55399b1e47f9606ad160111d434d4eaa9517a9e5e09f6",
+      "18078b142523e7b4ea50f6e8990cb86dc68bb4d67a52bd20e31b017dac807ab2.jpg": "18078b142523e7b4ea50f6e8990cb86dc68bb4d67a52bd20e31b017dac807ab2",
+      "db695e104745e177f15cd7278cf017bf9a3200b7f1a327be9f89492cdbefa6cb.jpg": "db695e104745e177f15cd7278cf017bf9a3200b7f1a327be9f89492cdbefa6cb",
+      "74822a08b35516451d597c91d9c1ba9a38841d1ff18ff88009eaaf5dcb8bc8ad.jpg": "74822a08b35516451d597c91d9c1ba9a38841d1ff18ff88009eaaf5dcb8bc8ad",
+      "8ba51c4596c1f7441a9bc26ced1167d455a4d034481557721ceee2a60b85bd67.jpg": "8ba51c4596c1f7441a9bc26ced1167d455a4d034481557721ceee2a60b85bd67",
+      "51b13fa7797bf56d475b1d82c1eca7b9411b1a4baa33dbc752ab6c32090ea8b0.jpg": "51b13fa7797bf56d475b1d82c1eca7b9411b1a4baa33dbc752ab6c32090ea8b0",
+      "5b100e587ccf3bc6fa83c97bba34d1f5072558c2ebdf88242e74a8ff7ed50cb9.jpg": "5b100e587ccf3bc6fa83c97bba34d1f5072558c2ebdf88242e74a8ff7ed50cb9",
+      "3b765900d77c2e56d1e84805af6007710795c2cff05138aa6246269995fd3cc6.jpg": "3b765900d77c2e56d1e84805af6007710795c2cff05138aa6246269995fd3cc6",
+      "dec6138b54cb3b6f64d5dbb229d798a7dc8e4bb52a942b5aac50fa5aace3bd56.jpg": "dec6138b54cb3b6f64d5dbb229d798a7dc8e4bb52a942b5aac50fa5aace3bd56",
+      "af2ff62a0189b593aaf779d8bf0e23fc78a92d55c293dbeeecaa611dea3aee08.jpg": "af2ff62a0189b593aaf779d8bf0e23fc78a92d55c293dbeeecaa611dea3aee08",
+      "12e1bd1fb3b40a79dd7c20e1e3d0306105f97e6d75191647365c1bd56c5691e3.jpg": "12e1bd1fb3b40a79dd7c20e1e3d0306105f97e6d75191647365c1bd56c5691e3",
+      "e6cd7cb20602a5d043a47ee27d9fe890b350fc1dcbbd6a2d3901d3e73e13e5ce.jpg": "e6cd7cb20602a5d043a47ee27d9fe890b350fc1dcbbd6a2d3901d3e73e13e5ce",
+      "90f1f69a0c250f2ce51fb181489ddd3889f0713678eb3a6ab0290c0896c75a41.jpg": "90f1f69a0c250f2ce51fb181489ddd3889f0713678eb3a6ab0290c0896c75a41",
+      "b6c27b968f80a78bab277c68c378a773e6a62be0de4ee10634d7041b874f3c12.jpg": "b6c27b968f80a78bab277c68c378a773e6a62be0de4ee10634d7041b874f3c12",
+      "cc92cc632ca3a2c0c9aa110a6fc57e5a1d4501818ed844b01b14377a0532854a.jpg": "cc92cc632ca3a2c0c9aa110a6fc57e5a1d4501818ed844b01b14377a0532854a",
+      "2f41029e810213c508905ad85354d85f7193b065d027e122bb75652311629942.jpg": "2f41029e810213c508905ad85354d85f7193b065d027e122bb75652311629942",
+      "752e462833132bb0f2a7945b68c23ec74ff4e284bcc16cedf34f21abc3e6ed9a.jpg": "752e462833132bb0f2a7945b68c23ec74ff4e284bcc16cedf34f21abc3e6ed9a",
+      "27c8099063424a420ccb71b367c5d011531f77530ccd2f1c9c7acb4cd6cf6b51.jpg": "27c8099063424a420ccb71b367c5d011531f77530ccd2f1c9c7acb4cd6cf6b51",
+      "7eaef5d6d3b936f6c75031794e0eb50a95e7f55fca9ac6f283cba46a57e981d8.jpg": "7eaef5d6d3b936f6c75031794e0eb50a95e7f55fca9ac6f283cba46a57e981d8",
+      "def0a3a00240c0e3f46ffcc19949c260942af69a8c6b66e01a30bc07d1b51b91.jpg": "def0a3a00240c0e3f46ffcc19949c260942af69a8c6b66e01a30bc07d1b51b91",
+      "957d9dce420ce1601c881975f456b57f66037d012b92f7f142691671ea740902.jpg": "957d9dce420ce1601c881975f456b57f66037d012b92f7f142691671ea740902",
+      "d7fb46db787679a0dfdeb2001f22bfcff763db622273b1e36fa0f13c5ef42ba9.jpg": "d7fb46db787679a0dfdeb2001f22bfcff763db622273b1e36fa0f13c5ef42ba9",
+      "7b86b624ddcfbc451454f69e3efa67c98a29f7e6df3b29386111264680aa8807.jpg": "7b86b624ddcfbc451454f69e3efa67c98a29f7e6df3b29386111264680aa8807",
+      "b2b10c7f2c70f973aa773a4433c8a38564843878922ce466560ab16f7299ac3c.jpg": "b2b10c7f2c70f973aa773a4433c8a38564843878922ce466560ab16f7299ac3c",
+      "e5a0858495110258494b4728a77c3e0225ab8362a8b3239301b7475cf0881fbc.jpg": "e5a0858495110258494b4728a77c3e0225ab8362a8b3239301b7475cf0881fbc",
+      "99a2de73eea110f88e594cac7385de97cf75c5498a8e606839920a57e454bdcf.jpg": "99a2de73eea110f88e594cac7385de97cf75c5498a8e606839920a57e454bdcf",
+      "609d3fbbf4bf82318db2dd77c5972c25453d0aa00777c94ac975d7058613e930.jpg": "609d3fbbf4bf82318db2dd77c5972c25453d0aa00777c94ac975d7058613e930",
+      "ae57369053853ff5a89d0b1f55705a9e5a396924498d3ef36d8ce62559cb59c9.jpg": "ae57369053853ff5a89d0b1f55705a9e5a396924498d3ef36d8ce62559cb59c9",
+      "20a97c369a27269b14cc43c62c70417fa3e151a96a9df7f1a834ff4faeb2d22c.jpg": "20a97c369a27269b14cc43c62c70417fa3e151a96a9df7f1a834ff4faeb2d22c",
+      "fc2044949624ceb516ea2743f68ce19f588b2c461d4a5ded892bfc0e257fa466.jpg": "fc2044949624ceb516ea2743f68ce19f588b2c461d4a5ded892bfc0e257fa466",
+      "3300163deb6c709cb2002169727bee0451f4316c2ca099b8762472657859e2f9.jpg": "3300163deb6c709cb2002169727bee0451f4316c2ca099b8762472657859e2f9",
+      "be80eaa8c0040f21fd40267f573c1b3ae4eb74adeec411b39db686f4ea23c8f3.jpg": "be80eaa8c0040f21fd40267f573c1b3ae4eb74adeec411b39db686f4ea23c8f3",
+      "1fd6dd1dbcce2e47f00b23b35d22c9f52c33ae5bb32d22d04fde6fe7ce01d181.jpg": "1fd6dd1dbcce2e47f00b23b35d22c9f52c33ae5bb32d22d04fde6fe7ce01d181",
+      "85325e93c4d729f8f33ebcd38c2e4ab43ceff01c1017d4d0f04d3a17ec71b44f.jpg": "85325e93c4d729f8f33ebcd38c2e4ab43ceff01c1017d4d0f04d3a17ec71b44f",
+      "903fa63ef4aea24afb1c42db7f128eef1ce0aeba6157e558288667abe40e8988.jpg": "903fa63ef4aea24afb1c42db7f128eef1ce0aeba6157e558288667abe40e8988",
+      "77ba445561473bdad3a5faf5394921ae59d7f4ed41ee036bf780e51c3273b274.jpg": "77ba445561473bdad3a5faf5394921ae59d7f4ed41ee036bf780e51c3273b274",
+      "4ffbfd23314bd920e8a7a0afd256e8256e6c36cb489c36ed3063700f78c3410d.jpg": "4ffbfd23314bd920e8a7a0afd256e8256e6c36cb489c36ed3063700f78c3410d",
+      "30709f6e73e4386eb752ccaa9064e1dfdd4a85d4cff12455f8ac2e2843618b5c.jpg": "30709f6e73e4386eb752ccaa9064e1dfdd4a85d4cff12455f8ac2e2843618b5c",
+      "27b2afe91ea465ea5b6b613604d94a9b395aeb5b51f24bc1e255d40233d1ff90.jpg": "27b2afe91ea465ea5b6b613604d94a9b395aeb5b51f24bc1e255d40233d1ff90",
+      "41d69b9df4b5078d9a61487c7079c116b009ef4d6ad605d79aea9ed16bb8aa18.jpg": "41d69b9df4b5078d9a61487c7079c116b009ef4d6ad605d79aea9ed16bb8aa18",
+      "cdd335fe9aad46870ca53eb82f4861af1081a324fdbaff091425e941b817ec32.jpg": "cdd335fe9aad46870ca53eb82f4861af1081a324fdbaff091425e941b817ec32",
+      "ca9fe77462e1d2b487bf6108f571986dae7890e23936f68db273c307863f19ed.jpg": "ca9fe77462e1d2b487bf6108f571986dae7890e23936f68db273c307863f19ed",
+      "d2ae6cdcfba739e679e0a1a168815a0b6eefd7dd3531916be529738ea46f9ec1.jpg": "d2ae6cdcfba739e679e0a1a168815a0b6eefd7dd3531916be529738ea46f9ec1",
+      "235690acd4c6f56d3eb3d91f1f82b8cb1504f764ebd880a087a1965d414b01cb.jpg": "235690acd4c6f56d3eb3d91f1f82b8cb1504f764ebd880a087a1965d414b01cb",
+      "231b1a6def56b7533186d12237aa6093762cd00d1181bc84b95d65cc00abcfcc.jpg": "231b1a6def56b7533186d12237aa6093762cd00d1181bc84b95d65cc00abcfcc",
+      "b83f6f584f8d53e61e174172c8f9a5934bfaa84c3211113b722e0b1f297f6e04.jpg": "b83f6f584f8d53e61e174172c8f9a5934bfaa84c3211113b722e0b1f297f6e04",
+      "4bbf60ae2020f4c8f07bc46e3a13354e21ab7f3084cb61fcf1b736032ba618ca.jpg": "4bbf60ae2020f4c8f07bc46e3a13354e21ab7f3084cb61fcf1b736032ba618ca",
+      "ea0fe8c8f6ca14e49a90171f67700428d10a79cb5b9ec37d8150f9d5d785bcab.jpg": "ea0fe8c8f6ca14e49a90171f67700428d10a79cb5b9ec37d8150f9d5d785bcab",
+      "d0f268db525ed7ac10bb08465c861ad4771afe1e9de752939f36ff294bd422d9.jpg": "d0f268db525ed7ac10bb08465c861ad4771afe1e9de752939f36ff294bd422d9",
+      "b452d5cabe8993f46de443843b2731c1540afd18a3b65418d4cf4b8aab20ae39.jpg": "b452d5cabe8993f46de443843b2731c1540afd18a3b65418d4cf4b8aab20ae39",
+      "2dd3c7f2d0877dd987ae209f02b90c6d2fe9b5fed144171789309bbbda0ac28e.jpg": "2dd3c7f2d0877dd987ae209f02b90c6d2fe9b5fed144171789309bbbda0ac28e",
+      "321a6d92d6c3ce492aa2723968ba84423ec4f8e76486182cc96d62ebec7336c2.jpg": "321a6d92d6c3ce492aa2723968ba84423ec4f8e76486182cc96d62ebec7336c2",
+      "1f477b59695646d221d439a43b0cafffc64f8c1e1ac46757e6d16eca19306edc.jpg": "1f477b59695646d221d439a43b0cafffc64f8c1e1ac46757e6d16eca19306edc",
+      "dc247db45f5da73604a39d7eef4097ea9721352909eaadfade993568a6b289c2.jpg": "dc247db45f5da73604a39d7eef4097ea9721352909eaadfade993568a6b289c2",
+      "f01b882433255641ac1f261cdf2b572a82310a6a8e9d2187192a832f82de9614.jpg": "f01b882433255641ac1f261cdf2b572a82310a6a8e9d2187192a832f82de9614",
+      "e00934d04ca29cb6c19305144fda3e4b34d56aa302d3b31e03d3a88cdd64f7a5.jpg": "e00934d04ca29cb6c19305144fda3e4b34d56aa302d3b31e03d3a88cdd64f7a5",
+      "35b106cd5c141762ad78fab953c4977cc933eda1c88fc2a8bb4007ce0d81468c.jpg": "35b106cd5c141762ad78fab953c4977cc933eda1c88fc2a8bb4007ce0d81468c",
+      "271702554977a2d397641b1150bfd2819031e34bd0c7fb69157e6a86362526eb.jpg": "271702554977a2d397641b1150bfd2819031e34bd0c7fb69157e6a86362526eb",
+      "0a8c29ef919666687edccc843c4bd3fcad8fbe709c3ad5a698246b93d06e05b8.jpg": "0a8c29ef919666687edccc843c4bd3fcad8fbe709c3ad5a698246b93d06e05b8",
+      "4fc2b7a4049904a0c639fe25f1bd545cef8c63cb9c63b5c57acdef3214d2063a.jpg": "4fc2b7a4049904a0c639fe25f1bd545cef8c63cb9c63b5c57acdef3214d2063a",
+      "689538cd248f9f82a5e0880dd39a8181e65d444962c4b5b23dfc710a59d68e4b.jpg": "689538cd248f9f82a5e0880dd39a8181e65d444962c4b5b23dfc710a59d68e4b",
+      "eb6e03ca02eb744599faa922670a7ba3bd191ae86df0c4cdbd6810cf0fd16bb3.jpg": "eb6e03ca02eb744599faa922670a7ba3bd191ae86df0c4cdbd6810cf0fd16bb3",
+      "46a3bf09fbf302a39b51e45e2c66315649d1d99c9363bcc69f251dabb408a72d.jpg": "46a3bf09fbf302a39b51e45e2c66315649d1d99c9363bcc69f251dabb408a72d",
+      "898d428f99d0a481fd8acb2313537c121107b8e96729994f665688562c14a00d.jpg": "898d428f99d0a481fd8acb2313537c121107b8e96729994f665688562c14a00d",
+      "fc535064065020148fdd38c546366e38bf17aee5579e85f90f007216da22c8cd.jpg": "fc535064065020148fdd38c546366e38bf17aee5579e85f90f007216da22c8cd",
+      "242a03e1a8816775ae67b9a5b67d34dca1b1394c1f1117cc3df3182de9bf52bc.jpg": "242a03e1a8816775ae67b9a5b67d34dca1b1394c1f1117cc3df3182de9bf52bc",
+      "0fe85980bb617c75d4e66973d7658825ddfd94c9d60bd2080406dccd6361a17f.jpg": "0fe85980bb617c75d4e66973d7658825ddfd94c9d60bd2080406dccd6361a17f",
+      "fb9734f6dbedbe27e9cad1f67396707995699e6e49486c453e9299a045ea5354.jpg": "fb9734f6dbedbe27e9cad1f67396707995699e6e49486c453e9299a045ea5354",
+      "24ebef34e4035a44fff0c17ebdc8c1f972bff2f557b1a472f488855aa6754951.jpg": "24ebef34e4035a44fff0c17ebdc8c1f972bff2f557b1a472f488855aa6754951",
+      "13b625a27d3c68a482d7dd6efde9fcfb6c684de3d527b4628fe1ed0fe3a8a726.jpg": "13b625a27d3c68a482d7dd6efde9fcfb6c684de3d527b4628fe1ed0fe3a8a726",
+      "69756d3b381a762902c1cd34284b35ef116b0a27bcc277c90198b6822061ec4a.jpg": "69756d3b381a762902c1cd34284b35ef116b0a27bcc277c90198b6822061ec4a",
+      "a38dd5d4bf6a6a69dddc93402c7403960106b4a0537dd7c3cf1285cd73ff011f.jpg": "a38dd5d4bf6a6a69dddc93402c7403960106b4a0537dd7c3cf1285cd73ff011f",
+      "8dd7224bca1e5e888dcef30f203cb4be6494f69f6d243299133f736a861d7f90.jpg": "8dd7224bca1e5e888dcef30f203cb4be6494f69f6d243299133f736a861d7f90",
+      "3cb4df5b2e5ddcfd336373ea20683a750115d8fa27e9005b62a820d3a74974cd.jpg": "3cb4df5b2e5ddcfd336373ea20683a750115d8fa27e9005b62a820d3a74974cd",
+      "aa85e7edbd851e1790510fbef58551c20319c695325f2b41f0bfbda1b2732f4a.jpg": "aa85e7edbd851e1790510fbef58551c20319c695325f2b41f0bfbda1b2732f4a",
+      "28e9e13c81f7b65f424c1687ca6f0f1eca5e3a31ef84d6bd982a543fb698f208.jpg": "28e9e13c81f7b65f424c1687ca6f0f1eca5e3a31ef84d6bd982a543fb698f208",
+      "6525170bcbc74600b13173d50a33b0d7856b95b0c6253031cf29bdd6042b3b86.jpg": "6525170bcbc74600b13173d50a33b0d7856b95b0c6253031cf29bdd6042b3b86",
+      "d87d8c78655221eb4ba58ab219a226ab66e878ebe7831132c76b656a47586d67.jpg": "d87d8c78655221eb4ba58ab219a226ab66e878ebe7831132c76b656a47586d67",
+      "d6560b5396b396a855a229cbedea19bf92cbcf6ae3d3b56442f9423a19a24c66.jpg": "d6560b5396b396a855a229cbedea19bf92cbcf6ae3d3b56442f9423a19a24c66",
+      "2c6195183fba704efbf523d14fc1ee009afbbba77df7bba2f779212ee6669d5e.jpg": "2c6195183fba704efbf523d14fc1ee009afbbba77df7bba2f779212ee6669d5e",
+      "975dd22be386d7b21ab45e3aab7c659c6d9f600d59045157eb3129eed6073e1b.jpg": "975dd22be386d7b21ab45e3aab7c659c6d9f600d59045157eb3129eed6073e1b",
+      "34f9f5f5df81499445448c5d333ab39954e62b245735c0d3186f72ad969047ce.jpg": "34f9f5f5df81499445448c5d333ab39954e62b245735c0d3186f72ad969047ce",
+      "b0795b92f50a34bf18f96659cbb165ded391f48b6df4297120fbd4ba9bd8f283.jpg": "b0795b92f50a34bf18f96659cbb165ded391f48b6df4297120fbd4ba9bd8f283",
+      "ee06d8e36357ffdcda235475a379f40843ebad1446fb5ce1b263517e3220cb44.jpg": "ee06d8e36357ffdcda235475a379f40843ebad1446fb5ce1b263517e3220cb44",
+      "99d88e9418b350cbe43c753c16419ad00b445167a0e46f8932470ee51c7a5bfe.jpg": "99d88e9418b350cbe43c753c16419ad00b445167a0e46f8932470ee51c7a5bfe",
+      "22da8cda1ec9078e0f86699c40272f3feb309c9d5dc2e6d4d903bceaea709db2.jpg": "22da8cda1ec9078e0f86699c40272f3feb309c9d5dc2e6d4d903bceaea709db2",
+      "16689fc4087f694f8f7413c4802a909beadfa8dee218c3664c486dd36c4abd53.jpg": "16689fc4087f694f8f7413c4802a909beadfa8dee218c3664c486dd36c4abd53",
+      "ce18f01812da3869fdac9ca30f9fabe4ded8cb44159f1144a070e4d4b2cd85e4.jpg": "ce18f01812da3869fdac9ca30f9fabe4ded8cb44159f1144a070e4d4b2cd85e4",
+      "afb427b04d1157c7503907d234f8cb15e9b692df0fce12bf94ff4ad855a09406.jpg": "afb427b04d1157c7503907d234f8cb15e9b692df0fce12bf94ff4ad855a09406",
+      "836a846776ce8b4c51fc52031c18e3a8758732646c2f6a46fbf9c0e5395b0a8f.jpg": "836a846776ce8b4c51fc52031c18e3a8758732646c2f6a46fbf9c0e5395b0a8f",
+      "01f737c077d0f8078ccd947ad05f5d920b7f70fb0e63cb00c8fcf450c48ded43.jpg": "01f737c077d0f8078ccd947ad05f5d920b7f70fb0e63cb00c8fcf450c48ded43",
+      "901c322d691be82a50526d25755be60c2d1f748a4053310253c738418eb0cf52.jpg": "901c322d691be82a50526d25755be60c2d1f748a4053310253c738418eb0cf52",
+      "23b070bf1daef8ccf1a9fea87b933ffd28191586d9995f14c2cf38589f994bcd.jpg": "23b070bf1daef8ccf1a9fea87b933ffd28191586d9995f14c2cf38589f994bcd",
+      "7d49f9c79aeb56d0f895ce98934684dad3d53d447d2e8330e41e49029f877dfd.jpg": "7d49f9c79aeb56d0f895ce98934684dad3d53d447d2e8330e41e49029f877dfd",
+      "b8de6155ac8c3e0d2a434908ad807d8dce60ac84cb983138710e459b2d4f84d0.jpg": "b8de6155ac8c3e0d2a434908ad807d8dce60ac84cb983138710e459b2d4f84d0",
+      "5b8a3848c1fd6a366f58625e1f0c057a3124bef7ef1320fb9a9bcbf709bd82e5.jpg": "5b8a3848c1fd6a366f58625e1f0c057a3124bef7ef1320fb9a9bcbf709bd82e5",
+      "ad8752cc43d132fba6b9ca244961a98644df5e75c31c832f6ec062f59614083d.jpg": "ad8752cc43d132fba6b9ca244961a98644df5e75c31c832f6ec062f59614083d",
+      "5e1e05125f21076e6aca7ba99a3ee59b3831512f486daac1d3dc0ab792a4f143.jpg": "5e1e05125f21076e6aca7ba99a3ee59b3831512f486daac1d3dc0ab792a4f143",
+      "b883281a59216b95a5c6b5e01dae8f6cfe7c258241ea3c8ade77644fe4a6dec6.jpg": "b883281a59216b95a5c6b5e01dae8f6cfe7c258241ea3c8ade77644fe4a6dec6",
+      "a4461f0a53b69abcd4bb82300753ceff9fc405a46c2ac60a7b65bb7956817403.jpg": "a4461f0a53b69abcd4bb82300753ceff9fc405a46c2ac60a7b65bb7956817403",
+      "bd40c384f321fb86d980178e2bd043c737e87dd2d80b7ceb5d89e04bff90a621.jpg": "bd40c384f321fb86d980178e2bd043c737e87dd2d80b7ceb5d89e04bff90a621",
+      "1180d144d3cfa26da924d1d24096b9401b5ef0f7e4576e7b4d886ffeb6286317.jpg": "1180d144d3cfa26da924d1d24096b9401b5ef0f7e4576e7b4d886ffeb6286317",
+      "2e262f34d11467e911473e1ec07621c5105271b1de7fd8b9be12739011dbf704.jpg": "2e262f34d11467e911473e1ec07621c5105271b1de7fd8b9be12739011dbf704",
+      "200165b7c2a357ec267aad96d1f3012469a01582db08ab06804a1744ba922384.jpg": "200165b7c2a357ec267aad96d1f3012469a01582db08ab06804a1744ba922384",
+      "070106e9a38ce895d15e1bfe9983ab106c0888a9201d64bd2ad14a1c6abfc9cb.jpg": "070106e9a38ce895d15e1bfe9983ab106c0888a9201d64bd2ad14a1c6abfc9cb",
+      "cdbbad40f3aa6478b3ebfe2c2a027f595dc9ccdfaedafb938b149d93f7e4028a.jpg": "cdbbad40f3aa6478b3ebfe2c2a027f595dc9ccdfaedafb938b149d93f7e4028a",
+      "4d3888a8af181f24f406f36ad4cc1db07a1307352ea0d532901de117936ee468.jpg": "4d3888a8af181f24f406f36ad4cc1db07a1307352ea0d532901de117936ee468",
+      "f9c2071fc6e24ccf943ff215df44f305ad2347480a3bedf273d86bdd5ca9bf8d.jpg": "f9c2071fc6e24ccf943ff215df44f305ad2347480a3bedf273d86bdd5ca9bf8d",
+      "6f260a54ad5324075e4aa49e71f6209bfcb9a242f74b67ade4dc5e683bccdf55.jpg": "6f260a54ad5324075e4aa49e71f6209bfcb9a242f74b67ade4dc5e683bccdf55",
+      "4b4901102d42a6f7178fcf6668ba5bf171ffbab0c1028b88d2f85208e56e61c6.jpg": "4b4901102d42a6f7178fcf6668ba5bf171ffbab0c1028b88d2f85208e56e61c6",
+      "fcfa4c5a2e46849f56101bc53cbc7eee8c485397e63b43cfacc98abe030ec490.jpg": "fcfa4c5a2e46849f56101bc53cbc7eee8c485397e63b43cfacc98abe030ec490",
+      "1cda5a98be509eef8bdb9480a9911567a418335133633c2dcef5d6cc5393e87b.jpg": "1cda5a98be509eef8bdb9480a9911567a418335133633c2dcef5d6cc5393e87b",
+      "c86d4034e46697a5ab868e188d5baa861b434dcae95fd06d3823824351044ffb.jpg": "c86d4034e46697a5ab868e188d5baa861b434dcae95fd06d3823824351044ffb",
+      "bfe4b170b369561d1fb2db5970cbcebf6992042cea0aa0615db42dbf23ca5240.jpg": "bfe4b170b369561d1fb2db5970cbcebf6992042cea0aa0615db42dbf23ca5240",
+      "7e8bf5f13912a8b953cfe768bff740f8cb61d90ecad5a6ddd2566bc860a9441b.jpg": "7e8bf5f13912a8b953cfe768bff740f8cb61d90ecad5a6ddd2566bc860a9441b",
+      "059d2496c2cac156e99afb2c9273fc66772cd28cd9f789c5749ea28719aede14.jpg": "059d2496c2cac156e99afb2c9273fc66772cd28cd9f789c5749ea28719aede14",
+      "acb6c0cde8da581ead025925dcb4c42a33c25ee70d1319a7fec6c355c483add3.jpg": "acb6c0cde8da581ead025925dcb4c42a33c25ee70d1319a7fec6c355c483add3",
+      "e793095bb8b11bb64c81e8cf23562eb3d2e2028afcf9c9d19a947f844fb9c3e3.jpg": "e793095bb8b11bb64c81e8cf23562eb3d2e2028afcf9c9d19a947f844fb9c3e3",
+      "10d32f9e90caa78ec0a221225a1821fe2939d7931308ca3295b6e8d534b6c75a.jpg": "10d32f9e90caa78ec0a221225a1821fe2939d7931308ca3295b6e8d534b6c75a",
+      "e251ce868d714938fd7eb1ca810d9e4daa9d1c58b86b42b0b9b5a351ee11d335.jpg": "e251ce868d714938fd7eb1ca810d9e4daa9d1c58b86b42b0b9b5a351ee11d335",
+      "3ef3317c900fbf7cd2a0332e6c406e5d068eb28ff65c34ee15a45d18b3e12a96.jpg": "3ef3317c900fbf7cd2a0332e6c406e5d068eb28ff65c34ee15a45d18b3e12a96",
+      "2bee14bc957860a75ef35b91bf39c6d90953ce7b46b8c60ec4b3349f0a44beb3.jpg": "2bee14bc957860a75ef35b91bf39c6d90953ce7b46b8c60ec4b3349f0a44beb3",
+      "a8791387f9ad4d93f801ea4ce1fafb74f4ccc8d2edd504bad93becd2948e7515.jpg": "a8791387f9ad4d93f801ea4ce1fafb74f4ccc8d2edd504bad93becd2948e7515",
+      "3a969200299422462e64a273a3168ce0bb0f92630f53d657a320fd9e76e571ce.jpg": "3a969200299422462e64a273a3168ce0bb0f92630f53d657a320fd9e76e571ce",
+      "3594bcd2a3179a7972c3402fe34c5805a5f15475c59485a1c442ca64148b3755.jpg": "3594bcd2a3179a7972c3402fe34c5805a5f15475c59485a1c442ca64148b3755",
+      "091f5de945a49f297c6c8b1cd28567a77edda19fc06d129d2eada6cd2f971cd1.jpg": "091f5de945a49f297c6c8b1cd28567a77edda19fc06d129d2eada6cd2f971cd1",
+      "6edfb68b679cf81f5be118bb70c5fc89d4e1e9dbf35a82012579c37679110f59.jpg": "6edfb68b679cf81f5be118bb70c5fc89d4e1e9dbf35a82012579c37679110f59",
+      "29c3eb668c1a7836b6bde32ee1aed85616d7199636fc279dd76fa0b6434e30bc.jpg": "29c3eb668c1a7836b6bde32ee1aed85616d7199636fc279dd76fa0b6434e30bc",
+      "7ae0c7a5c7ec8e5d0e94d0c0fe87825388d1b00ad0c5d1e2ceefbc89c752ca0b.jpg": "7ae0c7a5c7ec8e5d0e94d0c0fe87825388d1b00ad0c5d1e2ceefbc89c752ca0b",
+      "e45c4f5ca4e714c9622ee940f46d1559ba5d9957e16e04d06beed0c9ae37ed5f.jpg": "e45c4f5ca4e714c9622ee940f46d1559ba5d9957e16e04d06beed0c9ae37ed5f",
+      "2d4ae7cff6b6947bc78aed1573b2a959ec95239f20c228c1cf2a56125abc4095.jpg": "2d4ae7cff6b6947bc78aed1573b2a959ec95239f20c228c1cf2a56125abc4095",
+      "2e66e8ada335a0b12d556ea24e9e5e95c066a32044941fbb7967e1849c8e2bd2.jpg": "2e66e8ada335a0b12d556ea24e9e5e95c066a32044941fbb7967e1849c8e2bd2",
+      "ed8c6ad4d3bcc3e6dc183e87fcf3b128b16b2ad68a7c923b17c60dd5167b95e1.jpg": "ed8c6ad4d3bcc3e6dc183e87fcf3b128b16b2ad68a7c923b17c60dd5167b95e1",
+      "bc36ab5f702ec8751b0b58a5fcbaeb3a7f81b2011ec21dff0e65ea5005fcfe91.jpg": "bc36ab5f702ec8751b0b58a5fcbaeb3a7f81b2011ec21dff0e65ea5005fcfe91",
+      "2271c29394727b4106cc46a9e8f7488b34d674f549c94d40f9d8764014923d4e.jpg": "2271c29394727b4106cc46a9e8f7488b34d674f549c94d40f9d8764014923d4e",
+      "50a8d25a4f9552a04330828746b9c03a2cb81396b018956ce2d2beeb0db7903e.jpg": "50a8d25a4f9552a04330828746b9c03a2cb81396b018956ce2d2beeb0db7903e",
+      "27e0cc19f7911487152d34ad1bff607edb690282733ca1af120d2959d979b15e.jpg": "27e0cc19f7911487152d34ad1bff607edb690282733ca1af120d2959d979b15e",
+      "efbcf64ba4b34f3497df6349d64667c491c050f4dacd56a0d9e042bfb8066b2c.jpg": "efbcf64ba4b34f3497df6349d64667c491c050f4dacd56a0d9e042bfb8066b2c",
+      "ae2b269afd8faafd9115252bbbfe41631613f9288366144536f0c75119a9b324.jpg": "ae2b269afd8faafd9115252bbbfe41631613f9288366144536f0c75119a9b324",
+      "dd781ffa071198e2738b85b38ad1b082b809cd9726384ab333c4e0a0deddc37b.jpg": "dd781ffa071198e2738b85b38ad1b082b809cd9726384ab333c4e0a0deddc37b",
+      "17c3f6adbcaab550e3b81bba92d7039ed22ffef5d5ceba9a71b85adb77e5e618.jpg": "17c3f6adbcaab550e3b81bba92d7039ed22ffef5d5ceba9a71b85adb77e5e618",
+      "ea94d21a20639253c675aaca21d10ce943d5ef5ff75241c262bdc45998de4dc4.jpg": "ea94d21a20639253c675aaca21d10ce943d5ef5ff75241c262bdc45998de4dc4",
+      "a59171c1953b586d0fe08ba544e7d252df1ac51ccaa966312cbf68f3bb75da8c.jpg": "a59171c1953b586d0fe08ba544e7d252df1ac51ccaa966312cbf68f3bb75da8c",
+      "da78b65be2b0c79f6e679025cc66fdf07ad3cb238f41e240d444fea2a56a0b5a.jpg": "da78b65be2b0c79f6e679025cc66fdf07ad3cb238f41e240d444fea2a56a0b5a",
+      "9c5f0db21522808a8f252515c8f24a34a2499bcee1c339a0e40e7399b7991086.jpg": "9c5f0db21522808a8f252515c8f24a34a2499bcee1c339a0e40e7399b7991086",
+      "9375ed6b8f62c8168cf6596130f5e07849be7c18123b9c09466a979befbfd533.jpg": "9375ed6b8f62c8168cf6596130f5e07849be7c18123b9c09466a979befbfd533",
+      "633bfbb8343861b7aacbb317592e54f57b49525f15241ed01fd68fcdee59389d.jpg": "633bfbb8343861b7aacbb317592e54f57b49525f15241ed01fd68fcdee59389d",
+      "201df46bca4f254c1bfdea3129d4ab13dcf12d9a1b9f469a957a19e76b3cd581.jpg": "201df46bca4f254c1bfdea3129d4ab13dcf12d9a1b9f469a957a19e76b3cd581",
+      "412ba772024367148540db833bea99914a3a95d7999dcf894286b4cfa5eb5bd0.jpg": "412ba772024367148540db833bea99914a3a95d7999dcf894286b4cfa5eb5bd0",
+      "ca67d8af43dc03670e98e6e62a2b6cb0e7be241151167e042f20dec93ee7aa8d.jpg": "ca67d8af43dc03670e98e6e62a2b6cb0e7be241151167e042f20dec93ee7aa8d",
+      "a250669aa589040aeb1b1d59d7dfa827521ea03abbf62d6fae882a3c66507e9e.jpg": "a250669aa589040aeb1b1d59d7dfa827521ea03abbf62d6fae882a3c66507e9e",
+      "520a6bfe1e540b33f3327a3c3f103f967750706004c0d3eab8318612c1f37dd0.jpg": "520a6bfe1e540b33f3327a3c3f103f967750706004c0d3eab8318612c1f37dd0",
+      "415540e261fcf967e2ec726441e6e4bbe26e4126fbee6644fc2cfbb86b2ed215.jpg": "415540e261fcf967e2ec726441e6e4bbe26e4126fbee6644fc2cfbb86b2ed215",
+      "3e6403ed422e4aa48f9e67689f27d5a0512ab542508e4c1fe5fee969bf09c125.jpg": "3e6403ed422e4aa48f9e67689f27d5a0512ab542508e4c1fe5fee969bf09c125",
+      "aca50697647d164aee0d6b3d0647a59cba1160de58da9bcedad100aa346f5bbe.jpg": "aca50697647d164aee0d6b3d0647a59cba1160de58da9bcedad100aa346f5bbe",
+      "bda4b49a50b959ade844d976a064c3704489d4315a4fb7897a50772e24d551a9.jpg": "bda4b49a50b959ade844d976a064c3704489d4315a4fb7897a50772e24d551a9",
+      "aa96c63a67e4c46049193c235fcaff26faa9e06b97a07059fea9d4a2ce8f5e9e.jpg": "aa96c63a67e4c46049193c235fcaff26faa9e06b97a07059fea9d4a2ce8f5e9e",
+      "5d38589b41f39b05c73b4344d92aa53749b30093d8a4c6bd595107a9d2edf318.jpg": "5d38589b41f39b05c73b4344d92aa53749b30093d8a4c6bd595107a9d2edf318",
+      "5d285d495dcf7185bf31125dcf981652776f57fbe3c060274c36042d50c1f532.jpg": "5d285d495dcf7185bf31125dcf981652776f57fbe3c060274c36042d50c1f532",
+      "de26e5ff91f3aef7b4f1a74b9927d4eb23159a49ff497dfb619b0deebf0bd1d8.jpg": "de26e5ff91f3aef7b4f1a74b9927d4eb23159a49ff497dfb619b0deebf0bd1d8",
+      "ec063f7bdfe46442d4197a4f32d943a2ba2d1ea37ef121a8f49ed8a98b6753a5.jpg": "ec063f7bdfe46442d4197a4f32d943a2ba2d1ea37ef121a8f49ed8a98b6753a5",
+      "6a9bb61d584da7b69a76204a97f8345ec5a5e3471288588d0462e5646220f44f.jpg": "6a9bb61d584da7b69a76204a97f8345ec5a5e3471288588d0462e5646220f44f",
+      "0da1d96ef17ad27b9099f1868a1ac246213e7cf1e463b3490dae18085b0de986.jpg": "0da1d96ef17ad27b9099f1868a1ac246213e7cf1e463b3490dae18085b0de986",
+      "2defb5b3c2328c7c6b194729c18939e2e30ffedd12683a71cf778b7577a1584d.jpg": "2defb5b3c2328c7c6b194729c18939e2e30ffedd12683a71cf778b7577a1584d",
+      "09df1f650506f6605deed6881d6cbb3cdd2b4968b958f3c1830cecdeebc341f9.jpg": "09df1f650506f6605deed6881d6cbb3cdd2b4968b958f3c1830cecdeebc341f9",
+      "01709746140c7df5e1bb16c2550b409f6fadd7d47ece0392ea7c1b0502127df8.jpg": "01709746140c7df5e1bb16c2550b409f6fadd7d47ece0392ea7c1b0502127df8",
+      "c5486aeefc7ac59f9dda7ba8185b3908186878bbae4b19519555e07ecb737a48.jpg": "c5486aeefc7ac59f9dda7ba8185b3908186878bbae4b19519555e07ecb737a48",
+      "39b03dab60c09f9c99279eede72586ddc0f9d1ede74686fd3c91578b631cb6bc.jpg": "39b03dab60c09f9c99279eede72586ddc0f9d1ede74686fd3c91578b631cb6bc",
+      "974df1f8c1209aadbcdbf4fd9fd93b5d55526226753c4a066c00de50ea34e7e0.jpg": "974df1f8c1209aadbcdbf4fd9fd93b5d55526226753c4a066c00de50ea34e7e0",
+      "0864e5be6c1832a830b3b4414273385ee5dbeb4ff4e1556a8b8d56d99c5d620e.jpg": "0864e5be6c1832a830b3b4414273385ee5dbeb4ff4e1556a8b8d56d99c5d620e",
+      "11ca5b7868e1a321af77383bd361f2930ab020a5c333e78ea2aea5378026f53a.jpg": "11ca5b7868e1a321af77383bd361f2930ab020a5c333e78ea2aea5378026f53a",
+      "fad2731b11418484b01fc2a0e6c4bd514d2fe9ea3a33d2eece46a0de48ad715b.jpg": "fad2731b11418484b01fc2a0e6c4bd514d2fe9ea3a33d2eece46a0de48ad715b",
+      "e668e6e4b3d97204aacc9a6ef963d4350a7d9c3070290c20edb674451e20e06d.jpg": "e668e6e4b3d97204aacc9a6ef963d4350a7d9c3070290c20edb674451e20e06d",
+      "012fd4010ac470d3b4b52f1a00caf0721c185179d504be687adc3cab58c17724.jpg": "012fd4010ac470d3b4b52f1a00caf0721c185179d504be687adc3cab58c17724",
+      "d407c35810f05006e251372b704a039996fa72031b6c28e7a77661118cc1a6ec.jpg": "d407c35810f05006e251372b704a039996fa72031b6c28e7a77661118cc1a6ec",
+      "f2b8992f5851fe8874134349d4df7ef997e1388c9943589758df5c327bf8d5b7.jpg": "f2b8992f5851fe8874134349d4df7ef997e1388c9943589758df5c327bf8d5b7",
+      "0f81ee210e64e62e54d7cd7a359455a5754314e4a266375fd5883d113a6b4dc8.jpg": "0f81ee210e64e62e54d7cd7a359455a5754314e4a266375fd5883d113a6b4dc8",
+      "f33364a7c99a3911eda8750b1203ca0961cda32a5f6449c37d76b8b8b1f0abc7.jpg": "f33364a7c99a3911eda8750b1203ca0961cda32a5f6449c37d76b8b8b1f0abc7",
+      "0da6bd9d103f7373b25fc781b5be912e284d0c64ef99049c02bc16476a657e72.jpg": "0da6bd9d103f7373b25fc781b5be912e284d0c64ef99049c02bc16476a657e72",
+      "03e1d64d7203a5953777736ea3f34718ecf2f29254d0aab2a3a206e8d7333554.jpg": "03e1d64d7203a5953777736ea3f34718ecf2f29254d0aab2a3a206e8d7333554",
+      "6619f3b5ce14b1b15de7b88b06ba3a69f50a7e12177a4fa9e535a7b4844fc05c.jpg": "6619f3b5ce14b1b15de7b88b06ba3a69f50a7e12177a4fa9e535a7b4844fc05c",
+      "87ae7d334cae26b1165984e3e464ac55d2e95ea3f55e912be047716701b13438.jpg": "87ae7d334cae26b1165984e3e464ac55d2e95ea3f55e912be047716701b13438",
+      "14ec2e06ed0f08c6abfa8ed3d2b1fc9ec4d2ec978f79e6e031c5d45ae923a705.jpg": "14ec2e06ed0f08c6abfa8ed3d2b1fc9ec4d2ec978f79e6e031c5d45ae923a705",
+      "b2b01c4525054b1e4bd0b95eede6b73fdc2be2afb2c9d77247d7d13b94ce276c.jpg": "b2b01c4525054b1e4bd0b95eede6b73fdc2be2afb2c9d77247d7d13b94ce276c",
+      "54e883d46868afd1af047e6425946acad58efc685ae83761175f81d91ed72cd7.jpg": "54e883d46868afd1af047e6425946acad58efc685ae83761175f81d91ed72cd7",
+      "5f5c11c4a1673ce0a1c85270a816ab10e5c8e99db888ae1d0724b2f98c87a9aa.jpg": "5f5c11c4a1673ce0a1c85270a816ab10e5c8e99db888ae1d0724b2f98c87a9aa",
+      "3d58acc16da8e5b54e955e44b29f69bdb98e91bfc795f61146eda1b421d8b396.jpg": "3d58acc16da8e5b54e955e44b29f69bdb98e91bfc795f61146eda1b421d8b396",
+      "91fe4751f0d673b19386b46f877abe15c23dbbc365b82584296040d6902486b5.jpg": "91fe4751f0d673b19386b46f877abe15c23dbbc365b82584296040d6902486b5",
+      "f29984a5fb757b85d3a62409b54e17a1198cfe6b64c67d7d0d0a053895127b19.jpg": "f29984a5fb757b85d3a62409b54e17a1198cfe6b64c67d7d0d0a053895127b19",
+      "6602f531213549df74c8d1be54dfee51aeb51bcc264792095882722927bc71c5.jpg": "6602f531213549df74c8d1be54dfee51aeb51bcc264792095882722927bc71c5",
+      "f13154b9c9bedecd433d048aefaa3c3f098410868ebae04b50267becf309e1bf.jpg": "f13154b9c9bedecd433d048aefaa3c3f098410868ebae04b50267becf309e1bf",
+      "ee267eac6448c14a1865ef0f99b6529405c9770a508dc11ea8e97507da8d21a9.jpg": "ee267eac6448c14a1865ef0f99b6529405c9770a508dc11ea8e97507da8d21a9",
+      "50fb0aceaec76ed3444615e88c93b792d4ce52766bc18106267e9201cd1083b9.jpg": "50fb0aceaec76ed3444615e88c93b792d4ce52766bc18106267e9201cd1083b9",
+      "35129b5735e3c8a6a88efd5c625b56ddb9f5391402fdd0af383c702bbf742464.jpg": "35129b5735e3c8a6a88efd5c625b56ddb9f5391402fdd0af383c702bbf742464",
+      "3fa77d4abc02f76d968ad5b0d542697bc12affb327924023172f07c48127c521.jpg": "3fa77d4abc02f76d968ad5b0d542697bc12affb327924023172f07c48127c521",
+      "4ffd1eec420c92dc8f0630cfa0cf9b49e8a3acf8637a26a17a9c86073f5c8dbc.jpg": "4ffd1eec420c92dc8f0630cfa0cf9b49e8a3acf8637a26a17a9c86073f5c8dbc",
+      "5c45f0bb6b6320d55a435d54a57dc2ea26898810e431ad0129a14a51ca272b4e.jpg": "5c45f0bb6b6320d55a435d54a57dc2ea26898810e431ad0129a14a51ca272b4e",
+      "74fb352ce796d707a62796c8c2699c8a0290f28ccb05656789d8ffda21faa17f.jpg": "74fb352ce796d707a62796c8c2699c8a0290f28ccb05656789d8ffda21faa17f",
+      "b3c1692a31e1835f4e31991f377cf17ff2c02047a924d0b035781d6fa29e6a05.jpg": "b3c1692a31e1835f4e31991f377cf17ff2c02047a924d0b035781d6fa29e6a05",
+      "e217276d56efc7f8902bda7b17edeb7cc8622cf16e636e21880b97f2d0bf889e.jpg": "e217276d56efc7f8902bda7b17edeb7cc8622cf16e636e21880b97f2d0bf889e",
+      "d1f4bfd24459ae39aca01069892cd9fa5fac9bd5321039c334d3e0007dacd15a.jpg": "d1f4bfd24459ae39aca01069892cd9fa5fac9bd5321039c334d3e0007dacd15a",
+      "b080615502d88e88128ec09d3659a6e892a445cb1a9e4c425f2ddcdeea03bd62.jpg": "b080615502d88e88128ec09d3659a6e892a445cb1a9e4c425f2ddcdeea03bd62",
+      "a9d676d8cb89604ddee741b18a6cee9b3cabeb9d69c89096d2aac9801bf431f2.jpg": "a9d676d8cb89604ddee741b18a6cee9b3cabeb9d69c89096d2aac9801bf431f2",
+      "9d974d7693e76b46cc555488f0a59c92ee3eaedfda1a384888a9afb4a05afcd2.jpg": "9d974d7693e76b46cc555488f0a59c92ee3eaedfda1a384888a9afb4a05afcd2",
+      "93d668a66c6b2c9532d900e3b5b94bf729ba0ae5a343b6516f25f8546c3924b7.jpg": "93d668a66c6b2c9532d900e3b5b94bf729ba0ae5a343b6516f25f8546c3924b7",
+      "818eebce4fc64ff81277bcb21eb800b279397706a5d3083460c5df17f009d5fd.jpg": "818eebce4fc64ff81277bcb21eb800b279397706a5d3083460c5df17f009d5fd",
+      "ed2d8782d9808742fede446fa73fa695428b8fecd198c75be1c4e5e8c5b0c4d1.jpg": "ed2d8782d9808742fede446fa73fa695428b8fecd198c75be1c4e5e8c5b0c4d1",
+      "35799e05f33df65ab7e8adbacca22b818b457d3a54eceecfec976d48d41af67b.jpg": "35799e05f33df65ab7e8adbacca22b818b457d3a54eceecfec976d48d41af67b",
+      "6df8606f68d88aba69ad1857314f734d8d62cf54ef9028c1bc88ab8061d029e9.jpg": "6df8606f68d88aba69ad1857314f734d8d62cf54ef9028c1bc88ab8061d029e9",
+      "f883db4fa326e957f81f91e0b17d62cc21497b93c8e758b796c966ccaa9a8c07.jpg": "f883db4fa326e957f81f91e0b17d62cc21497b93c8e758b796c966ccaa9a8c07",
+      "559b8948764d405fb46101035cb71370e206907623adf451587e6ad06f0d0cc3.jpg": "559b8948764d405fb46101035cb71370e206907623adf451587e6ad06f0d0cc3",
+      "26bf769510fba61ab9419200d813348638612816c9d260c09c203ea647bcd636.jpg": "26bf769510fba61ab9419200d813348638612816c9d260c09c203ea647bcd636",
+      "562fac0b8d6c476a688c70313461af0000141f61fefbd7e7b9261554f1eecb52.jpg": "562fac0b8d6c476a688c70313461af0000141f61fefbd7e7b9261554f1eecb52",
+      "db8ca8e5b9461ff8988b8d66aebf17dd2f45ea85c1aefbbe21ac0242f6c75339.jpg": "db8ca8e5b9461ff8988b8d66aebf17dd2f45ea85c1aefbbe21ac0242f6c75339",
+      "787fc8e1738d620960a16d2593901a32ec4415375f1d6308e0dff098221f7de1.jpg": "787fc8e1738d620960a16d2593901a32ec4415375f1d6308e0dff098221f7de1",
+      "17e98bb5d975a0ab0a8e7d5014fc3cb32d042dc9ebf6122cf36b30a2eb1732e9.jpg": "17e98bb5d975a0ab0a8e7d5014fc3cb32d042dc9ebf6122cf36b30a2eb1732e9",
+      "f9a92b5934781cc9cb60da56c850e9529ab3ec16204d04fca2d4506435537dbb.jpg": "f9a92b5934781cc9cb60da56c850e9529ab3ec16204d04fca2d4506435537dbb",
+      "a019e69c8be1ef79e508abf8802f6a6db2c1727a2ca2bdf36bae97c8933ebf50.jpg": "a019e69c8be1ef79e508abf8802f6a6db2c1727a2ca2bdf36bae97c8933ebf50",
+      "1e23baab7dbe34eac798b8b2801eccdbda8b124c0b3e7f12504da5576fe3b319.jpg": "1e23baab7dbe34eac798b8b2801eccdbda8b124c0b3e7f12504da5576fe3b319",
+      "cef7e2ec451b5db45372fd83ae42dbe1ee00554558a4277bd68af935623a287d.jpg": "cef7e2ec451b5db45372fd83ae42dbe1ee00554558a4277bd68af935623a287d",
+      "e09cd8b42f9a82001ea2b4f68e2c02a8e3f38f629280f2b28b474b4a4f51c744.jpg": "e09cd8b42f9a82001ea2b4f68e2c02a8e3f38f629280f2b28b474b4a4f51c744",
+      "fded19a0b7d83f62dd854629a29467642a8f2a29bf8eede53649728799d4d786.jpg": "fded19a0b7d83f62dd854629a29467642a8f2a29bf8eede53649728799d4d786",
+      "b6249741a0edf05d3f4fb55ddf0bad714f8b85df611bbc543a9e40d6a94e79d2.jpg": "b6249741a0edf05d3f4fb55ddf0bad714f8b85df611bbc543a9e40d6a94e79d2",
+      "ed24c6e1179bb480c97fabf47a7352c679382b604016702d4298e856ba6e450b.jpg": "ed24c6e1179bb480c97fabf47a7352c679382b604016702d4298e856ba6e450b",
+      "a45b8e14cda837ea93d570f27fe2eb6d810e7467148a9ff53cfb7b5adc7cdeaf.jpg": "a45b8e14cda837ea93d570f27fe2eb6d810e7467148a9ff53cfb7b5adc7cdeaf",
+      "f89eb438a6043c46fce26f708b920c0276ef2b3a3636fbdaa62e099fdb6161ca.jpg": "f89eb438a6043c46fce26f708b920c0276ef2b3a3636fbdaa62e099fdb6161ca",
+      "f797f753c6b28d37d67e159f38a16167465e5b4f8fa1eb3be6a0c3a43b401f8c.jpg": "f797f753c6b28d37d67e159f38a16167465e5b4f8fa1eb3be6a0c3a43b401f8c",
+      "cadebefad1c14b32b887d2765c34b5f96d8353bd6d4f3bd2b786903f03fca3c7.jpg": "cadebefad1c14b32b887d2765c34b5f96d8353bd6d4f3bd2b786903f03fca3c7",
+      "ca27a62fa1946aaa38ecd0fcfb92096b098cd3ff3247c66f602a73f3f0ca082b.jpg": "ca27a62fa1946aaa38ecd0fcfb92096b098cd3ff3247c66f602a73f3f0ca082b",
+      "2bab9946e7c210e73a2b938946ee37bf0a2418107fe413ee4e5b0495d94c91bc.jpg": "2bab9946e7c210e73a2b938946ee37bf0a2418107fe413ee4e5b0495d94c91bc",
+      "b3eac8924d9727dc0ec83e31493ddda15bf0ceca86b2179c30c69ac4e39c8128.jpg": "b3eac8924d9727dc0ec83e31493ddda15bf0ceca86b2179c30c69ac4e39c8128",
+      "3a6be889bb373a3a1bb4c1e5a54e26a0ee610cdd517fc911b4d95cbc2511cd6d.jpg": "3a6be889bb373a3a1bb4c1e5a54e26a0ee610cdd517fc911b4d95cbc2511cd6d",
+      "1d2c59884721bca046d5762a6961c4571f0605c170121f500b399562a6107ade.jpg": "1d2c59884721bca046d5762a6961c4571f0605c170121f500b399562a6107ade",
+      "ed945df12f2add2d842a6adfae37ad3908bf9e6f69bcb6abe770210c75922673.jpg": "ed945df12f2add2d842a6adfae37ad3908bf9e6f69bcb6abe770210c75922673",
+      "06db90acddda680f2b00572e4fac8afecf55efdb0519aa0b7925d1632a3942c1.jpg": "06db90acddda680f2b00572e4fac8afecf55efdb0519aa0b7925d1632a3942c1",
+      "9636c0f0608455c2affb5b32bbf96694f72bbdfd89929528f5819c1a716a5d02.jpg": "9636c0f0608455c2affb5b32bbf96694f72bbdfd89929528f5819c1a716a5d02",
+      "e18b86e13d4a5c9927f03ebc2004990bbdfbecd825bb27731d58067fa73321cc.jpg": "e18b86e13d4a5c9927f03ebc2004990bbdfbecd825bb27731d58067fa73321cc",
+      "373b24773ee58c7e5e62b5fccebc25bcd15cecacbcbcb9d9553ce33582be64c6.jpg": "373b24773ee58c7e5e62b5fccebc25bcd15cecacbcbcb9d9553ce33582be64c6",
+      "d973b8e13ca9e1ab8a9c02317cc28f9db020796f4b0f3bab14296afffada9c49.jpg": "d973b8e13ca9e1ab8a9c02317cc28f9db020796f4b0f3bab14296afffada9c49",
+      "7d9bd25cf918a95496bd6e2427d85be11c0dd222f5c03cf4d98111956f6e7270.jpg": "7d9bd25cf918a95496bd6e2427d85be11c0dd222f5c03cf4d98111956f6e7270",
+      "214f01028368b37345630583c108e6a07e8b09ea6012cdfce409ef479f8e68e9.jpg": "214f01028368b37345630583c108e6a07e8b09ea6012cdfce409ef479f8e68e9",
+      "68239a03b6484ceb847d6aaaa584f2632224bda8d03b98036ac1591c34644047.jpg": "68239a03b6484ceb847d6aaaa584f2632224bda8d03b98036ac1591c34644047",
+      "07b69f71f9dd757f147177611ba30699bfe77c299efd9ad7ff4c634fda36bfc4.jpg": "07b69f71f9dd757f147177611ba30699bfe77c299efd9ad7ff4c634fda36bfc4",
+      "82086ea0cdeda703516845d9886a07f23961cea0d19c8b6b9ee9af705d64f3c6.jpg": "82086ea0cdeda703516845d9886a07f23961cea0d19c8b6b9ee9af705d64f3c6",
+      "5152a73e005e3da93bb3e19831d46c2a1eb1afb147be461992e9bff9bfb93889.jpg": "5152a73e005e3da93bb3e19831d46c2a1eb1afb147be461992e9bff9bfb93889",
+      "3f8b23b7738f1d47a9d1340e43cae8bcf0a30628e3adbb67ee54c3103cec136d.jpg": "3f8b23b7738f1d47a9d1340e43cae8bcf0a30628e3adbb67ee54c3103cec136d",
+      "1db50afb9740cdc4eb5d7d354b4504875c02fd37c067cc6273fc261bae8ec1f9.jpg": "1db50afb9740cdc4eb5d7d354b4504875c02fd37c067cc6273fc261bae8ec1f9",
+      "0767ca4810c3aabd2286e3249c70538605ca488c8a6b4400d879a18170f4e45f.jpg": "0767ca4810c3aabd2286e3249c70538605ca488c8a6b4400d879a18170f4e45f",
+      "ed55d40e4187689153e8a66758408f5d9a30746ce372df8598b3011db39d3070.jpg": "ed55d40e4187689153e8a66758408f5d9a30746ce372df8598b3011db39d3070",
+      "7096d5b57c7bee7392842309eac375e3969224e55e83cad5e4786c21d27dc3da.jpg": "7096d5b57c7bee7392842309eac375e3969224e55e83cad5e4786c21d27dc3da",
+      "a8a0045d7746c4e16af62822b49c86b67fa0b7c0221b77907941ebb9a273267c.jpg": "a8a0045d7746c4e16af62822b49c86b67fa0b7c0221b77907941ebb9a273267c",
+      "f4791459160b9c82306f6ecdc64c7eb7a068000d68ec72ef6de3421565b44ff2.jpg": "f4791459160b9c82306f6ecdc64c7eb7a068000d68ec72ef6de3421565b44ff2",
+      "525ba897d25cee8596109521b22f0fca003395ddf471dba222d604ab4a47dc94.jpg": "525ba897d25cee8596109521b22f0fca003395ddf471dba222d604ab4a47dc94",
+      "bbd2fc1fa4710a28b34d6549a134785e85d6e8653bc4ac2bedae8de6d7c33999.jpg": "bbd2fc1fa4710a28b34d6549a134785e85d6e8653bc4ac2bedae8de6d7c33999",
+      "918bc3bfe08e95a17a7e1202cbec4b9b1dbbdfc91d09e7fa532c141ffa9d22ab.jpg": "918bc3bfe08e95a17a7e1202cbec4b9b1dbbdfc91d09e7fa532c141ffa9d22ab",
+      "1bb12d2145e5893fb68fbb6d16ec33eed87d280d5a9db2ba616cf7f5713649c3.jpg": "1bb12d2145e5893fb68fbb6d16ec33eed87d280d5a9db2ba616cf7f5713649c3",
+      "87db2be1a4bf8f9b331cb8368ad7e48c747c70d6f08f8af66dc2e97ac6e35203.jpg": "87db2be1a4bf8f9b331cb8368ad7e48c747c70d6f08f8af66dc2e97ac6e35203",
+      "c97ab1f0fb4f8bec3cf72977f356885b5e6cf2c8fff571420a0223cf9aa6c1f8.jpg": "c97ab1f0fb4f8bec3cf72977f356885b5e6cf2c8fff571420a0223cf9aa6c1f8",
+      "f090e33289294f4dfe65ca92511aa1cb6b5fcd6bd0c68ae0925c27210a07e627.jpg": "f090e33289294f4dfe65ca92511aa1cb6b5fcd6bd0c68ae0925c27210a07e627",
+      "e20ea05039a304547df93dcd1bf1157e5cf0aecb39cb7c37ae5c54ca924eb570.jpg": "e20ea05039a304547df93dcd1bf1157e5cf0aecb39cb7c37ae5c54ca924eb570",
+      "f749079aec84734c2f5b0d8e491bbc3e0d2c0973321f532d659ce18da72c378f.jpg": "f749079aec84734c2f5b0d8e491bbc3e0d2c0973321f532d659ce18da72c378f",
+      "de724ce7f52460f610d455c2855b7b947b91917a6d1592eb01f5b8d2937bed06.jpg": "de724ce7f52460f610d455c2855b7b947b91917a6d1592eb01f5b8d2937bed06",
+      "4357e6feebe70794c035bed3aaba4e2d8d511d78e732d2b8c27dac29aed95f21.jpg": "4357e6feebe70794c035bed3aaba4e2d8d511d78e732d2b8c27dac29aed95f21",
+      "eb6f36a749251616c4777e92dd2a96ea9bbf978e019879f56cf685a874c72823.jpg": "eb6f36a749251616c4777e92dd2a96ea9bbf978e019879f56cf685a874c72823",
+      "9131a4023c9d62dbccfa8e79f3d91459acec4de3a3eef1d8fcadc6ee6a2054e8.jpg": "9131a4023c9d62dbccfa8e79f3d91459acec4de3a3eef1d8fcadc6ee6a2054e8",
+      "0bc5f1413a809c702bff8b2ceef1976882731421a98ee6d6d23cd1be65b1d7a2.jpg": "0bc5f1413a809c702bff8b2ceef1976882731421a98ee6d6d23cd1be65b1d7a2",
+      "251d81449270e7779f3b2bca401d2988f137f4ba84e279c52fcc25acf5471690.jpg": "251d81449270e7779f3b2bca401d2988f137f4ba84e279c52fcc25acf5471690",
+      "90fe6fa42cb3f1b26b0227db4ab65d5bbaeda280664a02fa823cec8adb2b57c1.jpg": "90fe6fa42cb3f1b26b0227db4ab65d5bbaeda280664a02fa823cec8adb2b57c1",
+      "d07b72e88b347ccd7c449e4190fdf9b8e6d422237ddda93d8829f0a6406d8ef9.jpg": "d07b72e88b347ccd7c449e4190fdf9b8e6d422237ddda93d8829f0a6406d8ef9",
+      "ac1d67a28d8c8ba82690bafcd5279d3ed70a005a56fba9f481f7771cfa9a17f2.jpg": "ac1d67a28d8c8ba82690bafcd5279d3ed70a005a56fba9f481f7771cfa9a17f2",
+      "6752da182f5844c21250c8531525d355ede23d9b0c41ca51f845b121c6dc8937.jpg": "6752da182f5844c21250c8531525d355ede23d9b0c41ca51f845b121c6dc8937",
+      "51fc279d68644ea2ee20410bd0d736042baf67040cfdfa25354bbc597c54182e.jpg": "51fc279d68644ea2ee20410bd0d736042baf67040cfdfa25354bbc597c54182e",
+      "9b2f5d9e2578b661fe1dcb0068694611e888589484f954cf794730ba24302b81.jpg": "9b2f5d9e2578b661fe1dcb0068694611e888589484f954cf794730ba24302b81",
+      "cb3a911a972ca99a43d65edc00ccb18eb99bccc2ff74ced32cfae01c30e1dcb3.jpg": "cb3a911a972ca99a43d65edc00ccb18eb99bccc2ff74ced32cfae01c30e1dcb3",
+      "6e93f70c97d9be926c56a425e7be106e1233b285783b564193c9fdc9f5ae588b.jpg": "6e93f70c97d9be926c56a425e7be106e1233b285783b564193c9fdc9f5ae588b",
+      "6f23f24c5f6113aa72638e82269983a5cf0feeaa50fc367e1d0d9ced45e4f541.jpg": "6f23f24c5f6113aa72638e82269983a5cf0feeaa50fc367e1d0d9ced45e4f541",
+      "331f1a29ac233554d5d20df3f6fa48aa08346c9b97422e73d32226c6fa8a5506.jpg": "331f1a29ac233554d5d20df3f6fa48aa08346c9b97422e73d32226c6fa8a5506",
+      "f0a130093a9950830d8b7c53616c385d4cbc221a36ca4682965145183d56d4b3.jpg": "f0a130093a9950830d8b7c53616c385d4cbc221a36ca4682965145183d56d4b3",
+      "9fb0830b693d6b7e629ccf8ca6d4c603b24e650e9e876f338224e4a6f608bdda.jpg": "9fb0830b693d6b7e629ccf8ca6d4c603b24e650e9e876f338224e4a6f608bdda",
+      "6476d3a481a335c5f836717c1205e1ca8acfc81d798839dc9106ade388a3c99a.jpg": "6476d3a481a335c5f836717c1205e1ca8acfc81d798839dc9106ade388a3c99a",
+      "b25644ccad2da5440659dc52f15ef06f50fd442897dc793eca5b634aa0ab9862.jpg": "b25644ccad2da5440659dc52f15ef06f50fd442897dc793eca5b634aa0ab9862",
+      "fce383b4e2a8978efcb5111ca0eccf94dd5f86bb4b31f518da0557741e864b65.jpg": "fce383b4e2a8978efcb5111ca0eccf94dd5f86bb4b31f518da0557741e864b65",
+      "8a4bd91643da1146f9ca531698c2681a32a8bce124d5879989a377de5c67b77a.jpg": "8a4bd91643da1146f9ca531698c2681a32a8bce124d5879989a377de5c67b77a",
+      "350d481e294d94ec30062368cf9833e86929de600a2867d72ff132df0d0b4a70.jpg": "350d481e294d94ec30062368cf9833e86929de600a2867d72ff132df0d0b4a70",
+      "906895caf7092bf9ad91a65e9011d48ad694078045bf78b86b01fb65268bafa4.jpg": "906895caf7092bf9ad91a65e9011d48ad694078045bf78b86b01fb65268bafa4",
+      "022f345712106c6e7fcaab083e53c8080bcad0f3592f70f9174db03a4ca156f3.jpg": "022f345712106c6e7fcaab083e53c8080bcad0f3592f70f9174db03a4ca156f3",
+      "ac669f53e1c4076856a8b457d63c065e5a54bcf47c5664c5ba50dcd8f8250d6e.jpg": "ac669f53e1c4076856a8b457d63c065e5a54bcf47c5664c5ba50dcd8f8250d6e",
+      "351f114675ae4371bdeaa40327fa80bb17dee33459bf783c55af4bfef1c341bb.jpg": "351f114675ae4371bdeaa40327fa80bb17dee33459bf783c55af4bfef1c341bb",
+      "b97ee59be2ac0ee3e6ee87edcd85c74f1e1992e7779f7ba5774f8af3721a8b7d.jpg": "b97ee59be2ac0ee3e6ee87edcd85c74f1e1992e7779f7ba5774f8af3721a8b7d",
+      "b4ef474ec29f54cf62863cfc479d52fc52cc51799ea53f13683a87ba397544c0.jpg": "b4ef474ec29f54cf62863cfc479d52fc52cc51799ea53f13683a87ba397544c0",
+      "7ec3cf42202a3790089d1960628bf81c025b6fa453b7bac977ec254590bc6a55.jpg": "7ec3cf42202a3790089d1960628bf81c025b6fa453b7bac977ec254590bc6a55",
+      "8046f3f1376c251b15ef73162fe9eeb89334c120a126b8f30456de5aef3bb9bb.jpg": "8046f3f1376c251b15ef73162fe9eeb89334c120a126b8f30456de5aef3bb9bb",
+      "f36dc1e5f7f3f3ea85b0b9bc7e1937f0caafd8b2042d3e1dc4e828513b377581.jpg": "f36dc1e5f7f3f3ea85b0b9bc7e1937f0caafd8b2042d3e1dc4e828513b377581",
+      "bfecb07360625fd61747de6d89c99a49027845f29dc2ca8b3a3b711e5661b9fc.jpg": "bfecb07360625fd61747de6d89c99a49027845f29dc2ca8b3a3b711e5661b9fc",
+      "9750b95fa9d6203b6cccb41164154a15c19a9f9e74c3aa0b05fb71fae67149c7.jpg": "9750b95fa9d6203b6cccb41164154a15c19a9f9e74c3aa0b05fb71fae67149c7",
+      "2162fda191e2d7f53c8cba986bc57441ad01ae066bac3009730ad951c69cb3ff.jpg": "2162fda191e2d7f53c8cba986bc57441ad01ae066bac3009730ad951c69cb3ff",
+      "10ff290cdad79f5314d4e96b15c262c97b1092f3c024a23169f431d2c636e648.jpg": "10ff290cdad79f5314d4e96b15c262c97b1092f3c024a23169f431d2c636e648",
+      "88ae4f5554ee8d811da16d4daec87624d60b4223d6a25745f2be7e93642fd8d3.jpg": "88ae4f5554ee8d811da16d4daec87624d60b4223d6a25745f2be7e93642fd8d3",
+      "b3534c2f8cb9f6207bb14a34d553abae7acd77e27d553cb5dd72dfa9c7fcaf69.jpg": "b3534c2f8cb9f6207bb14a34d553abae7acd77e27d553cb5dd72dfa9c7fcaf69",
+      "8786e01b0a119d8f22bd430eacc4946d7b936388779f824b356944dbd53425bd.jpg": "8786e01b0a119d8f22bd430eacc4946d7b936388779f824b356944dbd53425bd",
+      "f75292f4e62a5cf06e20cdb2acd4df63c73f734ce67dbc3074e1f6b12851898c.png": "f75292f4e62a5cf06e20cdb2acd4df63c73f734ce67dbc3074e1f6b12851898c"
+    }
+  },
+  "pdf_sha256": "3982c081fdf2831a21697bb4f4957dbc0e29452ba6a26cccc4499dc60cacf6a7"
 }

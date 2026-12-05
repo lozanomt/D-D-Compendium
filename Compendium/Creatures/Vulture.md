@@ -1,82 +1,66 @@
 ---
-tags:
-  - creature
-cssclasses:
-  - "dnd-book"
-  - "dnd-mm"
-entity_id: 9e37e537-db2d-5c75-b154-34fb75b87d83
-entity_type: creature
-source_ids: ["mm-2025", "srd-5.2.1"]
-srd_5_2_1_pages: [363, 364]
-source_versions: ["Monster Manual", "SRD 5.2.1"]
+compendium-id: creatures-vulture
+kind: "Creatures"
 ---
 
 # Vulture
 
-## Monster Manual
-
-> [!statblock]
-> ### Vulture
->
-> *Medium Beast, Unaligned*
->
-> ![[Placeholder.png|320]]
->
-> **AC:** 10  
-> **Initiative:** +0 (10)  
-> **HP:** 5 (1d8 + 1)  
-> **Speed:** 10 ft., [[Flying|Fly]] 50 ft.  
->
-> | | | MOD | SAVE | | | MOD | SAVE | | | MOD | SAVE |
-> |:--|--:|--:|--:|:--|--:|--:|--:|:--|--:|--:|--:|
-> | **Str** | 7 | -2 | -2 | **Dex** | 10 | +0 | +0 | **Con** | 13 | +1 | +1 |
-> | **Int** | 2 | -4 | -4 | **Wis** | 12 | +1 | +1 | **Cha** | 4 | -3 | -3 |
->
-> **Skills:** [[Perception|Perception]] +3  
-> **Senses:** [[Passive Perception|Passive Perception]] 13  
-> **Languages:** None  
-> **CR:** 0 (XP 10; PB +2)  
->
-> #### Traits
->
-> ***Pack Tactics.*** The vulture has Advantage on an attack roll against a creature if at least one of the vulture's allies is within 5 feet of the creature and the ally doesn't have the [[Incapacitated|Incapacitated]] condition.
->
-> #### Actions
->
-> ***Beak.*** *Melee Attack Roll:* +2, reach 5 ft. *Hit:* 2 (1d4) Piercing damage.
->
-> **Source:** [[D&D 5.5E - Monster Manual.pdf|Monster Manual]]
+<!-- dnd-compendium:begin creatures-vulture/srd-5.2.1 -->
 
 ## SRD 5.2.1
 
-> [!statblock]
-> ### Vulture
+> [!player-character]
+> ```dnd-compendium-entry
+> creatures-vulture
+> ```
 >
-> *Medium Beast, Unaligned*
->
-> ![[Placeholder.png|320]]
->
-> **AC:** 10  
-> **Initiative:** +0 (10)  
-> **HP:** 5 (1d8 + 1)  
-> **Speed:** 10 ft., [[Flying|Fly]] 50 ft.  
->
-> | | | MOD | SAVE | | | MOD | SAVE | | | MOD | SAVE |
-> |:--|--:|--:|--:|:--|--:|--:|--:|:--|--:|--:|--:|
-> | **Str** | 7 | -2 | -2 | **Dex** | 10 | +0 | +0 | **Con** | 13 | +1 | +1 |
-> | **Int** | 2 | -4 | -4 | **Wis** | 12 | +1 | +1 | **Cha** | 4 | -3 | -3 |
->
-> **Skills:** [[Perception|Perception]] +3  
-> **Senses:** [[Passive Perception|Passive Perception]] 13  
-> **Languages:** None  
-> **CR:** 0 (XP 10; PB +2)  
->
-> #### Traits
->
-> ***Pack Tactics.*** The vulture has Advantage on an attack roll against a creature if at least one of the vulture's allies is within 5 feet of the creature and the ally doesn't have the [[Incapacitated|Incapacitated]] condition.
->
-> #### Actions
->
-> ***Beak.*** *Melee Attack Roll:* +2, reach 5 ft. *Hit:* 2 (1d4) Piercing damage.
->
-> **Source:** [[SRD_CC_v5.2.1.pdf#page=363|SRD 5.2.1, p. 363–364]]
+> > [!player-reference]- Imported source reference
+> > ### Vulture
+> >
+> > *Creatures · SRD 5.2.1*
+> >
+> > Medium Beast, Unaligned
+> >
+> > **AC:** 10
+> >
+> > **Initiative:** +0 (10)
+> >
+> > **HP:** 5 (1d8 + 1)
+> >
+> > **Speed:** 10 ft., Fly 50 ft.
+> >
+> > | Ability | Score | Modifier | Save |
+> > | --- | --- | --- | --- |
+> > | STR | 7 | −2 | −2 |
+> > | DEX | 10 | +0 | +0 |
+> > | CON | 13 | +1 | +1 |
+> > | INT | 2 | −4 | −4 |
+> > | WIS | 12 | +1 | +1 |
+> > | CHA | 4 | −3 | −3 |
+> >
+> > **Skills:** Perception +3
+> >
+> > **Senses:** Passive Perception 13
+> >
+> > **Languages:** None
+> >
+> > **CR:** 0 (XP 10; PB +2)
+> >
+> > #### Traits
+> >
+> > #### Pack Tactics
+> >
+> > The vulture has Advantage on an attack roll against a creature if at least one of the vulture’s allies is within 5 feet of the creature and the ally doesn’t have the Incapacitated condition.
+> >
+> > #### Actions
+> >
+> > #### Beak
+> >
+> > Melee Attack Roll: +2, reach 5 ft. Hit: 2 (1d4) Piercing damage.
+> >
+> > > [!player-reference]- Source reference
+> > > [System Reference Document 5.2.1, pp. 363–364](https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf#page=363)
+> > >
+> > > This work includes material from the System Reference Document 5.2.1 ("SRD 5.2.1") by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.
+
+<!-- dnd-compendium:end creatures-vulture/srd-5.2.1 -->

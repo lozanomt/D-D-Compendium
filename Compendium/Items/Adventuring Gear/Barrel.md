@@ -1,42 +1,33 @@
 ---
-tags:
-  - equipment
-cssclasses:
-  - "dnd-book"
-  - "dnd-phb"
-entity_id: fc6ae77b-f3ce-58c1-8a36-bddce0375726
-entity_type: item
-source_ids: ["phb-2024", "srd-5.2.1"]
-srd_5_2_1_pages: [96]
-source_versions: ["Player's Handbook", "SRD 5.2.1"]
+compendium-id: adventuring-gear-barrel
+kind: "Adventuring Gear"
 ---
 
 # Barrel
 
-## Player's Handbook
-
-> [!info]
-> ### Barrel [[Barrel|(2 GP)]]
->
-> ![[Placeholder.png|320]]
->
-> A Barrel holds up to 40 gallons of liquid or up to 4 cubic feet of dry goods.
->
-> **Weight:** 70 lb.  
->
-> **Source:** [[D&D 5.5E - Player's Handbook.pdf|Player's Handbook]]
+<!-- dnd-compendium:begin adventuring-gear-barrel/srd-5.2.1 -->
 
 ## SRD 5.2.1
 
-> [!info]
-> ### Barrel
+> [!player-character]
+> ```dnd-compendium-entry
+> adventuring-gear-barrel
+> ```
 >
-> ![[Placeholder.png|320]]
->
-> A Barrel holds up to 40 gallons of liquid or up to 4 cubic feet of dry goods.
->
-> **Source:** [[SRD_CC_v5.2.1.pdf#page=96|SRD 5.2.1, p. 96]]
+> > [!player-reference]- Imported source reference
+> > ### Barrel
+> >
+> > *Adventuring Gear · SRD 5.2.1*
+> >
+> > **Weight:** 70 lb.
+> >
+> > **Cost:** 2 GP
+> >
+> > A Barrel holds up to 40 gallons of liquid or up to 4 cubic feet of dry goods.
+> >
+> > > [!player-reference]- Source reference
+> > > [System Reference Document 5.2.1, p. 96](https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf#page=96) · [Equipment table, p. 95](https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf#page=95)
+> > >
+> > > This work includes material from the System Reference Document 5.2.1 ("SRD 5.2.1") by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.
 
-## Source References
-
-- [[Chapter 6 - Equipment|Player's Handbook — Chapter 6 - Equipment]]
+<!-- dnd-compendium:end adventuring-gear-barrel/srd-5.2.1 -->

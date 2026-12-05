@@ -1,106 +1,86 @@
 ---
-tags:
-  - creature
-cssclasses:
-  - "dnd-book"
-  - "dnd-mm"
-entity_id: 63e7d95f-071d-5813-815e-1ef1f82fad2c
-entity_type: creature
-source_ids: ["mm-2025", "srd-5.2.1"]
-srd_5_2_1_pages: [285]
-source_versions: ["Monster Manual", "SRD 5.2.1"]
+compendium-id: creatures-flesh-golem
+kind: "Creatures"
 ---
 
 # Flesh Golem
 
-## Monster Manual
-
-> [!statblock]
-> ### Flesh Golem
->
-> *Medium Construct, Neutral*
->
-> ![[mm-p123-flesh-golem.png|320]]
->
-> **AC:** 9  
-> **Initiative:** -1 (9)  
-> **HP:** 127 (15d8 + 60)  
-> **Speed:** 30 ft.  
->
-> | | | MOD | SAVE | | | MOD | SAVE | | | MOD | SAVE |
-> |:--|--:|--:|--:|:--|--:|--:|--:|:--|--:|--:|--:|
-> | **Str** | 19 | +4 | +4 | **Dex** | 9 | -1 | -1 | **Con** | 18 | +4 | +4 |
-> | **Int** | 6 | -2 | -2 | **Wis** | 10 | +0 | +0 | **Cha** | 5 | -3 | -3 |
->
-> **Immunities:** Lightning, Poison; [[Charmed|Charmed]], [[Exhaustion|Exhaustion]], [[Frightened|Frightened]], [[Paralyzed|Paralyzed]], [[Petrified|Petrified]], [[Poisoned|Poisoned]]  
-> **Senses:** [[Compendium/Rules/Senses/Darkvision|Darkvision]] 60 ft.; [[Passive Perception|Passive Perception]] 10  
-> **Languages:** Understands Common plus one other language but can't speak  
-> **CR:** 5 (XP 1,800; PB +3)  
->
-> #### Traits
->
-> ***Aversion to Fire.*** If the golem takes Fire damage, it has Disadvantage on attack rolls and ability checks until the end of its next turn.
->
-> ***Berserk.*** Whenever the golem starts its turn Bloodied, roll 1d6. On a 6, the golem goes berserk. On each of its turns while berserk, the golem attacks the nearest creature it can see. If no creature is near enough to move to and attack, the golem attacks an object. Once the golem goes berserk, it remains so until it is destroyed or it is no longer Bloodied.
->
-> The golem's creator, if within 60 feet of the berserk golem, can try to calm it by taking an action to make a DC 15 Charisma (Persuasion) check; the golem must be able to hear its creator. If this check succeeds, the golem ceases being berserk until the start of its next turn, at which point it resumes rolling for the Berserk trait again if it is still Bloodied.
->
-> ***Immutable Form.*** The golem can't shape-shift.
->
-> *Lightning Absorption*. Whenever the golem is subjected to Lightning damage, it regains a number of Hit Points equal to the Lightning damage dealt.
->
-> ***Magic Resistance.*** The golem has Advantage on saving throws against spells and other magical effects.
->
-> #### Actions
->
-> ***Multiattack.*** The golem makes two Slam attacks.
->
-> ***Slam.*** *Melee Attack Roll:* +7, reach 5 ft. *Hit:* 13 (2d8 + 4) Bludgeoning damage plus 4 (1d8) Lightning damage.
->
-> **Source:** [[D&D 5.5E - Monster Manual.pdf|Monster Manual]]
+<!-- dnd-compendium:begin creatures-flesh-golem/srd-5.2.1 -->
 
 ## SRD 5.2.1
 
-> [!statblock]
-> ### Flesh Golem
+> [!player-character]
+> ```dnd-compendium-entry
+> creatures-flesh-golem
+> ```
 >
-> *Medium Construct, Neutral*
->
-> ![[mm-p123-flesh-golem.png|320]]
->
-> **AC:** 9  
-> **Initiative:** -1 (9)  
-> **HP:** 127 (15d8 + 60)  
-> **Speed:** 30 ft.  
->
-> | | | MOD | SAVE | | | MOD | SAVE | | | MOD | SAVE |
-> |:--|--:|--:|--:|:--|--:|--:|--:|:--|--:|--:|--:|
-> | **Str** | 19 | +4 | +4 | **Dex** | 9 | -1 | -1 | **Con** | 18 | +4 | +4 |
-> | **Int** | 6 | -2 | -2 | **Wis** | 10 | +0 | +0 | **Cha** | 5 | -3 | -3 |
->
-> **Immunities:** Lightning, Poison; [[Charmed|Charmed]], [[Exhaustion|Exhaustion]], [[Frightened|Frightened]], [[Paralyzed|Paralyzed]], [[Petrified|Petrified]], [[Poisoned|Poisoned]]  
-> **Senses:** [[Compendium/Rules/Senses/Darkvision|Darkvision]] 60 ft.; [[Passive Perception|Passive Perception]] 10  
-> **Languages:** Understands Common plus one other language but can't speak  
-> **CR:** 5 (XP 1,800; PB +3)  
->
-> #### Traits
->
-> ***Aversion to Fire.*** If the golem takes Fire damage, it has Disadvantage on attack rolls and ability checks until the end of its next turn.
->
-> ***Berserk.*** Whenever the golem starts its turn Bloodied, roll 1d6. On a 6, the golem goes berserk. On each of its turns while berserk, the golem attacks the nearest creature it can see. If no creature is near enough to move to and attack, the golem attacks an object. Once the golem goes berserk, it remains so until it is destroyed or it is no longer Bloodied.
->
-> The golem's creator, if within 60 feet of the berserk golem, can try to calm it by taking an action to make a DC 15 Charisma (Persuasion) check; the golem must be able to hear its creator. If this check succeeds, the golem ceases being berserk until the start of its next turn, at which point it resumes rolling for the Berserk trait again if it is still Bloodied.
->
-> ***Immutable Form.*** The golem can't shape-shift.
->
-> *Lightning Absorption*. Whenever the golem is subjected to Lightning damage, it regains a number of Hit Points equal to the Lightning damage dealt.
->
-> ***Magic Resistance.*** The golem has Advantage on saving throws against spells and other magical effects.
->
-> #### Actions
->
-> ***Multiattack.*** The golem makes two Slam attacks.
->
-> ***Slam.*** *Melee Attack Roll:* +7, reach 5 ft. *Hit:* 13 (2d8 + 4) Bludgeoning damage plus 4 (1d8) Lightning damage.
->
-> **Source:** [[SRD_CC_v5.2.1.pdf#page=285|SRD 5.2.1, p. 285]]
+> > [!player-reference]- Imported source reference
+> > ### Flesh Golem
+> >
+> > *Creatures · SRD 5.2.1*
+> >
+> > Medium Construct, Neutral
+> >
+> > **AC:** 9
+> >
+> > **Initiative:** −1 (9)
+> >
+> > **HP:** 127 (15d8 + 60)
+> >
+> > **Speed:** 30 ft.
+> >
+> > | Ability | Score | Modifier | Save |
+> > | --- | --- | --- | --- |
+> > | STR | 19 | +4 | +4 |
+> > | DEX | 9 | −1 | −1 |
+> > | CON | 18 | +4 | +4 |
+> > | INT | 6 | −2 | −2 |
+> > | WIS | 10 | +0 | +0 |
+> > | CHA | 5 | −3 | −3 |
+> >
+> > **Immunities:** Lightning, Poison; Charmed, Exhaustion, Frightened, Paralyzed, Petrified, Poisoned
+> >
+> > **Senses:** Darkvision 60 ft.; Passive Perception 10
+> >
+> > **Languages:** Understands Common plus one other language but can’t speak
+> >
+> > **CR:** 5 (XP 1,800; PB +3)
+> >
+> > #### Traits
+> >
+> > #### Aversion to Fire
+> >
+> > If the golem takes Fire damage, it has Disadvantage on attack rolls and ability checks until the end of its next turn.
+> >
+> > #### Berserk
+> >
+> > Whenever the golem starts its turn Bloodied, roll 1d6. On a 6, the golem goes berserk. On each of its turns while berserk, the golem attacks the nearest creature it can see. If no creature is near enough to move to and attack, the golem attacks an object. Once the golem goes berserk, it remains so until it is destroyed or it is no longer Bloodied. The golem’s creator, if within 60 feet of the berserk golem, can try to calm it by taking an action to make a DC 15 Charisma (Persuasion) check; the golem must be able to hear its creator. If this check succeeds, the golem ceases being berserk until the start of its next turn, at which point it resumes rolling for the Berserk trait again if it is still Bloodied.
+> >
+> > #### Immutable Form
+> >
+> > The golem can’t shape-shift.
+> >
+> > #### Lightning Absorption
+> >
+> > Whenever the golem is subjected to Lightning damage, it regains a number of Hit Points equal to the Lightning damage dealt.
+> >
+> > #### Magic Resistance
+> >
+> > The golem has Advantage on saving throws against spells and other magical effects.
+> >
+> > #### Actions
+> >
+> > #### Multiattack
+> >
+> > The golem makes two Slam attacks.
+> >
+> > #### Slam
+> >
+> > Melee Attack Roll: +7, reach 5 ft. Hit: 13 (2d8 + 4) Bludgeoning damage plus 4 (1d8) Lightning damage.
+> >
+> > > [!player-reference]- Source reference
+> > > [System Reference Document 5.2.1, p. 285](https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf#page=285)
+> > >
+> > > This work includes material from the System Reference Document 5.2.1 ("SRD 5.2.1") by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.
+
+<!-- dnd-compendium:end creatures-flesh-golem/srd-5.2.1 -->

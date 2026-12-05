@@ -1,84 +1,70 @@
 ---
-tags:
-  - creature
-cssclasses:
-  - "dnd-book"
-  - "dnd-mm"
-entity_id: 00a0fc45-f2fc-5e2c-a731-9bd0f169b525
-entity_type: creature
-source_ids: ["mm-2025", "srd-5.2.1"]
-srd_5_2_1_pages: [296]
-source_versions: ["Monster Manual", "SRD 5.2.1"]
+compendium-id: creatures-guard-captain
+kind: "Creatures"
 ---
 
 # Guard Captain
 
-## Monster Manual
-
-> [!statblock]
-> ### Guard Captain
->
-> *Medium or Small Humanoid, Neutral*
->
-> ![[mm-p164-guard-captain.png|320]]
->
-> **AC:** 18  
-> **Initiative:** +4 (14)  
-> **HP:** 75 (10d8 + 30)  
-> **Speed:** 30 ft.  
->
-> | | | MOD | SAVE | | | MOD | SAVE | | | MOD | SAVE |
-> |:--|--:|--:|--:|:--|--:|--:|--:|:--|--:|--:|--:|
-> | **Str** | 18 | +4 | +4 | **Dex** | 14 | +2 | +2 | **Con** | 16 | +3 | +3 |
-> | **Int** | 12 | +1 | +1 | **Wis** | 14 | +2 | +2 | **Cha** | 13 | +1 | +1 |
->
-> **Skills:** [[Athletics|Athletics]] +6, [[Perception|Perception]] +4  
-> **Gear:** Breastplate, Javelins (6), Longsword, Shield  
-> **Senses:** [[Passive Perception|Passive Perception]] 14  
-> **Languages:** Common  
-> **CR:** 4 (XP 1,100; PB +2)  
->
-> #### Actions
->
-> ***Multiattack.*** The guard makes two attacks, using Javelin or Longsword in any combination.
->
-> ***Javelin.*** *Melee or Ranged Attack Roll:* +6, reach 5 ft. or range 30/120 ft. *Hit:* 14 (3d6 + 4) Piercing damage.
->
-> ***Longsword.*** *Melee Attack Roll:* +6, reach 5 ft. *Hit:* 15 (2d10 + 4) Slashing damage.
->
-> **Source:** [[D&D 5.5E - Monster Manual.pdf|Monster Manual]]
+<!-- dnd-compendium:begin creatures-guard-captain/srd-5.2.1 -->
 
 ## SRD 5.2.1
 
-> [!statblock]
-> ### Guard Captain
+> [!player-character]
+> ```dnd-compendium-entry
+> creatures-guard-captain
+> ```
 >
-> *Medium or Small Humanoid, Neutral*
->
-> ![[mm-p164-guard-captain.png|320]]
->
-> **AC:** 18  
-> **Initiative:** +4 (14)  
-> **HP:** 75 (10d8 + 30)  
-> **Speed:** 30 ft.  
->
-> | | | MOD | SAVE | | | MOD | SAVE | | | MOD | SAVE |
-> |:--|--:|--:|--:|:--|--:|--:|--:|:--|--:|--:|--:|
-> | **Str** | 18 | +4 | +4 | **Dex** | 14 | +2 | +2 | **Con** | 16 | +3 | +3 |
-> | **Int** | 12 | +1 | +1 | **Wis** | 14 | +2 | +2 | **Cha** | 13 | +1 | +1 |
->
-> **Skills:** [[Athletics|Athletics]] +6, [[Perception|Perception]] +4  
-> **Gear:** Breastplate, Javelins (6), Longsword, Shield  
-> **Senses:** [[Passive Perception|Passive Perception]] 14  
-> **Languages:** Common  
-> **CR:** 4 (XP 1,100; PB +2)  
->
-> #### Actions
->
-> ***Multiattack.*** The guard makes two attacks, using Javelin or Longsword in any combination.
->
-> ***Javelin.*** *Melee or Ranged Attack Roll:* +6, reach 5 ft. or range 30/120 ft. *Hit:* 14 (3d6 + 4) Piercing damage.
->
-> ***Longsword.*** *Melee Attack Roll:* +6, reach 5 ft. *Hit:* 15 (2d10 + 4) Slashing damage.
->
-> **Source:** [[SRD_CC_v5.2.1.pdf#page=296|SRD 5.2.1, p. 296]]
+> > [!player-reference]- Imported source reference
+> > ### Guard Captain
+> >
+> > *Creatures · SRD 5.2.1*
+> >
+> > Medium or Small Humanoid, Neutral
+> >
+> > **AC:** 18
+> >
+> > **Initiative:** +4 (14)
+> >
+> > **HP:** 75 (10d8 + 30)
+> >
+> > **Speed:** 30 ft.
+> >
+> > | Ability | Score | Modifier | Save |
+> > | --- | --- | --- | --- |
+> > | STR | 18 | +4 | +4 |
+> > | DEX | 14 | +2 | +2 |
+> > | CON | 16 | +3 | +3 |
+> > | INT | 12 | +1 | +1 |
+> > | WIS | 14 | +2 | +2 |
+> > | CHA | 13 | +1 | +1 |
+> >
+> > **Skills:** Athletics +6, Perception +4
+> >
+> > **Gear:** Breastplate, Javelins (6), Longsword, Shield
+> >
+> > **Senses:** Passive Perception 14
+> >
+> > **Languages:** Common
+> >
+> > **CR:** 4 (XP 1,100; PB +2)
+> >
+> > #### Actions
+> >
+> > #### Multiattack
+> >
+> > The guard makes two attacks, using Javelin or Longsword in any combination.
+> >
+> > #### Javelin
+> >
+> > Melee or Ranged Attack Roll: +6, reach 5 ft. or range 30/120 ft. Hit: 14 (3d6 + 4) Piercing damage.
+> >
+> > #### Longsword
+> >
+> > Melee Attack Roll: +6, reach 5 ft. Hit: 15 (2d10 + 4) Slashing damage.
+> >
+> > > [!player-reference]- Source reference
+> > > [System Reference Document 5.2.1, p. 296](https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf#page=296)
+> > >
+> > > This work includes material from the System Reference Document 5.2.1 ("SRD 5.2.1") by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.
+
+<!-- dnd-compendium:end creatures-guard-captain/srd-5.2.1 -->

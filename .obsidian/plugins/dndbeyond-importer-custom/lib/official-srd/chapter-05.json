@@ -1,0 +1,182 @@
+[
+ {
+  "id": "feats-alert",
+  "name": "Alert",
+  "folder": "Character Options/Feats",
+  "chapter": 4,
+  "legacyHash": "99dbc30a34d0c1214e4277abe67182776524f796dd462343ea754b8c80c0cbc4",
+  "body": "Origin Feat\n\nYou gain the following benefits.\n\nInitiative Proficiency. When you roll Initiative, you can add your Proficiency Bonus to the roll.\n\nInitiative Swap. Immediately after you roll Initiative, you can swap your Initiative with the Initiative of one willing ally in the same combat. You can’t make this swap if you or the ally has the Incapacitated condition.",
+  "first": 87,
+  "last": 87
+ },
+ {
+  "id": "feats-magic-initiate",
+  "name": "Magic Initiate",
+  "folder": "Character Options/Feats",
+  "chapter": 4,
+  "legacyHash": "4c03ffad1552666b9a55f2202dadf93b471bf35c5df13d3f36ed631e040e2854",
+  "body": "Origin Feat\n\nYou gain the following benefits.\n\nTwo Cantrips. You learn two cantrips of your choice from the Cleric, Druid, or Wizard spell list. Intelligence, Wisdom, or Charisma is your spellcasting ability for this feat’s spells (choose when you select this feat).\n\nLevel 1 Spell. Choose a level 1 spell from the same list you selected for this feat’s cantrips. You always have that spell prepared. You can cast it once without a spell slot, and you regain the ability to cast it in that way when you finish a Long Rest. You can also cast the spell using any spell slots you have. Spell Change. Whenever you gain a new level, you can replace one of the spells you chose for this feat with a different spell of the same level from the chosen spell list.\n\nRepeatable. You can take this feat more than once, but you must choose a different spell list each time.",
+  "first": 87,
+  "last": 87
+ },
+ {
+  "id": "feats-savage-attacker",
+  "name": "Savage Attacker",
+  "folder": "Character Options/Feats",
+  "chapter": 4,
+  "legacyHash": "276b7ce8e34d1c61e38bca866d1085fa5fbd6e3bd8e69c4e735040d04ac28628",
+  "body": "Origin Feat\n\nYou’ve trained to deal particularly damaging strikes. Once per turn when you hit a target with a weapon, you can roll the weapon’s damage dice twice and use either roll against the target.",
+  "first": 87,
+  "last": 87
+ },
+ {
+  "id": "feats-skilled",
+  "name": "Skilled",
+  "folder": "Character Options/Feats",
+  "chapter": 4,
+  "legacyHash": "90f4150003b32b6fa24757f2ef7e0bae040c52b98f4d7c96a02fa72251306ed8",
+  "body": "Origin Feat\n\nYou gain proficiency in any combination of three skills or tools of your choice.\n\nRepeatable. You can take this feat more than once.",
+  "first": 87,
+  "last": 87
+ },
+ {
+  "id": "feats-ability-score-improvement",
+  "name": "Ability Score Improvement",
+  "folder": "Character Options/Feats",
+  "chapter": 4,
+  "legacyHash": "03b8cf3732f6433b386ba2cb64ef30d9c28038bd570dc7fd80c33aef8c8fb4b5",
+  "body": "General Feat (Prerequisite: Level 4+)\n\nIncrease one ability score of your choice by 2, or increase two ability scores of your choice by 1. This feat can’t increase an ability score above 20.\n\nRepeatable. You can take this feat more than once.",
+  "first": 87,
+  "last": 87
+ },
+ {
+  "id": "feats-grappler",
+  "name": "Grappler",
+  "folder": "Character Options/Feats",
+  "chapter": 4,
+  "legacyHash": "e636f06bb533e0a684cc8b242fc66994412749ff1a77ca7fbe610de024fa32f2",
+  "body": "General Feat (Prerequisite: Level 4+, Strength or Dexterity 13+)\n\nYou gain the following benefits.\n\nAbility Score Increase. Increase your Strength or Dexterity score by 1, to a maximum of 20.\n\nPunch and Grab. When you hit a creature with an Unarmed Strike as part of the Attack action on your turn, you can use both the Damage and the Grapple option. You can use this benefit only once per turn.\n\nAttack Advantage. You have Advantage on attack rolls against a creature Grappled by you.\n\nFast Wrestler. You don’t have to spend extra movement to move a creature Grappled by you if the creature is your size or smaller.",
+  "first": 87,
+  "last": 87
+ },
+ {
+  "id": "feats-archery",
+  "name": "Archery",
+  "folder": "Character Options/Feats",
+  "chapter": 4,
+  "legacyHash": "a76a8d8bdc5d0c14fb959c917533284f96f0df10241ab66e65576590d5cfe49d",
+  "body": "Fighting Style Feat (Prerequisite: Fighting Style Feature)\n\nYou gain a +2 bonus to attack rolls you make with Ranged weapons.",
+  "first": 87,
+  "last": 87
+ },
+ {
+  "id": "feats-defense",
+  "name": "Defense",
+  "folder": "Character Options/Feats",
+  "chapter": 4,
+  "legacyHash": "8f19103d494d98b1a0bebee1c1e04953e5680f08e76acb09307d13c712d00091",
+  "body": "Fighting Style Feat (Prerequisite: Fighting Style Feature)\n\nWhile you’re wearing Light, Medium, or Heavy armor, you gain a +1 bonus to Armor Class.",
+  "first": 88,
+  "last": 88
+ },
+ {
+  "id": "feats-great-weapon-fighting",
+  "name": "Great Weapon Fighting",
+  "folder": "Character Options/Feats",
+  "chapter": 4,
+  "legacyHash": "88d3c5ecf49e53d22326180df9ec26fc92c4627065603b49aa475aa712784dd8",
+  "body": "Fighting Style Feat (Prerequisite: Fighting Style Feature)\n\nWhen you roll damage for an attack you make with a Melee weapon that you are holding with two hands, you can treat any 1 or 2 on a damage die as a 3. The weapon must have the Two-Handed or Versatile property to gain this benefit.",
+  "first": 88,
+  "last": 88
+ },
+ {
+  "id": "feats-two-weapon-fighting",
+  "name": "Two-Weapon Fighting",
+  "folder": "Character Options/Feats",
+  "chapter": 4,
+  "legacyHash": "c9dba1a149414329363542aa0c3075a523f7522e64335aeb3ea298252bd2b81d",
+  "body": "Fighting Style Feat (Prerequisite: Fighting Style Feature)\n\nWhen you make an extra attack as a result of using a weapon that has the Light property, you can add your ability modifier to the damage of that attack if you aren’t already adding it to the damage.",
+  "first": 88,
+  "last": 88
+ },
+ {
+  "id": "feats-boon-of-combat-prowess",
+  "name": "Boon of Combat Prowess",
+  "folder": "Character Options/Feats",
+  "chapter": 4,
+  "legacyHash": "6b3e915aa782d6eda750740145d236cdcfe73c2341c56d484464c63141f8cdff",
+  "body": "Epic Boon Feat (Prerequisite: Level 19+)\n\nYou gain the following benefits.\n\nAbility Score Increase. Increase one ability score of your choice by 1, to a maximum of 30.\n\nPeerless Aim. When you miss with an attack roll, you can hit instead. Once you use this benefit, you can’t use it again until the start of your next turn.",
+  "first": 88,
+  "last": 88
+ },
+ {
+  "id": "feats-boon-of-dimensional-travel",
+  "name": "Boon of Dimensional Travel",
+  "folder": "Character Options/Feats",
+  "chapter": 4,
+  "legacyHash": "f1c5b12c214f1e52349757baea2c3d0dabbe71671f21540ca5d4a7a6f6fad96e",
+  "body": "Epic Boon Feat (Prerequisite: Level 19+)\n\nYou gain the following benefits.\n\nAbility Score Increase. Increase one ability score of your choice by 1, to a maximum of 30.\n\nBlink Steps. Immediately after you take the Attack action or the Magic action, you can teleport up to 30 feet to an unoccupied space you can see.",
+  "first": 88,
+  "last": 88
+ },
+ {
+  "id": "feats-boon-of-fate",
+  "name": "Boon of Fate",
+  "folder": "Character Options/Feats",
+  "chapter": 4,
+  "legacyHash": "4c0070a6c58d5c9ac2ff9dd1df79444d0f34374c873fe7114d4bcbc93a4d7d20",
+  "body": "Epic Boon Feat (Prerequisite: Level 19+)\n\nYou gain the following benefits.\n\nAbility Score Increase. Increase one ability score of your choice by 1, to a maximum of 30.\n\nImprove Fate. When you or another creature within 60 feet of you succeeds on or fails a D20 Test, you can roll 2d4 and apply the total rolled as a bonus or penalty to the d20 roll. Once you use this benefit, you can’t use it again until you roll Initiative or finish a Short or Long Rest.",
+  "first": 88,
+  "last": 88
+ },
+ {
+  "id": "feats-boon-of-irresistible-offense",
+  "name": "Boon of Irresistible Offense",
+  "folder": "Character Options/Feats",
+  "chapter": 4,
+  "legacyHash": "328bf4ccc9623ecbc4b009bde2e05d109380da46992d4d13dc405c012c84fbfc",
+  "body": "Epic Boon Feat (Prerequisite: Level 19+)\n\nYou gain the following benefits.\n\nAbility Score Increase. Increase your Strength or Dexterity score by 1, to a maximum of 30.\n\nOvercome Defenses. The Bludgeoning, Piercing, and Slashing damage you deal always ignores Resistance.\n\nOverwhelming Strike. When you roll a 20 on the d20 for an attack roll, you can deal extra damage to the target equal to the ability score increased by this feat. The extra damage’s type is the same as the attack’s type.",
+  "first": 88,
+  "last": 88
+ },
+ {
+  "id": "feats-boon-of-spell-recall",
+  "name": "Boon of Spell Recall",
+  "folder": "Character Options/Feats",
+  "chapter": 4,
+  "legacyHash": "48b7c5ba76ea6cf09cb29381c14ae9dbac0a114ebf3aa1c6ef4412ae833a52d0",
+  "body": "Epic Boon Feat (Prerequisite: Level 19+, Spellcasting Feature)\n\nYou gain the following benefits.\n\nAbility Score Increase. Increase your Intelligence, Wisdom, or Charisma score by 1, to a maximum of 30.\n\nFree Casting. Whenever you cast a spell with a level 1–4 spell slot, roll 1d4. If the number you roll is the same as the slot’s level, the slot isn’t expended.",
+  "first": 88,
+  "last": 88
+ },
+ {
+  "id": "feats-boon-of-the-night-spirit",
+  "name": "Boon of the Night Spirit",
+  "folder": "Character Options/Feats",
+  "chapter": 4,
+  "legacyHash": "09cbdbc75f75fccdb7d375a056e3d9a9802d56ad703e0c9eb14350ac6e927275",
+  "body": "Epic Boon Feat (Prerequisite: Level 19+)\n\nYou gain the following benefits.\n\nAbility Score Increase. Increase one ability score of your choice by 1, to a maximum of 30.\n\nMerge with Shadows. While within Dim Light or Darkness, you can give yourself the Invisible condition as a Bonus Action. The condition ends on you immediately after you take an action, a Bonus Action, or a Reaction.\n\nShadowy Form. While within Dim Light or Darkness, you have Resistance to all damage except Psychic and Radiant.",
+  "first": 88,
+  "last": 88
+ },
+ {
+  "id": "feats-boon-of-truesight",
+  "name": "Boon of Truesight",
+  "folder": "Character Options/Feats",
+  "chapter": 4,
+  "legacyHash": "9ff37d84f246566ec99a812b9b109aabccf36594ccb61cbe5858bf9ff3679de6",
+  "body": "Epic Boon Feat (Prerequisite: Level 19+)\n\nYou gain the following benefits.\n\nAbility Score Increase. Increase one ability score of your choice by 1, to a maximum of 30.\n\nTruesight. You have Truesight with a range of 60 feet.",
+  "first": 88,
+  "last": 88
+ },
+ {
+  "id": "rules-feats-overview",
+  "name": "Feats Overview",
+  "folder": "Rules",
+  "chapter": 4,
+  "legacyHash": "4719642b9e1633c13d0670c135fc54c9272cca60268044fd22ce99c8a955c425",
+  "body": "### Feats\n\n### Feat Descriptions\n\nThe feats that follow are organized by category— Origin, General, Fighting Style, or Epic Boon—and alphabetized in each category.\n\n### Parts of a Feat\n\nThe description of a feat contains the following parts, which are presented after the feat’s name.\n\nCategory. A feat is a member of a category, which is noted in the feat. If you’re instructed to choose a feat from a specific category, such as the Origin category, that category must appear under the feat’s name. If you’re instructed to choose a feat and no category is specified, you can choose from any category.\n\nPrerequisite. To take a feat, you must meet any prerequisite in its description unless a feature allows you to take the feat without the prerequisite. If a prerequisite includes a class, you must have at least 1 level in that class to take the feat.\n\nBenefit. The benefits of a feat are detailed after any prerequisites are listed. If you have a feat, you gain its benefits.\n\nRepeatable. A feat can be taken only once unless its description states otherwise in a “Repeatable” subsection.\n\n### Origin Feats\n\n### General Feats\n\n### Fighting Style Feats\n\n### Epic Boon Feats",
+  "first": 87,
+  "last": 88
+ }
+]

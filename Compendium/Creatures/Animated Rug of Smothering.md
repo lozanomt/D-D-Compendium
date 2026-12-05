@@ -1,78 +1,60 @@
 ---
-tags:
-  - creature
-cssclasses:
-  - "dnd-book"
-  - "dnd-mm"
-entity_id: cacf621c-6749-5f64-9b87-5bacb285c8ce
-entity_type: creature
-source_ids: ["mm-2025", "srd-5.2.1"]
-srd_5_2_1_pages: [259]
-source_versions: ["Monster Manual", "SRD 5.2.1"]
+compendium-id: creatures-animated-rug-of-smothering
+kind: "Creatures"
 ---
 
-# Animated Rug of Smothering
+# Animated Rug Of Smothering
 
-## Monster Manual
-
-> [!statblock]
-> ### Animated Rug of Smothering
->
-> *Large Construct, Unaligned*
->
-> ![[mm-p019-animated-armor.png|320]]
->
-> **AC:** 12  
-> **Initiative:** +4 (14)  
-> **HP:** 27 (5d10)  
-> **Speed:** 10 ft.  
->
-> | | | MOD | SAVE | | | MOD | SAVE | | | MOD | SAVE |
-> |:--|--:|--:|--:|:--|--:|--:|--:|:--|--:|--:|--:|
-> | **Str** | 17 | +3 | +3 | **Dex** | 14 | +2 | +2 | **Con** | 10 | +0 | +0 |
-> | **Int** | 1 | -5 | -5 | **Wis** | 3 | -4 | -4 | **Cha** | 1 | -5 | -5 |
->
-> **Immunities:** Poison, Psychic; [[Charmed|Charmed]], [[Deafened|Deafened]], [[Exhaustion|Exhaustion]], [[Frightened|Frightened]], [[Paralyzed|Paralyzed]], [[Petrified|Petrified]], [[Poisoned|Poisoned]]  
-> **Senses:** [[Blindsight|Blindsight]] 60 ft.; [[Passive Perception|Passive Perception]] 6  
-> **Languages:** None  
-> **CR:** 2 (XP 450; PB +2)  
->
-> #### Actions
->
-> ***Smother.*** *Melee Attack Roll:* +5, reach 5 ft. *Hit:* 10 (2d6 + 3) Bludgeoning damage. If the target is a Medium or smaller creature, the rug can give it the [[Grappled|Grappled]] condition (escape DC 13) instead of dealing damage. Until the grapple ends, the target has the [[Blinded|Blinded]] and [[Restrained|Restrained]] conditions, is suffocating, and takes 10 (2d6 + 3) Bludgeoning damage at the start of each of its turns. The rug can smother only one creature at a time.
->
-> While grappling the target, the rug can't take this action, the rug halves the damage it takes (round down), and the target takes the same amount of damage.
->
-> **Source:** [[D&D 5.5E - Monster Manual.pdf|Monster Manual]]
+<!-- dnd-compendium:begin creatures-animated-rug-of-smothering/srd-5.2.1 -->
 
 ## SRD 5.2.1
 
-> [!statblock]
-> ### Animated Rug of Smothering
+> [!player-character]
+> ```dnd-compendium-entry
+> creatures-animated-rug-of-smothering
+> ```
 >
-> *Large Construct, Unaligned*
->
-> ![[mm-p019-animated-armor.png|320]]
->
-> **AC:** 12  
-> **Initiative:** +4 (14)  
-> **HP:** 27 (5d10)  
-> **Speed:** 10 ft.  
->
-> | | | MOD | SAVE | | | MOD | SAVE | | | MOD | SAVE |
-> |:--|--:|--:|--:|:--|--:|--:|--:|:--|--:|--:|--:|
-> | **Str** | 17 | +3 | +3 | **Dex** | 14 | +2 | +2 | **Con** | 10 | +0 | +0 |
-> | **Int** | 1 | -5 | -5 | **Wis** | 3 | -4 | -4 | **Cha** | 1 | -5 | -5 |
->
-> **Immunities:** Poison, Psychic; [[Charmed|Charmed]], [[Deafened|Deafened]], [[Exhaustion|Exhaustion]], [[Frightened|Frightened]], [[Paralyzed|Paralyzed]], [[Petrified|Petrified]], [[Poisoned|Poisoned]]  
-> **Senses:** [[Blindsight|Blindsight]] 60 ft.; [[Passive Perception|Passive Perception]] 6  
-> **Languages:** None  
-> **CR:** 2 (XP 450; PB +2)  
->
-> #### Actions
->
-> ***Smother.*** *Melee Attack Roll:* +5, reach 5 ft. *Hit:* 10 (2d6 + 3) Bludgeoning damage. If the target is a Medium or smaller creature, the rug can give it the [[Grappled|Grappled]] condition (escape DC 13) instead of dealing damage. Until the grapple ends, the target has the [[Blinded|Blinded]] and [[Restrained|Restrained]] conditions, is suffocating, and takes 10 (2d6 + 3) Bludgeoning damage at the start of each of its turns. The rug can smother only one creature at a time.
->
-> While grappling the target, the rug can't take this action, the rug halves the damage it takes (round down), and the target takes the same amount of damage.
->
-> **Source:** [[SRD_CC_v5.2.1.pdf#page=259|SRD 5.2.1, p. 259]]
+> > [!player-reference]- Imported source reference
+> > ### Animated Rug Of Smothering
+> >
+> > *Creatures · SRD 5.2.1*
+> >
+> > Large Construct, Unaligned
+> >
+> > **AC:** 12
+> >
+> > **Initiative:** +4 (14)
+> >
+> > **HP:** 27 (5d10)
+> >
+> > **Speed:** 10 ft.
+> >
+> > | Ability | Score | Modifier | Save |
+> > | --- | --- | --- | --- |
+> > | STR | 17 | +3 | +3 |
+> > | DEX | 14 | +2 | +2 |
+> > | CON | 10 | +0 | +0 |
+> > | INT | 1 | −5 | −5 |
+> > | WIS | 3 | −4 | −4 |
+> > | CHA | 1 | −5 | −5 |
+> >
+> > **Immunities:** Poison, Psychic; Charmed, Deafened, Exhaustion, Frightened, Paralyzed, Petrified, Poisoned
+> >
+> > **Senses:** Blindsight 60 ft.; Passive Perception 6
+> >
+> > **Languages:** None
+> >
+> > **CR:** 2 (XP 450; PB +2)
+> >
+> > #### Actions
+> >
+> > #### Smother
+> >
+> > Melee Attack Roll: +5, reach 5 ft. Hit: 10 (2d6 + 3) Bludgeoning damage. If the target is a Medium or smaller creature, the rug can give it the Grappled condition (escape DC 13) instead of dealing damage. Until the grapple ends, the target has the Blinded and Restrained conditions, is suffocating, and takes 10 (2d6 + 3) Bludgeoning damage at the start of each of its turns. The rug can smother only one creature at a time. While grappling the target, the rug can’t take this action, the rug halves the damage it takes (round down), and the target takes the same amount of damage.
+> >
+> > > [!player-reference]- Source reference
+> > > [System Reference Document 5.2.1, p. 259](https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf#page=259)
+> > >
+> > > This work includes material from the System Reference Document 5.2.1 ("SRD 5.2.1") by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.
+
+<!-- dnd-compendium:end creatures-animated-rug-of-smothering/srd-5.2.1 -->

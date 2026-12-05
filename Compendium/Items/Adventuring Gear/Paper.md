@@ -1,42 +1,31 @@
 ---
-tags:
-  - equipment
-cssclasses:
-  - "dnd-book"
-  - "dnd-phb"
-entity_id: c1041ddc-dfbe-5451-85af-308dd725e620
-entity_type: item
-source_ids: ["phb-2024", "srd-5.2.1"]
-srd_5_2_1_pages: [99]
-source_versions: ["Player's Handbook", "SRD 5.2.1"]
+compendium-id: adventuring-gear-paper
+kind: "Adventuring Gear"
 ---
 
 # Paper
 
-## Player's Handbook
-
-> [!info]
-> ### Paper [[Paper|(2 SP)]]
->
-> ![[Placeholder.png|320]]
->
-> One sheet of Paper can hold about 250 handwritten words.
->
-> **Weight:** -  
->
-> **Source:** [[D&D 5.5E - Player's Handbook.pdf|Player's Handbook]]
+<!-- dnd-compendium:begin adventuring-gear-paper/srd-5.2.1 -->
 
 ## SRD 5.2.1
 
-> [!info]
-> ### Paper
+> [!player-character]
+> ```dnd-compendium-entry
+> adventuring-gear-paper
+> ```
 >
-> ![[Placeholder.png|320]]
->
-> One sheet of Paper can hold about 250 handwritten words.
->
-> **Source:** [[SRD_CC_v5.2.1.pdf#page=99|SRD 5.2.1, p. 99]]
+> > [!player-reference]- Imported source reference
+> > ### Paper
+> >
+> > *Adventuring Gear · SRD 5.2.1*
+> >
+> > **Cost:** 2 SP
+> >
+> > One sheet of Paper can hold about 250 handwritten words.
+> >
+> > > [!player-reference]- Source reference
+> > > [System Reference Document 5.2.1, p. 99](https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf#page=99)
+> > >
+> > > This work includes material from the System Reference Document 5.2.1 ("SRD 5.2.1") by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.
 
-## Source References
-
-- [[Chapter 6 - Equipment|Player's Handbook — Chapter 6 - Equipment]]
+<!-- dnd-compendium:end adventuring-gear-paper/srd-5.2.1 -->

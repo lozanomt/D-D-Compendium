@@ -1,90 +1,74 @@
 ---
-tags:
-  - creature
-cssclasses:
-  - "dnd-book"
-  - "dnd-mm"
-entity_id: 9c60a338-32ba-5151-9d34-91ab9a15829e
-entity_type: creature
-source_ids: ["mm-2025", "srd-5.2.1"]
-srd_5_2_1_pages: [332]
-source_versions: ["Monster Manual", "SRD 5.2.1"]
+compendium-id: creatures-tough-boss
+kind: "Creatures"
 ---
 
 # Tough Boss
 
-## Monster Manual
-
-> [!statblock]
-> ### Tough Boss
->
-> *Medium or Small Humanoid, Neutral*
->
-> ![[mm-p309-tough.png|320]]
->
-> **AC:** 16  
-> **Initiative:** +2 (12)  
-> **HP:** 82 (11d8 + 33)  
-> **Speed:** 30 ft.  
->
-> | | | MOD | SAVE | | | MOD | SAVE | | | MOD | SAVE |
-> |:--|--:|--:|--:|:--|--:|--:|--:|:--|--:|--:|--:|
-> | **Str** | 17 | +3 | +5 | **Dex** | 14 | +2 | +2 | **Con** | 16 | +3 | +5 |
-> | **Int** | 11 | +0 | +0 | **Wis** | 10 | +0 | +0 | **Cha** | 11 | +0 | +2 |
->
-> **Gear:** Chain Mail, Heavy Crossbow, Warhammer  
-> **Senses:** [[Passive Perception|Passive Perception]] 10  
-> **Languages:** Common plus one other language  
-> **CR:** 4 (XP 1,100; PB +2)  
->
-> #### Traits
->
-> ***Pack Tactics.*** The tough has Advantage on an attack roll against a creature if at least one of the tough's allies is within 5 feet of the creature and the ally doesn't have the [[Incapacitated|Incapacitated]] condition.
->
-> #### Actions
->
-> ***Multiattack.*** The tough makes two attacks, using Warhammer or Heavy Crossbow in any combination.
->
-> ***Warhammer.*** *Melee Attack Roll:* +5, reach 5 ft. *Hit:* 12 (2d8 + 3) Bludgeoning damage. If the target is a Large or smaller creature, the tough pushes the target up to 10 feet straight away from itself.
->
-> ***Heavy Crossbow.*** *Ranged Attack Roll:* +4, range 100/400 ft. *Hit:* 13 (2d10 + 2) Piercing damage.
->
-> **Source:** [[D&D 5.5E - Monster Manual.pdf|Monster Manual]]
+<!-- dnd-compendium:begin creatures-tough-boss/srd-5.2.1 -->
 
 ## SRD 5.2.1
 
-> [!statblock]
-> ### Tough Boss
+> [!player-character]
+> ```dnd-compendium-entry
+> creatures-tough-boss
+> ```
 >
-> *Medium or Small Humanoid, Neutral*
->
-> ![[mm-p309-tough.png|320]]
->
-> **AC:** 16  
-> **Initiative:** +2 (12)  
-> **HP:** 82 (11d8 + 33)  
-> **Speed:** 30 ft.  
->
-> | | | MOD | SAVE | | | MOD | SAVE | | | MOD | SAVE |
-> |:--|--:|--:|--:|:--|--:|--:|--:|:--|--:|--:|--:|
-> | **Str** | 17 | +3 | +5 | **Dex** | 14 | +2 | +2 | **Con** | 16 | +3 | +5 |
-> | **Int** | 11 | +0 | +0 | **Wis** | 10 | +0 | +0 | **Cha** | 11 | +0 | +2 |
->
-> **Gear:** Chain Mail, Heavy Crossbow, Warhammer  
-> **Senses:** [[Passive Perception|Passive Perception]] 10  
-> **Languages:** Common plus one other language  
-> **CR:** 4 (XP 1,100; PB +2)  
->
-> #### Traits
->
-> ***Pack Tactics.*** The tough has Advantage on an attack roll against a creature if at least one of the tough's allies is within 5 feet of the creature and the ally doesn't have the [[Incapacitated|Incapacitated]] condition.
->
-> #### Actions
->
-> ***Multiattack.*** The tough makes two attacks, using Warhammer or Heavy Crossbow in any combination.
->
-> ***Warhammer.*** *Melee Attack Roll:* +5, reach 5 ft. *Hit:* 12 (2d8 + 3) Bludgeoning damage. If the target is a Large or smaller creature, the tough pushes the target up to 10 feet straight away from itself.
->
-> ***Heavy Crossbow.*** *Ranged Attack Roll:* +4, range 100/400 ft. *Hit:* 13 (2d10 + 2) Piercing damage.
->
-> **Source:** [[SRD_CC_v5.2.1.pdf#page=332|SRD 5.2.1, p. 332]]
+> > [!player-reference]- Imported source reference
+> > ### Tough Boss
+> >
+> > *Creatures · SRD 5.2.1*
+> >
+> > Medium or Small Humanoid, Neutral
+> >
+> > **AC:** 16
+> >
+> > **Initiative:** +2 (12)
+> >
+> > **HP:** 82 (11d8 + 33)
+> >
+> > **Speed:** 30 ft.
+> >
+> > | Ability | Score | Modifier | Save |
+> > | --- | --- | --- | --- |
+> > | STR | 17 | +3 | +5 |
+> > | DEX | 14 | +2 | +2 |
+> > | CON | 16 | +3 | +5 |
+> > | INT | 11 | +0 | +0 |
+> > | WIS | 10 | +0 | +0 |
+> > | CHA | 11 | +0 | +2 |
+> >
+> > **Gear:** Chain Mail, Heavy Crossbow, Warhammer
+> >
+> > **Senses:** Passive Perception 10
+> >
+> > **Languages:** Common plus one other language
+> >
+> > **CR:** 4 (XP 1,100; PB +2)
+> >
+> > #### Traits
+> >
+> > #### Pack Tactics
+> >
+> > The tough has Advantage on an attack roll against a creature if at least one of the tough’s allies is within 5 feet of the creature and the ally doesn’t have the Incapacitated condition.
+> >
+> > #### Actions
+> >
+> > #### Multiattack
+> >
+> > The tough makes two attacks, using Warhammer or Heavy Crossbow in any combination.
+> >
+> > #### Warhammer
+> >
+> > Melee Attack Roll: +5, reach 5 ft. Hit: 12 (2d8 + 3) Bludgeoning damage. If the target is a Large or smaller creature, the tough pushes the target up to 10 feet straight away from itself.
+> >
+> > #### Heavy Crossbow
+> >
+> > Ranged Attack Roll: +4, range 100/400 ft. Hit: 13 (2d10 + 2) Piercing damage.
+> >
+> > > [!player-reference]- Source reference
+> > > [System Reference Document 5.2.1, p. 332](https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf#page=332)
+> > >
+> > > This work includes material from the System Reference Document 5.2.1 ("SRD 5.2.1") by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.
+
+<!-- dnd-compendium:end creatures-tough-boss/srd-5.2.1 -->

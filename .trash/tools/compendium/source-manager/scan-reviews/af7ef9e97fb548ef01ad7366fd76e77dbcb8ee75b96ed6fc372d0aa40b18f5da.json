@@ -1,0 +1,92 @@
+[
+  {"page":9,"printedLine":"MAGINATION IS A KEY INGREDIENT OF","replacement":"Imagination is a key ingredient of"},
+  {
+    "name": "Beast of the Land",
+    "legacyGenerated": {"name":"Belsr oF THr Llruo","hash":"efac6a86a91c6a9743957e77dab34dfd909794b3aadf9ee231fcbac04b7dccd7"},
+    "page": 126,
+    "box": [
+      55,
+      390,
+      296,
+      733
+    ],
+    "kind": "creature",
+    "lines": [
+      "Beast of the Land",
+      "Medium Beast, Neutral",
+      "AC 13 plus your Wisdom modifier",
+      "HP 5 plus five times your Ranger level (the beast has a number of Hit Dice [d8s] equal to your Ranger level)",
+      "Speed 40 ft., Climb 40 ft.",
+      "MOD SAVE MOD SAVE MOD SAVE",
+      "Str 14 +2 +2 Dex 14 +2 +2 Con 15 +2 +2",
+      "Int 8 −1 −1 Wis 14 +2 +2 Cha 11 +0 +0",
+      "Senses Darkvision 60 ft., Passive Perception 12",
+      "Languages Understands the languages you know",
+      "CR None (XP 0; PB equals your Proficiency Bonus)",
+      "Traits",
+      "Primal Bond. Add your Proficiency Bonus to any ability check or saving throw the beast makes.",
+      "Actions",
+      "Beast’s Strike. Melee Attack Roll: Bonus equals your spell attack modifier, reach 5 ft. Hit: 1d8 + 2 plus your Wisdom modifier Bludgeoning, Piercing, or Slashing damage (your choice when you summon the beast).",
+      "If the beast moved at least 20 feet straight toward the target before the hit, the target takes an extra 1d6 damage of the same type, and the target has the Prone condition if it is a Large or smaller creature."
+    ]
+  },
+  {
+    "name": "Beast of the Sky",
+    "page": 127,
+    "box": [
+      43,
+      51,
+      282,
+      361
+    ],
+    "kind": "creature",
+    "lines": [
+      "Beast of the Sky",
+      "Small Beast, Neutral",
+      "AC 13 plus your Wisdom modifier",
+      "HP 4 plus four times your Ranger level (the beast has a number of Hit Dice [d6s] equal to your Ranger level)",
+      "Speed 10 ft., Fly 60 ft.",
+      "MOD SAVE MOD SAVE MOD SAVE",
+      "Str 6 −2 −2 Dex 16 +3 +3 Con 13 +1 +1",
+      "Int 8 −1 −1 Wis 14 +2 +2 Cha 11 +0 +0",
+      "Senses Darkvision 60 ft., Passive Perception 12",
+      "Languages Understands the languages you know",
+      "CR None (XP 0; PB equals your Proficiency Bonus)",
+      "Traits",
+      "Flyby. The beast doesn’t provoke Opportunity Attacks when it flies out of an enemy’s reach.",
+      "Primal Bond. Add your Proficiency Bonus to any ability check or saving throw the beast makes.",
+      "Actions",
+      "Beast’s Strike. Melee Attack Roll: Bonus equals your spell attack modifier, reach 5 ft. Hit: 1d4 + 3 plus your Wisdom modifier Slashing damage."
+    ]
+  },
+  {
+    "name": "Beast of the Sea",
+    "legacyGenerated": {"name":"Belsr oF THr Sra","hash":"45a3f46714c45e6f3a0d5f4ff5c138d27375ddb4720879c1dad73e26643788fd"},
+    "page": 127,
+    "box": [
+      43,
+      370,
+      282,
+      705
+    ],
+    "kind": "creature",
+    "lines": [
+      "Beast of the Sea",
+      "Medium Beast, Neutral",
+      "AC 13 plus your Wisdom modifier",
+      "HP 5 plus five times your Ranger level (the beast has a number of Hit Dice [d8s] equal to your Ranger level)",
+      "Speed 5 ft., Swim 60 ft.",
+      "MOD SAVE MOD SAVE MOD SAVE",
+      "Str 14 +2 +2 Dex 14 +2 +2 Con 15 +2 +2",
+      "Int 8 −1 −1 Wis 14 +2 +2 Cha 11 +0 +0",
+      "Senses Darkvision 90 ft., Passive Perception 12",
+      "Languages Understands the languages you know",
+      "CR None (XP 0; PB equals your Proficiency Bonus)",
+      "Traits",
+      "Amphibious. The beast can breathe air and water.",
+      "Primal Bond. Add your Proficiency Bonus to any ability check or saving throw the beast makes.",
+      "Actions",
+      "Beast’s Strike. Melee Attack Roll: Bonus equals your spell attack modifier, reach 5 ft. Hit: 1d6 + 2 plus your Wisdom modifier Bludgeoning or Piercing damage (your choice when you summon the beast), and the target has the Grappled condition (escape DC equals your spell save DC)."
+    ]
+  }
+]

@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "sources": [
+    {
+      "sourceId": "dmg-2024",
+      "name": "Dungeon Master's Guide",
+      "installed": true,
+      "manifestPath": "Sources/5.5e/Dungeon Master's Guide/source-manifest.json",
+      "pdfPath": "Sources/5.5e/Dungeon Master's Guide/D&D 5.5E - Dungeon Master's Guide.pdf"
+    },
+    {
+      "sourceId": "mm-2025",
+      "name": "Monster Manual",
+      "installed": true,
+      "manifestPath": "Sources/5.5e/Monster Manual/source-manifest.json",
+      "pdfPath": "Sources/5.5e/Monster Manual/D&D 5.5E - Monster Manual.pdf",
+      "documentPath": "Sources/5.5e/Monster Manual/D&D 5.5E - Monster Manual.md"
+    },
+    {
+      "sourceId": "phb-2024",
+      "name": "Player's Handbook",
+      "installed": true,
+      "manifestPath": "Sources/5.5e/Player's Handbook/source-manifest.json",
+      "pdfPath": "Sources/5.5e/Player's Handbook/D&D 5.5E - Player's Handbook.pdf",
+      "documentPath": "Sources/5.5e/Player's Handbook/D&D 5.5E - Player's Handbook.md"
+    },
+    {
+      "sourceId": "srd-5.2.1",
+      "name": "System Reference Document",
+      "installed": true,
+      "manifestPath": "Sources/5.5e/System Reference Document/source-manifest.json",
+      "pdfPath": "Sources/5.5e/System Reference Document/SRD_CC_v5.2.1.pdf",
+      "documentPath": "Sources/5.5e/System Reference Document/SRD_CC_v5.2.1.md"
+    }
+  ]
+}

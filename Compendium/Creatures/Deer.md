@@ -1,82 +1,66 @@
 ---
-tags:
-  - creature
-cssclasses:
-  - "dnd-book"
-  - "dnd-mm"
-entity_id: 265f3ce5-9cb0-5e68-b02f-ec1303350503
-entity_type: creature
-source_ids: ["mm-2025", "srd-5.2.1"]
-srd_5_2_1_pages: [347]
-source_versions: ["Monster Manual", "SRD 5.2.1"]
+compendium-id: creatures-deer
+kind: "Creatures"
 ---
 
 # Deer
 
-## Monster Manual
-
-> [!statblock]
-> ### Deer
->
-> *Medium Beast, Unaligned*
->
-> ![[Placeholder.png|320]]
->
-> **AC:** 13  
-> **Initiative:** +3 (13)  
-> **HP:** 4 (1d8)  
-> **Speed:** 50 ft.  
->
-> | | | MOD | SAVE | | | MOD | SAVE | | | MOD | SAVE |
-> |:--|--:|--:|--:|:--|--:|--:|--:|:--|--:|--:|--:|
-> | **Str** | 11 | +0 | +0 | **Dex** | 16 | +3 | +3 | **Con** | 11 | +0 | +0 |
-> | **Int** | 2 | -4 | -4 | **Wis** | 14 | +2 | +2 | **Cha** | 5 | -3 | -3 |
->
-> **Skills:** [[Perception|Perception]] +4  
-> **Senses:** [[Compendium/Rules/Senses/Darkvision|Darkvision]] 60 ft.; [[Passive Perception|Passive Perception]] 14  
-> **Languages:** None  
-> **CR:** 0 (XP 10; PB +2)  
->
-> #### Traits
->
-> ***Agile.*** The deer doesn't provoke an Opportunity Attack when it moves out of an enemy's reach.
->
-> #### Actions
->
-> ***Ram.*** *Melee Attack Roll:* +2, reach 5 ft. *Hit:* 2 (1d4) Bludgeoning damage.
->
-> **Source:** [[D&D 5.5E - Monster Manual.pdf|Monster Manual]]
+<!-- dnd-compendium:begin creatures-deer/srd-5.2.1 -->
 
 ## SRD 5.2.1
 
-> [!statblock]
-> ### Deer
+> [!player-character]
+> ```dnd-compendium-entry
+> creatures-deer
+> ```
 >
-> *Medium Beast, Unaligned*
->
-> ![[Placeholder.png|320]]
->
-> **AC:** 13  
-> **Initiative:** +3 (13)  
-> **HP:** 4 (1d8)  
-> **Speed:** 50 ft.  
->
-> | | | MOD | SAVE | | | MOD | SAVE | | | MOD | SAVE |
-> |:--|--:|--:|--:|:--|--:|--:|--:|:--|--:|--:|--:|
-> | **Str** | 11 | +0 | +0 | **Dex** | 16 | +3 | +3 | **Con** | 11 | +0 | +0 |
-> | **Int** | 2 | -4 | -4 | **Wis** | 14 | +2 | +2 | **Cha** | 5 | -3 | -3 |
->
-> **Skills:** [[Perception|Perception]] +4  
-> **Senses:** [[Compendium/Rules/Senses/Darkvision|Darkvision]] 60 ft.; [[Passive Perception|Passive Perception]] 14  
-> **Languages:** None  
-> **CR:** 0 (XP 10; PB +2)  
->
-> #### Traits
->
-> ***Agile.*** The deer doesn't provoke an Opportunity Attack when it moves out of an enemy's reach.
->
-> #### Actions
->
-> ***Ram.*** *Melee Attack Roll:* +2, reach 5 ft. *Hit:* 2 (1d4) Bludgeoning damage.
->
-> **Source:** [[SRD_CC_v5.2.1.pdf#page=347|SRD 5.2.1, p. 347]]
+> > [!player-reference]- Imported source reference
+> > ### Deer
+> >
+> > *Creatures · SRD 5.2.1*
+> >
+> > Medium Beast, Unaligned
+> >
+> > **AC:** 13
+> >
+> > **Initiative:** +3 (13)
+> >
+> > **HP:** 4 (1d8)
+> >
+> > **Speed:** 50 ft.
+> >
+> > | Ability | Score | Modifier | Save |
+> > | --- | --- | --- | --- |
+> > | STR | 11 | +0 | +0 |
+> > | DEX | 16 | +3 | +3 |
+> > | CON | 11 | +0 | +0 |
+> > | INT | 2 | −4 | −4 |
+> > | WIS | 14 | +2 | +2 |
+> > | CHA | 5 | −3 | −3 |
+> >
+> > **Skills:** Perception +4
+> >
+> > **Senses:** Darkvision 60 ft.; Passive Perception 14
+> >
+> > **Languages:** None
+> >
+> > **CR:** 0 (XP 10; PB +2)
+> >
+> > #### Traits
+> >
+> > #### Agile
+> >
+> > The deer doesn’t provoke an Opportunity Attack when it moves out of an enemy’s reach.
+> >
+> > #### Actions
+> >
+> > #### Ram
+> >
+> > Melee Attack Roll: +2, reach 5 ft. Hit: 2 (1d4) Bludgeoning damage.
+> >
+> > > [!player-reference]- Source reference
+> > > [System Reference Document 5.2.1, p. 347](https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf#page=347)
+> > >
+> > > This work includes material from the System Reference Document 5.2.1 ("SRD 5.2.1") by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.
+
+<!-- dnd-compendium:end creatures-deer/srd-5.2.1 -->

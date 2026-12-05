@@ -1,0 +1,9 @@
+{
+  "id": "dnd-compendium",
+  "name": "D&D Compendium",
+  "version": "0.1.0",
+  "minAppVersion": "1.8.0",
+  "description": "Import the SRD 5.2.1 Fireball spell as a native Markdown source card.",
+  "author": "D&D Compendium",
+  "isDesktopOnly": true
+}

@@ -1,42 +1,33 @@
 ---
-tags:
-  - equipment
-cssclasses:
-  - "dnd-book"
-  - "dnd-phb"
-entity_id: d525265f-427d-58a7-9aaf-38f9586ba9c9
-entity_type: item
-source_ids: ["phb-2024", "srd-5.2.1"]
-srd_5_2_1_pages: [96]
-source_versions: ["Player's Handbook", "SRD 5.2.1"]
+compendium-id: adventuring-gear-caltrops
+kind: "Adventuring Gear"
 ---
 
 # Caltrops
 
-## Player's Handbook
-
-> [!info]
-> ### Caltrops [[Caltrops|(1 GP)]]
->
-> ![[Placeholder.png|320]]
->
-> As a [[Utilize|Utilize]] action, you can spread Caltrops from their bag to cover a 5-foot-square area within 5 feet of yourself. A creature that enters this area for the first time on a turn must succeed on a DC 15 Dexterity saving throw or take 1 Piercing damage and have its [[Speed|Speed]] reduced to 0 until the start of its next turn. It takes 10 minutes to recover the Caltrops.
->
-> **Weight:** 2 lb.  
->
-> **Source:** [[D&D 5.5E - Player's Handbook.pdf|Player's Handbook]]
+<!-- dnd-compendium:begin adventuring-gear-caltrops/srd-5.2.1 -->
 
 ## SRD 5.2.1
 
-> [!info]
-> ### Caltrops
+> [!player-character]
+> ```dnd-compendium-entry
+> adventuring-gear-caltrops
+> ```
 >
-> ![[Placeholder.png|320]]
->
-> As a [[Utilize|Utilize]] action, you can spread Caltrops from their bag to cover a 5-foot-square area within 5 feet of yourself. A creature that enters this area for the first time on a turn must succeed on a DC 15 Dexterity saving throw or take 1 Piercing damage and have its [[Speed|Speed]] reduced to 0 until the start of its next turn. It takes 10 minutes to recover the Caltrops.
->
-> **Source:** [[SRD_CC_v5.2.1.pdf#page=96|SRD 5.2.1, p. 96]]
+> > [!player-reference]- Imported source reference
+> > ### Caltrops
+> >
+> > *Adventuring Gear · SRD 5.2.1*
+> >
+> > **Weight:** 2 lb.
+> >
+> > **Cost:** 1 GP
+> >
+> > As a Utilize action, you can spread Caltrops from their bag to cover a 5-foot-square area within 5 feet of yourself. A creature that enters this area for the first time on a turn must succeed on a DC 15 Dexterity saving throw or take 1 Piercing damage and have its Speed reduced to 0 until the start of its next turn. It takes 10 minutes to recover the Caltrops.
+> >
+> > > [!player-reference]- Source reference
+> > > [System Reference Document 5.2.1, p. 96](https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf#page=96) · [Equipment table, p. 95](https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf#page=95)
+> > >
+> > > This work includes material from the System Reference Document 5.2.1 ("SRD 5.2.1") by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.
 
-## Source References
-
-- [[Chapter 6 - Equipment|Player's Handbook — Chapter 6 - Equipment]]
+<!-- dnd-compendium:end adventuring-gear-caltrops/srd-5.2.1 -->

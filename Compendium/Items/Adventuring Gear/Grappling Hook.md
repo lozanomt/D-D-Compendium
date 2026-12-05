@@ -1,42 +1,33 @@
 ---
-tags:
-  - equipment
-cssclasses:
-  - "dnd-book"
-  - "dnd-phb"
-entity_id: 4c930051-3fd6-5c62-afc4-38b5f0193283
-entity_type: item
-source_ids: ["phb-2024", "srd-5.2.1"]
-srd_5_2_1_pages: [97]
-source_versions: ["Player's Handbook", "SRD 5.2.1"]
+compendium-id: adventuring-gear-grappling-hook
+kind: "Adventuring Gear"
 ---
 
 # Grappling Hook
 
-## Player's Handbook
-
-> [!info]
-> ### Grappling Hook [[Grappling Hook|(2 GP)]]
->
-> ![[Placeholder.png|320]]
->
-> As a [[Utilize|Utilize]] action, you can throw the Grappling Hook at a railing, a ledge, or another catch within 50 feet of yourself, and the hook catches on if you succeed on a DC 13 Dexterity ([[Acrobatics|Acrobatics]]) check. If you tied a [[Rope|Rope]] to the hook, you can then climb it.
->
-> **Weight:** 4 lb.  
->
-> **Source:** [[D&D 5.5E - Player's Handbook.pdf|Player's Handbook]]
+<!-- dnd-compendium:begin adventuring-gear-grappling-hook/srd-5.2.1 -->
 
 ## SRD 5.2.1
 
-> [!info]
-> ### Grappling Hook
+> [!player-character]
+> ```dnd-compendium-entry
+> adventuring-gear-grappling-hook
+> ```
 >
-> ![[Placeholder.png|320]]
->
-> As a [[Utilize|Utilize]] action, you can throw the [[Grappling|Grappling]] Hook at a railing, a ledge, or another catch within 50 feet of yourself, and the hook catches on if you succeed on a DC 13 Dexterity (Acrobatics) check. If you tied a Rope to the hook, you can then climb it.
->
-> **Source:** [[SRD_CC_v5.2.1.pdf#page=97|SRD 5.2.1, p. 97]]
+> > [!player-reference]- Imported source reference
+> > ### Grappling Hook
+> >
+> > *Adventuring Gear · SRD 5.2.1*
+> >
+> > **Weight:** 4 lb.
+> >
+> > **Cost:** 2 GP
+> >
+> > As a Utilize action, you can throw the Grappling Hook at a railing, a ledge, or another catch within 50 feet of yourself, and the hook catches on if you succeed on a DC 13 Dexterity (Acrobatics) check. If you tied a Rope to the hook, you can then climb it.
+> >
+> > > [!player-reference]- Source reference
+> > > [System Reference Document 5.2.1, p. 97](https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf#page=97) · [Equipment table, p. 95](https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf#page=95)
+> > >
+> > > This work includes material from the System Reference Document 5.2.1 ("SRD 5.2.1") by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.
 
-## Source References
-
-- [[Chapter 6 - Equipment|Player's Handbook — Chapter 6 - Equipment]]
+<!-- dnd-compendium:end adventuring-gear-grappling-hook/srd-5.2.1 -->

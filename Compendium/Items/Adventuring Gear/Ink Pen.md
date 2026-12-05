@@ -1,42 +1,31 @@
 ---
-tags:
-  - equipment
-cssclasses:
-  - "dnd-book"
-  - "dnd-phb"
-entity_id: cabceb4d-d508-5ff1-8878-f45d93ac5c4f
-entity_type: item
-source_ids: ["phb-2024", "srd-5.2.1"]
-srd_5_2_1_pages: [98]
-source_versions: ["Player's Handbook", "SRD 5.2.1"]
+compendium-id: adventuring-gear-ink-pen
+kind: "Adventuring Gear"
 ---
 
 # Ink Pen
 
-## Player's Handbook
-
-> [!info]
-> ### Ink Pen [[Ink Pen|(2 CP)]]
->
-> ![[Placeholder.png|320]]
->
-> Using [[Ink|Ink]], an Ink Pen is used to write or draw.
->
-> **Weight:** -  
->
-> **Source:** [[D&D 5.5E - Player's Handbook.pdf|Player's Handbook]]
+<!-- dnd-compendium:begin adventuring-gear-ink-pen/srd-5.2.1 -->
 
 ## SRD 5.2.1
 
-> [!info]
-> ### Ink Pen
+> [!player-character]
+> ```dnd-compendium-entry
+> adventuring-gear-ink-pen
+> ```
 >
-> ![[Placeholder.png|320]]
->
-> Using Ink, an Ink Pen is used to write or draw.
->
-> **Source:** [[SRD_CC_v5.2.1.pdf#page=98|SRD 5.2.1, p. 98]]
+> > [!player-reference]- Imported source reference
+> > ### Ink Pen
+> >
+> > *Adventuring Gear · SRD 5.2.1*
+> >
+> > **Cost:** 2 CP
+> >
+> > Using Ink, an Ink Pen is used to write or draw.
+> >
+> > > [!player-reference]- Source reference
+> > > [System Reference Document 5.2.1, p. 98](https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf#page=98)
+> > >
+> > > This work includes material from the System Reference Document 5.2.1 ("SRD 5.2.1") by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.
 
-## Source References
-
-- [[Chapter 6 - Equipment|Player's Handbook — Chapter 6 - Equipment]]
+<!-- dnd-compendium:end adventuring-gear-ink-pen/srd-5.2.1 -->

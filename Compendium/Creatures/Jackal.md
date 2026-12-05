@@ -1,74 +1,60 @@
 ---
-tags:
-  - creature
-cssclasses:
-  - "dnd-book"
-  - "dnd-mm"
-entity_id: 266ad00d-4d21-5d20-b8d0-69ddc7696670
-entity_type: creature
-source_ids: ["mm-2025", "srd-5.2.1"]
-srd_5_2_1_pages: [356]
-source_versions: ["Monster Manual", "SRD 5.2.1"]
+compendium-id: creatures-jackal
+kind: "Creatures"
 ---
 
 # Jackal
 
-## Monster Manual
-
-> [!statblock]
-> ### Jackal
->
-> *Small Beast, Unaligned*
->
-> ![[Placeholder.png|320]]
->
-> **AC:** 12  
-> **Initiative:** +2 (12)  
-> **HP:** 3 (1d6)  
-> **Speed:** 40 ft.  
->
-> | | | MOD | SAVE | | | MOD | SAVE | | | MOD | SAVE |
-> |:--|--:|--:|--:|:--|--:|--:|--:|:--|--:|--:|--:|
-> | **Str** | 8 | -1 | -1 | **Dex** | 15 | +2 | +2 | **Con** | 11 | +0 | +0 |
-> | **Int** | 3 | -4 | -4 | **Wis** | 12 | +1 | +1 | **Cha** | 6 | -2 | -2 |
->
-> **Skills:** [[Perception|Perception]] +5, [[Stealth|Stealth]] +4  
-> **Senses:** [[Compendium/Rules/Senses/Darkvision|Darkvision]] 90 ft.; [[Passive Perception|Passive Perception]] 15  
-> **Languages:** None  
-> **CR:** 0 (XP 10; PB +2)  
->
-> #### Actions
->
-> ***Bite.*** *Melee Attack Roll:* +1, reach 5 ft. *Hit:* 1 (1d4 - 1) Piercing damage.
->
-> **Source:** [[D&D 5.5E - Monster Manual.pdf|Monster Manual]]
+<!-- dnd-compendium:begin creatures-jackal/srd-5.2.1 -->
 
 ## SRD 5.2.1
 
-> [!statblock]
-> ### Jackal
+> [!player-character]
+> ```dnd-compendium-entry
+> creatures-jackal
+> ```
 >
-> *Small Beast, Unaligned*
->
-> ![[Placeholder.png|320]]
->
-> **AC:** 12  
-> **Initiative:** +2 (12)  
-> **HP:** 3 (1d6)  
-> **Speed:** 40 ft.  
->
-> | | | MOD | SAVE | | | MOD | SAVE | | | MOD | SAVE |
-> |:--|--:|--:|--:|:--|--:|--:|--:|:--|--:|--:|--:|
-> | **Str** | 8 | -1 | -1 | **Dex** | 15 | +2 | +2 | **Con** | 11 | +0 | +0 |
-> | **Int** | 3 | -4 | -4 | **Wis** | 12 | +1 | +1 | **Cha** | 6 | -2 | -2 |
->
-> **Skills:** [[Perception|Perception]] +5, [[Stealth|Stealth]] +4  
-> **Senses:** [[Compendium/Rules/Senses/Darkvision|Darkvision]] 90 ft.; [[Passive Perception|Passive Perception]] 15  
-> **Languages:** None  
-> **CR:** 0 (XP 10; PB +2)  
->
-> #### Actions
->
-> ***Bite.*** *Melee Attack Roll:* +1, reach 5 ft. *Hit:* 1 (1d4 - 1) Piercing damage.
->
-> **Source:** [[SRD_CC_v5.2.1.pdf#page=356|SRD 5.2.1, p. 356]]
+> > [!player-reference]- Imported source reference
+> > ### Jackal
+> >
+> > *Creatures · SRD 5.2.1*
+> >
+> > Small Beast, Unaligned
+> >
+> > **AC:** 12
+> >
+> > **Initiative:** +2 (12)
+> >
+> > **HP:** 3 (1d6)
+> >
+> > **Speed:** 40 ft.
+> >
+> > | Ability | Score | Modifier | Save |
+> > | --- | --- | --- | --- |
+> > | STR | 8 | −1 | −1 |
+> > | DEX | 15 | +2 | +2 |
+> > | CON | 11 | +0 | +0 |
+> > | INT | 3 | −4 | −4 |
+> > | WIS | 12 | +1 | +1 |
+> > | CHA | 6 | −2 | −2 |
+> >
+> > **Skills:** Perception +5, Stealth +4
+> >
+> > **Senses:** Darkvision 90 ft.; Passive Perception 15
+> >
+> > **Languages:** None
+> >
+> > **CR:** 0 (XP 10; PB +2)
+> >
+> > #### Actions
+> >
+> > #### Bite
+> >
+> > Melee Attack Roll: +1, reach 5 ft. Hit: 1 (1d4 – 1) Piercing damage.
+> >
+> > > [!player-reference]- Source reference
+> > > [System Reference Document 5.2.1, p. 356](https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf#page=356)
+> > >
+> > > This work includes material from the System Reference Document 5.2.1 ("SRD 5.2.1") by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.
+
+<!-- dnd-compendium:end creatures-jackal/srd-5.2.1 -->

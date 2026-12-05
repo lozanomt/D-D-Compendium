@@ -1,42 +1,31 @@
 ---
-tags:
-  - equipment
-cssclasses:
-  - "dnd-book"
-  - "dnd-phb"
-entity_id: 9ea6a02b-78ea-5d35-a41f-f0eeea9a74ef
-entity_type: item
-source_ids: ["phb-2024", "srd-5.2.1"]
-srd_5_2_1_pages: [98]
-source_versions: ["Player's Handbook", "SRD 5.2.1"]
+compendium-id: adventuring-gear-magnifying-glass
+kind: "Adventuring Gear"
 ---
 
 # Magnifying Glass
 
-## Player's Handbook
-
-> [!info]
-> ### Magnifying Glass [[Magnifying Glass|(100 GP)]]
->
-> ![[Placeholder.png|320]]
->
-> A Magnifying Glass grants [[Advantage|Advantage]] on any ability check made to appraise or inspect a highly detailed item. Lighting a fire with a Magnifying Glass requires light as bright as sunlight to focus, tinder to ignite, and about 5 minutes for the fire to ignite.
->
-> **Weight:** -  
->
-> **Source:** [[D&D 5.5E - Player's Handbook.pdf|Player's Handbook]]
+<!-- dnd-compendium:begin adventuring-gear-magnifying-glass/srd-5.2.1 -->
 
 ## SRD 5.2.1
 
-> [!info]
-> ### Magnifying Glass
+> [!player-character]
+> ```dnd-compendium-entry
+> adventuring-gear-magnifying-glass
+> ```
 >
-> ![[Placeholder.png|320]]
->
-> A Magnifying Glass grants [[Advantage|Advantage]] on any ability check made to appraise or inspect a highly detailed item. Lighting a fire with a Magnifying Glass requires light as bright as sunlight to focus, tinder to ignite, and about 5 minutes for the fire to ignite.
->
-> **Source:** [[SRD_CC_v5.2.1.pdf#page=98|SRD 5.2.1, p. 98]]
+> > [!player-reference]- Imported source reference
+> > ### Magnifying Glass
+> >
+> > *Adventuring Gear · SRD 5.2.1*
+> >
+> > **Cost:** 100 GP
+> >
+> > A Magnifying Glass grants Advantage on any ability check made to appraise or inspect a highly detailed item. Lighting a fire with a Magnifying Glass requires light as bright as sunlight to focus, tinder to ignite, and about 5 minutes for the fire to ignite.
+> >
+> > > [!player-reference]- Source reference
+> > > [System Reference Document 5.2.1, p. 98](https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf#page=98)
+> > >
+> > > This work includes material from the System Reference Document 5.2.1 ("SRD 5.2.1") by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.
 
-## Source References
-
-- [[Chapter 6 - Equipment|Player's Handbook — Chapter 6 - Equipment]]
+<!-- dnd-compendium:end adventuring-gear-magnifying-glass/srd-5.2.1 -->

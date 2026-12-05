@@ -1,84 +1,68 @@
 ---
-tags:
-  - creature
-cssclasses:
-  - "dnd-book"
-  - "dnd-mm"
-entity_id: 2586c6a7-8e70-5e01-aac3-8263c5ba9491
-entity_type: creature
-source_ids: ["mm-2025", "srd-5.2.1"]
-srd_5_2_1_pages: [312]
-source_versions: ["Monster Manual", "SRD 5.2.1"]
+compendium-id: creatures-noble
+kind: "Creatures"
 ---
 
 # Noble
 
-## Monster Manual
-
-> [!statblock]
-> ### Noble
->
-> *Medium or Small Humanoid, Neutral*
->
-> ![[mm-p229-noble.png|320]]
->
-> **AC:** 15  
-> **Initiative:** +1 (11)  
-> **HP:** 9 (2d8)  
-> **Speed:** 30 ft.  
->
-> | | | MOD | SAVE | | | MOD | SAVE | | | MOD | SAVE |
-> |:--|--:|--:|--:|:--|--:|--:|--:|:--|--:|--:|--:|
-> | **Str** | 11 | +0 | +0 | **Dex** | 12 | +1 | +1 | **Con** | 11 | +0 | +0 |
-> | **Int** | 12 | +1 | +1 | **Wis** | 14 | +2 | +2 | **Cha** | 16 | +3 | +3 |
->
-> **Skills:** [[Deception|Deception]] +5, [[Insight|Insight]] +4, [[Persuasion|Persuasion]] +5  
-> **Gear:** Breastplate, Rapier  
-> **Senses:** [[Passive Perception|Passive Perception]] 12  
-> **Languages:** Common plus two other languages  
-> **CR:** 1/8 (XP 25; PB +2)  
->
-> #### Actions
->
-> ***Rapier.*** *Melee Attack Roll:* +3, reach 5 ft. *Hit:* 5 (1d8 + 1) Piercing damage.
->
-> #### Reactions
->
-> ***Parry.*** *Trigger:* The noble is hit by a melee attack roll while holding a weapon. *Response:* The noble adds 2 to its AC against that attack, possibly causing it to miss.
->
-> **Source:** [[D&D 5.5E - Monster Manual.pdf|Monster Manual]]
+<!-- dnd-compendium:begin creatures-noble/srd-5.2.1 -->
 
 ## SRD 5.2.1
 
-> [!statblock]
-> ### Noble
+> [!player-character]
+> ```dnd-compendium-entry
+> creatures-noble
+> ```
 >
-> *Medium or Small Humanoid, Neutral*
->
-> ![[mm-p229-noble.png|320]]
->
-> **AC:** 15  
-> **Initiative:** +1 (11)  
-> **HP:** 9 (2d8)  
-> **Speed:** 30 ft.  
->
-> | | | MOD | SAVE | | | MOD | SAVE | | | MOD | SAVE |
-> |:--|--:|--:|--:|:--|--:|--:|--:|:--|--:|--:|--:|
-> | **Str** | 11 | +0 | +0 | **Dex** | 12 | +1 | +1 | **Con** | 11 | +0 | +0 |
-> | **Int** | 12 | +1 | +1 | **Wis** | 14 | +2 | +2 | **Cha** | 16 | +3 | +3 |
->
-> **Skills:** [[Deception|Deception]] +5, [[Insight|Insight]] +4, [[Persuasion|Persuasion]] +5  
-> **Gear:** Breastplate, Rapier  
-> **Senses:** [[Passive Perception|Passive Perception]] 12  
-> **Languages:** Common plus two other languages  
-> **CR:** 1/8 (XP 25; PB +2)  
->
-> #### Actions
->
-> ***Rapier.*** *Melee Attack Roll:* +3, reach 5 ft. *Hit:* 5 (1d8 + 1) Piercing damage.
->
-> #### Reactions
->
-> ***Parry.*** *Trigger:* The noble is hit by a melee attack roll while holding a weapon. *Response:* The noble adds 2 to its AC against that attack, possibly causing it to miss.
->
-> **Source:** [[SRD_CC_v5.2.1.pdf#page=312|SRD 5.2.1, p. 312]]
+> > [!player-reference]- Imported source reference
+> > ### Noble
+> >
+> > *Creatures · SRD 5.2.1*
+> >
+> > Medium or Small Humanoid, Neutral
+> >
+> > **AC:** 15
+> >
+> > **Initiative:** +1 (11)
+> >
+> > **HP:** 9 (2d8)
+> >
+> > **Speed:** 30 ft.
+> >
+> > | Ability | Score | Modifier | Save |
+> > | --- | --- | --- | --- |
+> > | STR | 11 | +0 | +0 |
+> > | DEX | 12 | +1 | +1 |
+> > | CON | 11 | +0 | +0 |
+> > | INT | 12 | +1 | +1 |
+> > | WIS | 14 | +2 | +2 |
+> > | CHA | 16 | +3 | +3 |
+> >
+> > **Skills:** Deception +5, Insight +4, Persuasion +5
+> >
+> > **Gear:** Breastplate, Rapier
+> >
+> > **Senses:** Passive Perception 12
+> >
+> > **Languages:** Common plus two other languages
+> >
+> > **CR:** 1/8 (XP 25; PB +2)
+> >
+> > #### Actions
+> >
+> > #### Rapier
+> >
+> > Melee Attack Roll: +3, reach 5 ft. Hit: 5 (1d8 + 1) Piercing damage.
+> >
+> > #### Reactions
+> >
+> > #### Parry
+> >
+> > Trigger: The noble is hit by a melee attack roll while holding a weapon. Response: The noble adds 2 to its AC against that attack, possibly causing it to miss.
+> >
+> > > [!player-reference]- Source reference
+> > > [System Reference Document 5.2.1, p. 312](https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf#page=312)
+> > >
+> > > This work includes material from the System Reference Document 5.2.1 ("SRD 5.2.1") by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.
+
+<!-- dnd-compendium:end creatures-noble/srd-5.2.1 -->

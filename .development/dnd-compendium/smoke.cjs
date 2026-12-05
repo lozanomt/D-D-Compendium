@@ -1,0 +1,50 @@
+const fs = require("node:fs");
+const os = require("node:os");
+const path = require("node:path");
+const assert = require("node:assert/strict");
+const {execFileSync, spawn} = require("node:child_process");
+const {chromium} = require("playwright");
+const {setTimeout: delay} = require("node:timers/promises");
+(async () => {
+  const root = fs.mkdtempSync(path.join(os.tmpdir(), "dnd-m1-"));
+  const vault = path.join(root, "Vault");
+  const profile = path.join(root, "Profile");
+  const config = path.join(vault, ".obsidian");
+  execFileSync(process.execPath, [path.join(__dirname, "build.cjs"), path.join(config, "plugins", "dnd-compendium")]);
+  fs.writeFileSync(path.join(config,"community-plugins.json"),JSON.stringify(["dnd-compendium"]));
+  fs.mkdirSync(profile);
+  fs.writeFileSync(path.join(profile,"obsidian.json"),JSON.stringify({vaults:{a123456789abcdef:{path:vault,ts:Date.now(),open:true}}}));
+  const child = spawn(process.env.OBSIDIAN_EXE, ["--user-data-dir="+profile, "--remote-debugging-port=0", "--disable-gpu"], {windowsHide:true, stdio:"ignore"});
+  const portFile = path.join(profile, "DevToolsActivePort");
+  try {
+    for (let i = 0; !fs.existsSync(portFile) && i < 100; i++) await delay(200);
+    const port = fs.readFileSync(portFile,"utf8").split(/\r?\n/)[0];
+    const browser = await chromium.connectOverCDP("http://127.0.0.1:"+port);
+    const context = browser.contexts()[0];
+    const page = context.pages()[0] || await context.waitForEvent("page");
+    await page.waitForFunction(() => window.app?.commands?.commands["dnd-compendium:import-srd-fireball"], undefined, {timeout:20000});
+    const result = await page.evaluate(async () => {
+      const command = "dnd-compendium:import-srd-fireball";
+      const filePath = "Compendium/Spells/Fireball.md";
+      await app.commands.commands[command].callback();
+      const file = app.vault.getAbstractFileByPath(filePath);
+      const original = await app.vault.read(file);
+      const annotated = original + "\n## Campaign notes\nKeep the balcony clear.\n";
+      await app.vault.modify(file,annotated);
+      await app.commands.commands[command].callback();
+      const after = await app.vault.read(file);
+      const leaf = app.workspace.getLeaf();
+      await leaf.openFile(file, {state:{mode:"preview"}});
+      return {unchanged:after===annotated, cards:after.split("<!-- dnd-compendium:begin").length-1};
+    });
+    assert.deepEqual(result,{unchanged:true,cards:1});
+    await page.locator(".markdown-preview-view").getByText(/taking 8d6 Fire damage/).first().waitFor();
+    await page.evaluate(() => app.commands.executeCommandById("switcher:open"));
+    await page.locator(".prompt-input").fill("Fireball");
+    await page.locator(".suggestion-item").filter({hasText:"Fireball"}).first().waitFor();
+    await page.keyboard.press("Escape");
+    await page.evaluate(() => app.internalPlugins.plugins["global-search"].instance.openGlobalSearch('"low roar into a fiery explosion"'));
+    await page.locator(".search-result-file-title").filter({hasText:"Fireball"}).first().waitFor();
+    console.log("PASS: installed command, Reading view, Quick Switcher, full-text search, one card, byte-identical annotated repeat import. Vault: "+vault);
+  } finally { child.kill(); }
+})().catch(error=>{console.error(error);process.exitCode=1;});

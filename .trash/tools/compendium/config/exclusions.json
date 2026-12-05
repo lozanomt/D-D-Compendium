@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "canonicalDirectory": "Compendium",
+  "directories": [
+    ".obsidian/plugins/dndbeyond-importer-custom",
+    "Homebrew",
+    "Characters",
+    "Sources",
+    "Notes",
+    ".vault-backups",
+    ".obsidian/themes/Transparent"
+  ],
+  "files": [
+    ".obsidian/snippets/dnd-2024-book.css",
+    ".obsidian/snippets/dndbeyond-compact.css",
+    ".obsidian/appearance.json",
+    ".obsidian/plugins/obsidian-style-settings/data.json"
+  ],
+  "importerConfig": ".obsidian/plugins/dndbeyond-importer-custom/data.json"
+}

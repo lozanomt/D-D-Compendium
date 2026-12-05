@@ -1,82 +1,66 @@
 ---
-tags:
-  - creature
-cssclasses:
-  - "dnd-book"
-  - "dnd-mm"
-entity_id: 0e0eb778-23c4-5780-8989-53dd6fa5b418
-entity_type: creature
-source_ids: ["mm-2025", "srd-5.2.1"]
-srd_5_2_1_pages: [263]
-source_versions: ["Monster Manual", "SRD 5.2.1"]
+compendium-id: creatures-berserker
+kind: "Creatures"
 ---
 
 # Berserker
 
-## Monster Manual
-
-> [!statblock]
-> ### Berserker
->
-> *Medium or Small Humanoid, Neutral*
->
-> ![[mm-p039-berserker.png|320]]
->
-> **AC:** 13  
-> **Initiative:** +1 (11)  
-> **HP:** 67 (9d8 + 27)  
-> **Speed:** 30 ft.  
->
-> | | | MOD | SAVE | | | MOD | SAVE | | | MOD | SAVE |
-> |:--|--:|--:|--:|:--|--:|--:|--:|:--|--:|--:|--:|
-> | **Str** | 16 | +3 | +3 | **Dex** | 12 | +1 | +1 | **Con** | 17 | +3 | +3 |
-> | **Int** | 9 | -1 | -1 | **Wis** | 11 | +0 | +0 | **Cha** | 9 | -1 | -1 |
->
-> **Gear:** Greataxe, Hide Armor  
-> **Senses:** [[Passive Perception|Passive Perception]] 10  
-> **Languages:** Common  
-> **CR:** 2 (XP 450; PB +2)  
->
-> #### Traits
->
-> ***Bloodied Frenzy.*** While Bloodied, the berserker has Advantage on attack rolls and saving throws.
->
-> #### Actions
->
-> ***Greataxe.*** *Melee Attack Roll:* +5, reach 5 ft. *Hit:* 9 (1d12 + 3) Slashing damage.
->
-> **Source:** [[D&D 5.5E - Monster Manual.pdf|Monster Manual]]
+<!-- dnd-compendium:begin creatures-berserker/srd-5.2.1 -->
 
 ## SRD 5.2.1
 
-> [!statblock]
-> ### Berserker
+> [!player-character]
+> ```dnd-compendium-entry
+> creatures-berserker
+> ```
 >
-> *Medium or Small Humanoid, Neutral*
->
-> ![[mm-p039-berserker.png|320]]
->
-> **AC:** 13  
-> **Initiative:** +1 (11)  
-> **HP:** 67 (9d8 + 27)  
-> **Speed:** 30 ft.  
->
-> | | | MOD | SAVE | | | MOD | SAVE | | | MOD | SAVE |
-> |:--|--:|--:|--:|:--|--:|--:|--:|:--|--:|--:|--:|
-> | **Str** | 16 | +3 | +3 | **Dex** | 12 | +1 | +1 | **Con** | 17 | +3 | +3 |
-> | **Int** | 9 | -1 | -1 | **Wis** | 11 | +0 | +0 | **Cha** | 9 | -1 | -1 |
->
-> **Gear:** Greataxe, Hide Armor  
-> **Senses:** [[Passive Perception|Passive Perception]] 10  
-> **Languages:** Common  
-> **CR:** 2 (XP 450; PB +2)  
->
-> #### Traits
->
-> ***Bloodied Frenzy.*** While Bloodied, the berserker has Advantage on attack rolls and saving throws.
->
-> #### Actions
->
-> ***Greataxe.*** *Melee Attack Roll:* +5, reach 5 ft. *Hit:* 9 (1d12 + 3) Slashing damage.
->
-> **Source:** [[SRD_CC_v5.2.1.pdf#page=263|SRD 5.2.1, p. 263]]
+> > [!player-reference]- Imported source reference
+> > ### Berserker
+> >
+> > *Creatures · SRD 5.2.1*
+> >
+> > Medium or Small Humanoid, Neutral
+> >
+> > **AC:** 13
+> >
+> > **Initiative:** +1 (11)
+> >
+> > **HP:** 67 (9d8 + 27)
+> >
+> > **Speed:** 30 ft.
+> >
+> > | Ability | Score | Modifier | Save |
+> > | --- | --- | --- | --- |
+> > | STR | 16 | +3 | +3 |
+> > | DEX | 12 | +1 | +1 |
+> > | CON | 17 | +3 | +3 |
+> > | INT | 9 | −1 | −1 |
+> > | WIS | 11 | +0 | +0 |
+> > | CHA | 9 | −1 | −1 |
+> >
+> > **Gear:** Greataxe, Hide Armor
+> >
+> > **Senses:** Passive Perception 10
+> >
+> > **Languages:** Common
+> >
+> > **CR:** 2 (XP 450; PB +2)
+> >
+> > #### Traits
+> >
+> > #### Bloodied Frenzy
+> >
+> > While Bloodied, the berserker has Advantage on attack rolls and saving throws.
+> >
+> > #### Actions
+> >
+> > #### Greataxe
+> >
+> > Melee Attack Roll: +5, reach 5 ft. Hit: 9 (1d12 + 3) Slashing damage.
+> >
+> > > [!player-reference]- Source reference
+> > > [System Reference Document 5.2.1, p. 263](https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf#page=263)
+> > >
+> > > This work includes material from the System Reference Document 5.2.1 ("SRD 5.2.1") by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.
+
+<!-- dnd-compendium:end creatures-berserker/srd-5.2.1 -->

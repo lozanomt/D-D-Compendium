@@ -1,76 +1,62 @@
 ---
-tags:
-  - creature
-cssclasses:
-  - "dnd-book"
-  - "dnd-mm"
-entity_id: 5182aeb6-821a-5d22-80ba-a0b09e25dbc8
-entity_type: creature
-source_ids: ["mm-2025", "srd-5.2.1"]
-srd_5_2_1_pages: [344]
-source_versions: ["Monster Manual", "SRD 5.2.1"]
+compendium-id: creatures-ankylosaurus
+kind: "Creatures"
 ---
 
 # Ankylosaurus
 
-## Monster Manual
-
-> [!statblock]
-> ### Ankylosaurus
->
-> *Huge Beast (Dinosaur), Unaligned*
->
-> ![[mm-p350-ankylosaurus.png|320]]
->
-> **AC:** 15  
-> **Initiative:** +0 (10)  
-> **HP:** 68 (8d12 + 16)  
-> **Speed:** 30 ft.  
->
-> | | | MOD | SAVE | | | MOD | SAVE | | | MOD | SAVE |
-> |:--|--:|--:|--:|:--|--:|--:|--:|:--|--:|--:|--:|
-> | **Str** | 19 | +4 | +6 | **Dex** | 11 | +0 | +0 | **Con** | 15 | +2 | +2 |
-> | **Int** | 2 | -4 | -4 | **Wis** | 12 | +1 | +1 | **Cha** | 5 | -3 | -3 |
->
-> **Senses:** [[Passive Perception|Passive Perception]] 11  
-> **Languages:** None  
-> **CR:** 3 (XP 700; PB +2)  
->
-> #### Actions
->
-> ***Multiattack.*** The ankylosaurus makes two Tail attacks.
->
-> ***Tail.*** *Melee Attack Roll:* +6, reach 10 ft. *Hit:* 9 (1d10 + 4) Bludgeoning damage. If the target is a Huge or smaller creature, it has the [[Prone|Prone]] condition.
->
-> **Source:** [[D&D 5.5E - Monster Manual.pdf|Monster Manual]]
+<!-- dnd-compendium:begin creatures-ankylosaurus/srd-5.2.1 -->
 
 ## SRD 5.2.1
 
-> [!statblock]
-> ### Ankylosaurus
+> [!player-character]
+> ```dnd-compendium-entry
+> creatures-ankylosaurus
+> ```
 >
-> *Huge Beast (Dinosaur), Unaligned*
->
-> ![[mm-p350-ankylosaurus.png|320]]
->
-> **AC:** 15  
-> **Initiative:** +0 (10)  
-> **HP:** 68 (8d12 + 16)  
-> **Speed:** 30 ft.  
->
-> | | | MOD | SAVE | | | MOD | SAVE | | | MOD | SAVE |
-> |:--|--:|--:|--:|:--|--:|--:|--:|:--|--:|--:|--:|
-> | **Str** | 19 | +4 | +6 | **Dex** | 11 | +0 | +0 | **Con** | 15 | +2 | +2 |
-> | **Int** | 2 | -4 | -4 | **Wis** | 12 | +1 | +1 | **Cha** | 5 | -3 | -3 |
->
-> **Senses:** [[Passive Perception|Passive Perception]] 11  
-> **Languages:** None  
-> **CR:** 3 (XP 700; PB +2)  
->
-> #### Actions
->
-> ***Multiattack.*** The ankylosaurus makes two Tail attacks.
->
-> ***Tail.*** *Melee Attack Roll:* +6, reach 10 ft. *Hit:* 9 (1d10 + 4) Bludgeoning damage. If the target is a Huge or smaller creature, it has the [[Prone|Prone]] condition.
->
-> **Source:** [[SRD_CC_v5.2.1.pdf#page=344|SRD 5.2.1, p. 344]]
+> > [!player-reference]- Imported source reference
+> > ### Ankylosaurus
+> >
+> > *Creatures · SRD 5.2.1*
+> >
+> > Huge Beast (Dinosaur), Unaligned
+> >
+> > **AC:** 15
+> >
+> > **Initiative:** +0 (10)
+> >
+> > **HP:** 68 (8d12 + 16)
+> >
+> > **Speed:** 30 ft.
+> >
+> > | Ability | Score | Modifier | Save |
+> > | --- | --- | --- | --- |
+> > | STR | 19 | +4 | +6 |
+> > | DEX | 11 | +0 | +0 |
+> > | CON | 15 | +2 | +2 |
+> > | INT | 2 | −4 | −4 |
+> > | WIS | 12 | +1 | +1 |
+> > | CHA | 5 | −3 | −3 |
+> >
+> > **Senses:** Passive Perception 11
+> >
+> > **Languages:** None
+> >
+> > **CR:** 3 (XP 700; PB +2)
+> >
+> > #### Actions
+> >
+> > #### Multiattack
+> >
+> > The ankylosaurus makes two Tail attacks.
+> >
+> > #### Tail
+> >
+> > Melee Attack Roll: +6, reach 10 ft. Hit: 9 (1d10 + 4) Bludgeoning damage. If the target is a Huge or smaller creature, it has the Prone condition.
+> >
+> > > [!player-reference]- Source reference
+> > > [System Reference Document 5.2.1, p. 344](https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf#page=344)
+> > >
+> > > This work includes material from the System Reference Document 5.2.1 ("SRD 5.2.1") by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.
+
+<!-- dnd-compendium:end creatures-ankylosaurus/srd-5.2.1 -->

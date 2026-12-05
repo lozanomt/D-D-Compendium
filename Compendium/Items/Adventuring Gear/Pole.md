@@ -1,42 +1,33 @@
 ---
-tags:
-  - equipment
-cssclasses:
-  - "dnd-book"
-  - "dnd-phb"
-entity_id: da38ab97-c467-5612-a41a-6206f38ac277
-entity_type: item
-source_ids: ["phb-2024", "srd-5.2.1"]
-srd_5_2_1_pages: [99]
-source_versions: ["Player's Handbook", "SRD 5.2.1"]
+compendium-id: adventuring-gear-pole
+kind: "Adventuring Gear"
 ---
 
 # Pole
 
-## Player's Handbook
-
-> [!info]
-> ### Pole [[Pole|(5 CP)]]
->
-> ![[Placeholder.png|320]]
->
-> A Pole is 10 feet long. You can use it to touch something up to 10 feet away. If you must make a Strength ([[Athletics|Athletics]]) check as part of a High or Long [[Jumping|Jump]], you can use the Pole to vault, giving yourself [[Advantage|Advantage]] on the check.
->
-> **Weight:** 7 lb.  
->
-> **Source:** [[D&D 5.5E - Player's Handbook.pdf|Player's Handbook]]
+<!-- dnd-compendium:begin adventuring-gear-pole/srd-5.2.1 -->
 
 ## SRD 5.2.1
 
-> [!info]
-> ### Pole
+> [!player-character]
+> ```dnd-compendium-entry
+> adventuring-gear-pole
+> ```
 >
-> ![[Placeholder.png|320]]
->
-> A Pole is 10 feet long. You can use it to touch something up to 10 feet away. If you must make a Strength (Athletics) check as part of a High or [[Long Jump|Long Jump]], you can use the Pole to vault, giving yourself [[Advantage|Advantage]] on the check.
->
-> **Source:** [[SRD_CC_v5.2.1.pdf#page=99|SRD 5.2.1, p. 99]]
+> > [!player-reference]- Imported source reference
+> > ### Pole
+> >
+> > *Adventuring Gear · SRD 5.2.1*
+> >
+> > **Weight:** 7 lb.
+> >
+> > **Cost:** 5 CP
+> >
+> > A Pole is 10 feet long. You can use it to touch something up to 10 feet away. If you must make a Strength (Athletics) check as part of a High or Long Jump, you can use the Pole to vault, giving yourself Advantage on the check.
+> >
+> > > [!player-reference]- Source reference
+> > > [System Reference Document 5.2.1, p. 99](https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf#page=99) · [Equipment table, p. 95](https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf#page=95)
+> > >
+> > > This work includes material from the System Reference Document 5.2.1 ("SRD 5.2.1") by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.
 
-## Source References
-
-- [[Chapter 6 - Equipment|Player's Handbook — Chapter 6 - Equipment]]
+<!-- dnd-compendium:end adventuring-gear-pole/srd-5.2.1 -->

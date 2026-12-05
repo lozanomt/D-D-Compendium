@@ -1,84 +1,68 @@
 ---
-tags:
-  - creature
-cssclasses:
-  - "dnd-book"
-  - "dnd-mm"
-entity_id: e0a25ca1-0fec-5ee3-85f5-cc2847aab68e
-entity_type: creature
-source_ids: ["mm-2025", "srd-5.2.1"]
-srd_5_2_1_pages: [278]
-source_versions: ["Monster Manual", "SRD 5.2.1"]
+compendium-id: creatures-swarm-of-crawling-claws
+kind: "Creatures"
 ---
 
-# Swarm of Crawling Claws
+# Swarm Of Crawling Claws
 
-## Monster Manual
-
-> [!statblock]
-> ### Swarm of Crawling Claws
->
-> *Medium Swarm of Tiny Undead, Neutral Evil*
->
-> ![[mm-p085-swarm-of-crawling-claws.png|320]]
->
-> **AC:** 12  
-> **Initiative:** +2 (12)  
-> **HP:** 49 (11d8)  
-> **Speed:** 30 ft., [[Climbing|Climb]] 30 ft.  
->
-> | | | MOD | SAVE | | | MOD | SAVE | | | MOD | SAVE |
-> |:--|--:|--:|--:|:--|--:|--:|--:|:--|--:|--:|--:|
-> | **Str** | 14 | +2 | +2 | **Dex** | 14 | +2 | +2 | **Con** | 11 | +0 | +0 |
-> | **Int** | 5 | -3 | -3 | **Wis** | 10 | +0 | +0 | **Cha** | 4 | -3 | -3 |
->
-> **Resistances:** Bludgeoning, Piercing, Slashing  
-> **Immunities:** Necrotic, Poison; [[Charmed|Charmed]], [[Exhaustion|Exhaustion]], [[Frightened|Frightened]], [[Grappled|Grappled]], [[Incapacitated|Incapacitated]], [[Paralyzed|Paralyzed]], [[Petrified|Petrified]], [[Poisoned|Poisoned]], [[Prone|Prone]], [[Restrained|Restrained]], [[Stunned|Stunned]]  
-> **Senses:** [[Blindsight|Blindsight]] 30 ft.; [[Passive Perception|Passive Perception]] 10  
-> **Languages:** Understands Common but can't speak  
-> **CR:** 3 (XP 700; PB +2)  
->
-> #### Traits
->
-> ***Swarm.*** The swarm can occupy another creature's space and vice versa, and the swarm can move through any opening large enough for a Tiny creature. The swarm can't regain Hit Points or gain Temporary Hit Points.
->
-> #### Actions
->
-> ***Swarm of Grasping Hands.*** *Melee Attack Roll:* +4, reach 5 ft. *Hit:* 20 (4d8 + 2) Necrotic damage, or 11 (2d8 + 2) Necrotic damage if the swarm is Bloodied. If the target is a Medium or smaller creature, it has the [[Prone|Prone]] condition.
->
-> **Source:** [[D&D 5.5E - Monster Manual.pdf|Monster Manual]]
+<!-- dnd-compendium:begin creatures-swarm-of-crawling-claws/srd-5.2.1 -->
 
 ## SRD 5.2.1
 
-> [!statblock]
-> ### Swarm of Crawling Claws
+> [!player-character]
+> ```dnd-compendium-entry
+> creatures-swarm-of-crawling-claws
+> ```
 >
-> *Medium Swarm of Tiny Undead, Neutral Evil*
->
-> ![[mm-p085-swarm-of-crawling-claws.png|320]]
->
-> **AC:** 12  
-> **Initiative:** +2 (12)  
-> **HP:** 49 (11d8)  
-> **Speed:** 30 ft., [[Climbing|Climb]] 30 ft.  
->
-> | | | MOD | SAVE | | | MOD | SAVE | | | MOD | SAVE |
-> |:--|--:|--:|--:|:--|--:|--:|--:|:--|--:|--:|--:|
-> | **Str** | 14 | +2 | +2 | **Dex** | 14 | +2 | +2 | **Con** | 11 | +0 | +0 |
-> | **Int** | 5 | -3 | -3 | **Wis** | 10 | +0 | +0 | **Cha** | 4 | -3 | -3 |
->
-> **Resistances:** Bludgeoning, Piercing, Slashing  
-> **Immunities:** Necrotic, Poison; [[Charmed|Charmed]], [[Exhaustion|Exhaustion]], [[Frightened|Frightened]], [[Grappled|Grappled]], [[Incapacitated|Incapacitated]], [[Paralyzed|Paralyzed]], [[Petrified|Petrified]], [[Poisoned|Poisoned]], [[Prone|Prone]], [[Restrained|Restrained]], [[Stunned|Stunned]]  
-> **Senses:** [[Blindsight|Blindsight]] 30 ft.; [[Passive Perception|Passive Perception]] 10  
-> **Languages:** Understands Common but can't speak  
-> **CR:** 3 (XP 700; PB +2)  
->
-> #### Traits
->
-> ***Swarm.*** The swarm can occupy another creature's space and vice versa, and the swarm can move through any opening large enough for a Tiny creature. The swarm can't regain Hit Points or gain Temporary Hit Points.
->
-> #### Actions
->
-> ***Swarm of Grasping Hands.*** *Melee Attack Roll:* +4, reach 5 ft. *Hit:* 20 (4d8 + 2) Necrotic damage, or 11 (2d8 + 2) Necrotic damage if the swarm is Bloodied. If the target is a Medium or smaller creature, it has the [[Prone|Prone]] condition.
->
-> **Source:** [[SRD_CC_v5.2.1.pdf#page=278|SRD 5.2.1, p. 278]]
+> > [!player-reference]- Imported source reference
+> > ### Swarm Of Crawling Claws
+> >
+> > *Creatures · SRD 5.2.1*
+> >
+> > Medium Swarm of Tiny Undead, Neutral Evil
+> >
+> > **AC:** 12
+> >
+> > **Initiative:** +2 (12)
+> >
+> > **HP:** 49 (11d8)
+> >
+> > **Speed:** 30 ft., Climb 30 ft.
+> >
+> > | Ability | Score | Modifier | Save |
+> > | --- | --- | --- | --- |
+> > | STR | 14 | +2 | +2 |
+> > | DEX | 14 | +2 | +2 |
+> > | CON | 11 | +0 | +0 |
+> > | INT | 5 | −3 | −3 |
+> > | WIS | 10 | +0 | +0 |
+> > | CHA | 4 | −3 | −3 |
+> >
+> > **Resistances:** Bludgeoning, Piercing, Slashing
+> >
+> > **Immunities:** Necrotic, Poison; Charmed, Exhaustion, Frightened, Grappled, Incapacitated, Paralyzed, Petrified, Poisoned, Prone, Restrained, Stunned
+> >
+> > **Senses:** Blindsight 30 ft.; Passive Perception 10
+> >
+> > **Languages:** Understands Common but can’t speak
+> >
+> > **CR:** 3 (XP 700; PB +2)
+> >
+> > #### Traits
+> >
+> > #### Swarm
+> >
+> > The swarm can occupy another creature’s space and vice versa, and the swarm can move through any opening large enough for a Tiny creature. The swarm can’t regain Hit Points or gain Temporary Hit Points.
+> >
+> > #### Actions
+> >
+> > #### Swarm of Grasping Hands
+> >
+> > Melee Attack Roll: +4, reach 5 ft. Hit: 20 (4d8 + 2) Necrotic damage, or 11 (2d8 + 2) Necrotic damage if the swarm is Bloodied. If the target is a Medium or smaller creature, it has the Prone condition.
+> >
+> > > [!player-reference]- Source reference
+> > > [System Reference Document 5.2.1, p. 278](https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf#page=278)
+> > >
+> > > This work includes material from the System Reference Document 5.2.1 ("SRD 5.2.1") by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.
+
+<!-- dnd-compendium:end creatures-swarm-of-crawling-claws/srd-5.2.1 -->

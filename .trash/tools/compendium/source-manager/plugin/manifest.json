@@ -1,0 +1,9 @@
+{
+  "id": "dnd-source-manager",
+  "name": "D&D Source Manager",
+  "version": "1.6.3",
+  "minAppVersion": "1.8.0",
+  "description": "Manage source profiles and preview complete source versions in the D&D Compendium.",
+  "author": "D&D Compendium",
+  "isDesktopOnly": true
+}

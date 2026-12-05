@@ -1,76 +1,58 @@
 ---
-tags:
-  - creature
-cssclasses:
-  - "dnd-book"
-  - "dnd-mm"
-entity_id: 11e07846-ed8a-5c8f-8ef7-278f1b36b2f5
-entity_type: creature
-source_ids: ["mm-2025", "srd-5.2.1"]
-srd_5_2_1_pages: [329, 330]
-source_versions: ["Monster Manual", "SRD 5.2.1"]
+compendium-id: creatures-stirge
+kind: "Creatures"
 ---
 
 # Stirge
 
-## Monster Manual
-
-> [!statblock]
-> ### Stirge
->
-> *Tiny Monstrosity, Unaligned*
->
-> ![[mm-p301-stirge.png|320]]
->
-> **AC:** 13  
-> **Initiative:** +3 (13)  
-> **HP:** 5 (2d4)  
-> **Speed:** 10 ft., [[Flying|Fly]] 40 ft.  
->
-> | | | MOD | SAVE | | | MOD | SAVE | | | MOD | SAVE |
-> |:--|--:|--:|--:|:--|--:|--:|--:|:--|--:|--:|--:|
-> | **Str** | 4 | -3 | -3 | **Dex** | 16 | +3 | +3 | **Con** | 11 | +0 | +0 |
-> | **Int** | 2 | -4 | -4 | **Wis** | 8 | -1 | -1 | **Cha** | 6 | -2 | -2 |
->
-> **Senses:** [[Compendium/Rules/Senses/Darkvision|Darkvision]] 60 ft.; [[Passive Perception|Passive Perception]] 9  
-> **Languages:** None  
-> **CR:** 1/8 (XP 25; PB +2)  
->
-> #### Actions
->
-> ***Proboscis.*** *Melee Attack Roll:* +5, reach 5 ft. *Hit:* 6 (1d6 + 3) Piercing damage, and the stirge attaches to the target. While attached, the stirge can't make Proboscis attacks, and the target takes 5 (2d4) Necrotic damage at the start of each of the stirge's turns.
->
-> The stirge can detach itself by spending 5 feet of its movement. The target or a creature within 5 feet of it can detach the stirge as an action.
->
-> **Source:** [[D&D 5.5E - Monster Manual.pdf|Monster Manual]]
+<!-- dnd-compendium:begin creatures-stirge/srd-5.2.1 -->
 
 ## SRD 5.2.1
 
-> [!statblock]
-> ### Stirge
+> [!player-character]
+> ```dnd-compendium-entry
+> creatures-stirge
+> ```
 >
-> *Tiny Monstrosity, Unaligned*
->
-> ![[mm-p301-stirge.png|320]]
->
-> **AC:** 13  
-> **Initiative:** +3 (13)  
-> **HP:** 5 (2d4)  
-> **Speed:** 10 ft., [[Flying|Fly]] 40 ft.  
->
-> | | | MOD | SAVE | | | MOD | SAVE | | | MOD | SAVE |
-> |:--|--:|--:|--:|:--|--:|--:|--:|:--|--:|--:|--:|
-> | **Str** | 4 | -3 | -3 | **Dex** | 16 | +3 | +3 | **Con** | 11 | +0 | +0 |
-> | **Int** | 2 | -4 | -4 | **Wis** | 8 | -1 | -1 | **Cha** | 6 | -2 | -2 |
->
-> **Senses:** [[Compendium/Rules/Senses/Darkvision|Darkvision]] 60 ft.; [[Passive Perception|Passive Perception]] 9  
-> **Languages:** None  
-> **CR:** 1/8 (XP 25; PB +2)  
->
-> #### Actions
->
-> ***Proboscis.*** *Melee Attack Roll:* +5, reach 5 ft. *Hit:* 6 (1d6 + 3) Piercing damage, and the stirge attaches to the target. While attached, the stirge can't make Proboscis attacks, and the target takes 5 (2d4) Necrotic damage at the start of each of the stirge's turns.
->
-> The stirge can detach itself by spending 5 feet of its movement. The target or a creature within 5 feet of it can detach the stirge as an action.
->
-> **Source:** [[SRD_CC_v5.2.1.pdf#page=329|SRD 5.2.1, p. 329–330]]
+> > [!player-reference]- Imported source reference
+> > ### Stirge
+> >
+> > *Creatures · SRD 5.2.1*
+> >
+> > Tiny Monstrosity, Unaligned
+> >
+> > **AC:** 13
+> >
+> > **Initiative:** +3 (13)
+> >
+> > **HP:** 5 (2d4)
+> >
+> > **Speed:** 10 ft., Fly 40 ft.
+> >
+> > | Ability | Score | Modifier | Save |
+> > | --- | --- | --- | --- |
+> > | STR | 4 | −3 | −3 |
+> > | DEX | 16 | +3 | +3 |
+> > | CON | 11 | +0 | +0 |
+> > | INT | 2 | −4 | −4 |
+> > | WIS | 8 | −1 | −1 |
+> > | CHA | 6 | −2 | −2 |
+> >
+> > **Senses:** Darkvision 60 ft.; Passive Perception 9
+> >
+> > **Languages:** None
+> >
+> > **CR:** 1/8 (XP 25; PB +2)
+> >
+> > #### Actions
+> >
+> > #### Proboscis
+> >
+> > Melee Attack Roll: +5, reach 5 ft. Hit: 6 (1d6 + 3) Piercing damage, and the stirge attaches to the target. While attached, the stirge can’t make Proboscis attacks, and the target takes 5 (2d4) Necrotic damage at the start of each of the stirge’s turns. The stirge can detach itself by spending 5 feet of its movement. The target or a creature within 5 feet of it can detach the stirge as an action.
+> >
+> > > [!player-reference]- Source reference
+> > > [System Reference Document 5.2.1, pp. 329–330](https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf#page=329)
+> > >
+> > > This work includes material from the System Reference Document 5.2.1 ("SRD 5.2.1") by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.
+
+<!-- dnd-compendium:end creatures-stirge/srd-5.2.1 -->

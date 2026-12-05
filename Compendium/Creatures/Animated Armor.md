@@ -1,78 +1,64 @@
 ---
-tags:
-  - creature
-cssclasses:
-  - "dnd-book"
-  - "dnd-mm"
-entity_id: 5691d76d-bd43-507a-9538-dd58ea8acada
-entity_type: creature
-source_ids: ["mm-2025", "srd-5.2.1"]
-srd_5_2_1_pages: [259]
-source_versions: ["Monster Manual", "SRD 5.2.1"]
+compendium-id: creatures-animated-armor
+kind: "Creatures"
 ---
 
 # Animated Armor
 
-## Monster Manual
-
-> [!statblock]
-> ### Animated Armor
->
-> *Medium Construct, Unaligned*
->
-> ![[mm-p019-animated-armor.png|320]]
->
-> **AC:** 18  
-> **Initiative:** +2 (12)  
-> **HP:** 33 (6d8 + 6)  
-> **Speed:** 25 ft.  
->
-> | | | MOD | SAVE | | | MOD | SAVE | | | MOD | SAVE |
-> |:--|--:|--:|--:|:--|--:|--:|--:|:--|--:|--:|--:|
-> | **Str** | 14 | +2 | +2 | **Dex** | 11 | +0 | +0 | **Con** | 13 | +1 | +1 |
-> | **Int** | 1 | -5 | -5 | **Wis** | 3 | -4 | -4 | **Cha** | 1 | -5 | -5 |
->
-> **Immunities:** Poison, Psychic; [[Charmed|Charmed]], [[Deafened|Deafened]], [[Exhaustion|Exhaustion]], [[Frightened|Frightened]], [[Paralyzed|Paralyzed]], [[Petrified|Petrified]], [[Poisoned|Poisoned]]  
-> **Senses:** [[Blindsight|Blindsight]] 60 ft.; [[Passive Perception|Passive Perception]] 6  
-> **Languages:** None  
-> **CR:** 1 (XP 200; PB +2)  
->
-> #### Actions
->
-> ***Multiattack.*** The armor makes two Slam attacks.
->
-> ***Slam.*** *Melee Attack Roll:* +4, reach 5 ft. *Hit:* 5 (1d6 + 2) Bludgeoning damage.
->
-> **Source:** [[D&D 5.5E - Monster Manual.pdf|Monster Manual]]
+<!-- dnd-compendium:begin creatures-animated-armor/srd-5.2.1 -->
 
 ## SRD 5.2.1
 
-> [!statblock]
-> ### Animated Armor
+> [!player-character]
+> ```dnd-compendium-entry
+> creatures-animated-armor
+> ```
 >
-> *Medium Construct, Unaligned*
->
-> ![[mm-p019-animated-armor.png|320]]
->
-> **AC:** 18  
-> **Initiative:** +2 (12)  
-> **HP:** 33 (6d8 + 6)  
-> **Speed:** 25 ft.  
->
-> | | | MOD | SAVE | | | MOD | SAVE | | | MOD | SAVE |
-> |:--|--:|--:|--:|:--|--:|--:|--:|:--|--:|--:|--:|
-> | **Str** | 14 | +2 | +2 | **Dex** | 11 | +0 | +0 | **Con** | 13 | +1 | +1 |
-> | **Int** | 1 | -5 | -5 | **Wis** | 3 | -4 | -4 | **Cha** | 1 | -5 | -5 |
->
-> **Immunities:** Poison, Psychic; [[Charmed|Charmed]], [[Deafened|Deafened]], [[Exhaustion|Exhaustion]], [[Frightened|Frightened]], [[Paralyzed|Paralyzed]], [[Petrified|Petrified]], [[Poisoned|Poisoned]]  
-> **Senses:** [[Blindsight|Blindsight]] 60 ft.; [[Passive Perception|Passive Perception]] 6  
-> **Languages:** None  
-> **CR:** 1 (XP 200; PB +2)  
->
-> #### Actions
->
-> ***Multiattack.*** The armor makes two Slam attacks.
->
-> ***Slam.*** *Melee Attack Roll:* +4, reach 5 ft. *Hit:* 5 (1d6 + 2) Bludgeoning damage.
->
-> **Source:** [[SRD_CC_v5.2.1.pdf#page=259|SRD 5.2.1, p. 259]]
+> > [!player-reference]- Imported source reference
+> > ### Animated Armor
+> >
+> > *Creatures · SRD 5.2.1*
+> >
+> > Medium Construct, Unaligned
+> >
+> > **AC:** 18
+> >
+> > **Initiative:** +2 (12)
+> >
+> > **HP:** 33 (6d8 + 6)
+> >
+> > **Speed:** 25 ft.
+> >
+> > | Ability | Score | Modifier | Save |
+> > | --- | --- | --- | --- |
+> > | STR | 14 | +2 | +2 |
+> > | DEX | 11 | +0 | +0 |
+> > | CON | 13 | +1 | +1 |
+> > | INT | 1 | −5 | −5 |
+> > | WIS | 3 | −4 | −4 |
+> > | CHA | 1 | −5 | −5 |
+> >
+> > **Immunities:** Poison, Psychic; Charmed, Deafened, Exhaustion, Frightened, Paralyzed, Petrified, Poisoned
+> >
+> > **Senses:** Blindsight 60 ft.; Passive Perception 6
+> >
+> > **Languages:** None
+> >
+> > **CR:** 1 (XP 200; PB +2)
+> >
+> > #### Actions
+> >
+> > #### Multiattack
+> >
+> > The armor makes two Slam attacks.
+> >
+> > #### Slam
+> >
+> > Melee Attack Roll: +4, reach 5 ft. Hit: 5 (1d6 + 2) Bludgeoning damage.
+> >
+> > > [!player-reference]- Source reference
+> > > [System Reference Document 5.2.1, p. 259](https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf#page=259)
+> > >
+> > > This work includes material from the System Reference Document 5.2.1 ("SRD 5.2.1") by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.
+
+<!-- dnd-compendium:end creatures-animated-armor/srd-5.2.1 -->

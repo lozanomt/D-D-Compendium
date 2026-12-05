@@ -1,46 +1,37 @@
 ---
-cssclasses:
-  - "dnd-book"
-  - "dnd-phb"
-entity_id: 2cc30d96-3b5e-52fb-8c37-e30be14d35c0
-entity_type: character-option
-source_ids: ["phb-2024", "srd-5.2.1"]
-srd_5_2_1_pages: [83]
-source_versions: ["Player's Handbook", "SRD 5.2.1"]
+compendium-id: backgrounds-criminal
+kind: "Backgrounds"
 ---
 
 # Criminal
 
-## Player's Handbook
-
-> [!info]
-> ### Criminal
->
-> ![[phb-p182-criminal.png|320]]
->
-> **Ability Scores:** Dexterity, Constitution, Intelligence  
-> **Feat:** [[Alert|Alert]]  
-> **Skill Proficiencies:** [[Sleight of Hand|Sleight of Hand]] and [[Stealth|Stealth]]  
-> **Tool Proficiency:** [[Thieves' Tools|Thieves' Tools]]  
-> **Equipment:** *Choose A or B:* (A) 2 [[Dagger|Daggers]], [[Thieves' Tools|Thieves' Tools]], [[Crowbar|Crowbar]], 2 [[Pouch|Pouches]], [[Traveler's Clothes|Traveler's Clothes]], 16 GP; or (B) 50 GP  
->
-> **Source:** [[D&D 5.5E - Player's Handbook.pdf|Player's Handbook]]
+<!-- dnd-compendium:begin backgrounds-criminal/srd-5.2.1 -->
 
 ## SRD 5.2.1
 
-> [!info]
-> ### Criminal
+> [!player-character]
+> ```dnd-compendium-entry
+> backgrounds-criminal
+> ```
 >
-> ![[phb-p182-criminal.png|320]]
->
-> **Ability Scores:** Dexterity, Constitution, Intelligence  
-> **Feat:** Alert (see "Feats")  
-> **Skill Proficiencies:** Sleight of Hand and Stealth  
-> **Tool Proficiency:** Thieves' Tools  
-> **Equipment:** Choose A or B: (A) 2 Daggers, Thieves' Tools, Crowbar, 2 Pouches, Traveler's Clothes, 16 GP; or (B) 50 GP  
->
-> **Source:** [[SRD_CC_v5.2.1.pdf#page=83|SRD 5.2.1, p. 83]]
+> > [!player-reference]- Imported source reference
+> > ### Criminal
+> >
+> > *Backgrounds · SRD 5.2.1*
+> >
+> > **Ability Scores:** Dexterity, Constitution, Intelligence
+> >
+> > **Feat:** Alert (see “Feats”)
+> >
+> > **Skill Proficiencies:** Sleight of Hand and Stealth
+> >
+> > **Tool Proficiency:** Thieves’ Tools
+> >
+> > **Equipment:** Choose A or B: (A) 2 Daggers, Thieves’ Tools, Crowbar, 2 Pouches, Traveler’s Clothes, 16 GP; or (B) 50 GP
+> >
+> > > [!player-reference]- Source reference
+> > > [System Reference Document 5.2.1, p. 83](https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf#page=83)
+> > >
+> > > This work includes material from the System Reference Document 5.2.1 ("SRD 5.2.1") by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.
 
-## Source References
-
-- [[Chapter 4 - Character Origins|Player's Handbook — Chapter 4 - Character Origins]]
+<!-- dnd-compendium:end backgrounds-criminal/srd-5.2.1 -->

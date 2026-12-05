@@ -1,46 +1,35 @@
 ---
-tags:
-  - equipment
-cssclasses:
-  - "dnd-book"
-  - "dnd-phb"
-entity_id: fed88221-f66d-5bf7-a944-1b5cb3c76db7
-entity_type: item
-source_ids: ["phb-2024", "srd-5.2.1"]
-srd_5_2_1_pages: [99]
-source_versions: ["Player's Handbook", "SRD 5.2.1"]
+compendium-id: adventuring-gear-rope
+kind: "Adventuring Gear"
 ---
 
 # Rope
 
-## Player's Handbook
-
-> [!info]
-> ### Rope [[Rope|(1 GP)]]
->
-> ![[Placeholder.png|320]]
->
-> As a [[Utilize|Utilize]] action, you can tie a knot with Rope if you succeed on a DC 10 Dexterity ([[Sleight of Hand|Sleight of Hand]]) check. The Rope can be burst with a successful DC 20 Strength ([[Athletics|Athletics]]) check.
->
-> You can bind an unwilling creature with the Rope only if the creature has the [[Grappled|Grappled]], [[Incapacitated|Incapacitated]], or [[Restrained|Restrained]] condition. If the creature’s legs are bound, the creature has the Restrained condition until it escapes. Escaping the Rope requires the creature to make a successful DC 15 Dexterity ([[Acrobatics|Acrobatics]]) check as an action.
->
-> **Weight:** 5 lb.  
->
-> **Source:** [[D&D 5.5E - Player's Handbook.pdf|Player's Handbook]]
+<!-- dnd-compendium:begin adventuring-gear-rope/srd-5.2.1 -->
 
 ## SRD 5.2.1
 
-> [!info]
-> ### Rope
+> [!player-character]
+> ```dnd-compendium-entry
+> adventuring-gear-rope
+> ```
 >
-> ![[Placeholder.png|320]]
->
-> As a [[Utilize|Utilize]] action, you can tie a knot with Rope if you succeed on a DC 10 Dexterity (Sleight of Hand) check. The Rope can be burst with a successful DC 20 Strength (Athletics) check.
->
-> You can bind an unwilling creature with the Rope only if the creature has the [[Grappled|Grappled]], [[Incapacitated|Incapacitated]], or [[Restrained|Restrained]] condition. If the creature's legs are bound, the creature has the [[Restrained|Restrained]] condition until it escapes. Escaping the Rope requires the creature to make a successful DC 15 Dexterity (Acrobatics) check as an action.
->
-> **Source:** [[SRD_CC_v5.2.1.pdf#page=99|SRD 5.2.1, p. 99]]
+> > [!player-reference]- Imported source reference
+> > ### Rope
+> >
+> > *Adventuring Gear · SRD 5.2.1*
+> >
+> > **Weight:** 5 lb.
+> >
+> > **Cost:** 1 GP
+> >
+> > As a Utilize action, you can tie a knot with Rope if you succeed on a DC 10 Dexterity (Sleight of Hand) check. The Rope can be burst with a successful DC 20 Strength (Athletics) check.
+> >
+> > You can bind an unwilling creature with the Rope only if the creature has the Grappled, Incapacitated, or Restrained condition. If the creature’s legs are bound, the creature has the Restrained condition until it escapes. Escaping the Rope requires the creature to make a successful DC 15 Dexterity (Acrobatics) check as an action.
+> >
+> > > [!player-reference]- Source reference
+> > > [System Reference Document 5.2.1, p. 99](https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf#page=99) · [Equipment table, p. 95](https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf#page=95)
+> > >
+> > > This work includes material from the System Reference Document 5.2.1 ("SRD 5.2.1") by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.
 
-## Source References
-
-- [[Chapter 6 - Equipment|Player's Handbook — Chapter 6 - Equipment]]
+<!-- dnd-compendium:end adventuring-gear-rope/srd-5.2.1 -->

@@ -1,54 +1,47 @@
 ---
-cssclasses:
-  - "dnd-book"
-  - "dnd-phb"
-entity_id: f66e0565-4d4f-5736-b880-0975a3f66c58
-entity_type: character-option
-source_ids: ["phb-2024", "srd-5.2.1"]
-srd_5_2_1_pages: [86]
-source_versions: ["Player's Handbook", "SRD 5.2.1"]
+compendium-id: species-human
+kind: "Species"
 ---
 
 # Human
 
-## Player's Handbook
-
-> [!info]
-> ### Human
->
-> ![[phb-p197-human.png|320]]
->
-> **Creature Type:** Humanoid  
-> **Size:** Medium (about 4 - 7 feet tall) or Small (about 2 - 4 feet tall), chosen when you select this ancestry  
-> **Speed:** 30 feet  
->
-> As a Human, you have these special traits.
->
-> ***Resourceful.*** You gain [[Heroic Inspiration|Heroic Inspiration]] whenever you finish a [[Long Rest|Long Rest]].
->
-> ***Skillful.*** You gain proficiency in one skill of your choice
->
-> ***Versatile.*** You gain an Origin feat of your choice.
->
-> **Source:** [[D&D 5.5E - Player's Handbook.pdf|Player's Handbook]]
+<!-- dnd-compendium:begin species-human/srd-5.2.1 -->
 
 ## SRD 5.2.1
 
-> [!info]
-> ### Human
+> [!player-character]
+> ```dnd-compendium-entry
+> species-human
+> ```
 >
-> ![[phb-p197-human.png|320]]
->
-> [[Creature Type|Creature Type]]: Humanoid [[Size|Size]]: Medium (about 4–7 feet tall) or Small (about 2–4 feet tall), chosen when you select this species [[Speed|Speed]]: 30 feet As a Human, you have these special traits.
->
-> Resourceful. You gain [[Heroic Inspiration|Heroic Inspiration]] whenever you finish a [[Long Rest|Long Rest]].
->
-> Skillful.  You gain proficiency in one skill of your choice.
->
-> [[Versatile|Versatile]]. You gain an Origin feat of your choice (see "Feats"). Skilled is recommended.
->
-> **Source:** [[SRD_CC_v5.2.1.pdf#page=86|SRD 5.2.1, p. 86]]
+> > [!player-reference]- Imported source reference
+> > ### Human
+> >
+> > *Species · SRD 5.2.1*
+> >
+> > **Creature Type:** Humanoid
+> >
+> > **Size:** Medium (about 4–7 feet tall) or Small (about 2–4 feet tall), chosen when you select this species
+> >
+> > **Speed:** 30 feet
+> >
+> > As a Human, you have these special traits.
+> >
+> > #### Resourceful
+> >
+> > You gain Heroic Inspiration whenever you finish a Long Rest.
+> >
+> > #### Skillful
+> >
+> > You gain proficiency in one skill of your choice.
+> >
+> > #### Versatile
+> >
+> > You gain an Origin feat of your choice (see “Feats”). Skilled is recommended.
+> >
+> > > [!player-reference]- Source reference
+> > > [System Reference Document 5.2.1, p. 86](https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf#page=86)
+> > >
+> > > This work includes material from the System Reference Document 5.2.1 ("SRD 5.2.1") by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.
 
-## Source References
-
-- [[Chapter 4 - Character Origins|Player's Handbook — Chapter 4 - Character Origins]]
+<!-- dnd-compendium:end species-human/srd-5.2.1 -->

@@ -1,84 +1,68 @@
 ---
-tags:
-  - creature
-cssclasses:
-  - "dnd-book"
-  - "dnd-mm"
-entity_id: a8819dcb-cd46-50d1-b767-dec0caac3b3d
-entity_type: creature
-source_ids: ["mm-2025", "srd-5.2.1"]
-srd_5_2_1_pages: [362]
-source_versions: ["Monster Manual", "SRD 5.2.1"]
+compendium-id: creatures-swarm-of-rats
+kind: "Creatures"
 ---
 
-# Swarm of Rats
+# Swarm Of Rats
 
-## Monster Manual
-
-> [!statblock]
-> ### Swarm of Rats
->
-> *Medium Swarm of Tiny Beasts, Unaligned*
->
-> ![[Placeholder.png|320]]
->
-> **AC:** 10  
-> **Initiative:** +0 (10)  
-> **HP:** 14 (4d8 - 4)  
-> **Speed:** 30 ft., [[Climbing|Climb]] 30 ft.  
->
-> | | | MOD | SAVE | | | MOD | SAVE | | | MOD | SAVE |
-> |:--|--:|--:|--:|:--|--:|--:|--:|:--|--:|--:|--:|
-> | **Str** | 9 | -1 | -1 | **Dex** | 11 | +0 | +2 | **Con** | 9 | -1 | -1 |
-> | **Int** | 2 | -4 | -4 | **Wis** | 10 | +0 | +0 | **Cha** | 3 | -4 | -4 |
->
-> **Resistances:** Bludgeoning, Piercing, Slashing  
-> **Immunities:** [[Charmed|Charmed]], [[Frightened|Frightened]], [[Grappled|Grappled]], [[Paralyzed|Paralyzed]], [[Petrified|Petrified]], [[Prone|Prone]], [[Restrained|Restrained]], [[Stunned|Stunned]]  
-> **Senses:** [[Compendium/Rules/Senses/Darkvision|Darkvision]] 30 ft.; [[Passive Perception|Passive Perception]] 10  
-> **Languages:** None  
-> **CR:** 1/4 (XP 50; PB +2)  
->
-> #### Traits
->
-> ***Swarm.*** The swarm can occupy another creature's space and vice versa, and the swarm can move through any opening large enough for a Tiny rat. The swarm can't regain Hit Points or gain Temporary Hit Points.
->
-> #### Actions
->
-> ***Bites.*** *Melee Attack Roll:* +2, reach 5 ft. *Hit:* 5 (2d4) Piercing damage, or 2 (1d4) Piercing damage if the swarm is Bloodied.
->
-> **Source:** [[D&D 5.5E - Monster Manual.pdf|Monster Manual]]
+<!-- dnd-compendium:begin creatures-swarm-of-rats/srd-5.2.1 -->
 
 ## SRD 5.2.1
 
-> [!statblock]
-> ### Swarm of Rats
+> [!player-character]
+> ```dnd-compendium-entry
+> creatures-swarm-of-rats
+> ```
 >
-> *Medium Swarm of Tiny Beasts, Unaligned*
->
-> ![[Placeholder.png|320]]
->
-> **AC:** 10  
-> **Initiative:** +0 (10)  
-> **HP:** 14 (4d8 - 4)  
-> **Speed:** 30 ft., [[Climbing|Climb]] 30 ft.  
->
-> | | | MOD | SAVE | | | MOD | SAVE | | | MOD | SAVE |
-> |:--|--:|--:|--:|:--|--:|--:|--:|:--|--:|--:|--:|
-> | **Str** | 9 | -1 | -1 | **Dex** | 11 | +0 | +2 | **Con** | 9 | -1 | -1 |
-> | **Int** | 2 | -4 | -4 | **Wis** | 10 | +0 | +0 | **Cha** | 3 | -4 | -4 |
->
-> **Resistances:** Bludgeoning, Piercing, Slashing  
-> **Immunities:** [[Charmed|Charmed]], [[Frightened|Frightened]], [[Grappled|Grappled]], [[Paralyzed|Paralyzed]], [[Petrified|Petrified]], [[Prone|Prone]], [[Restrained|Restrained]], [[Stunned|Stunned]]  
-> **Senses:** [[Compendium/Rules/Senses/Darkvision|Darkvision]] 30 ft.; [[Passive Perception|Passive Perception]] 10  
-> **Languages:** None  
-> **CR:** 1/4 (XP 50; PB +2)  
->
-> #### Traits
->
-> ***Swarm.*** The swarm can occupy another creature's space and vice versa, and the swarm can move through any opening large enough for a Tiny rat. The swarm can't regain Hit Points or gain Temporary Hit Points.
->
-> #### Actions
->
-> ***Bites.*** *Melee Attack Roll:* +2, reach 5 ft. *Hit:* 5 (2d4) Piercing damage, or 2 (1d4) Piercing damage if the swarm is Bloodied.
->
-> **Source:** [[SRD_CC_v5.2.1.pdf#page=362|SRD 5.2.1, p. 362]]
+> > [!player-reference]- Imported source reference
+> > ### Swarm Of Rats
+> >
+> > *Creatures · SRD 5.2.1*
+> >
+> > Medium Swarm of Tiny Beasts, Unaligned
+> >
+> > **AC:** 10
+> >
+> > **Initiative:** +0 (10)
+> >
+> > **HP:** 14 (4d8 − 4)
+> >
+> > **Speed:** 30 ft., Climb 30 ft.
+> >
+> > | Ability | Score | Modifier | Save |
+> > | --- | --- | --- | --- |
+> > | STR | 9 | −1 | −1 |
+> > | DEX | 11 | +0 | +2 |
+> > | CON | 9 | −1 | −1 |
+> > | INT | 2 | −4 | −4 |
+> > | WIS | 10 | +0 | +0 |
+> > | CHA | 3 | −4 | −4 |
+> >
+> > **Resistances:** Bludgeoning, Piercing, Slashing
+> >
+> > **Immunities:** Charmed, Frightened, Grappled, Paralyzed, Petrified, Prone, Restrained, Stunned
+> >
+> > **Senses:** Darkvision 30 ft.; Passive Perception 10
+> >
+> > **Languages:** None
+> >
+> > **CR:** 1/4 (XP 50; PB +2)
+> >
+> > #### Traits
+> >
+> > #### Swarm
+> >
+> > The swarm can occupy another creature’s space and vice versa, and the swarm can move through any opening large enough for a Tiny rat. The swarm can’t regain Hit Points or gain Temporary Hit Points.
+> >
+> > #### Actions
+> >
+> > #### Bites
+> >
+> > Melee Attack Roll: +2, reach 5 ft. Hit: 5 (2d4) Piercing damage, or 2 (1d4) Piercing damage if the swarm is Bloodied.
+> >
+> > > [!player-reference]- Source reference
+> > > [System Reference Document 5.2.1, p. 362](https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf#page=362)
+> > >
+> > > This work includes material from the System Reference Document 5.2.1 ("SRD 5.2.1") by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.
+
+<!-- dnd-compendium:end creatures-swarm-of-rats/srd-5.2.1 -->

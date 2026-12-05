@@ -1,139 +1,74 @@
 ---
-tags:
-  - creature
-cssclasses:
-  - "dnd-book"
-  - "dnd-mm"
-entity_id: ba1fe180-fe84-57b3-bc70-de882d7d7bb3
-entity_type: creature
-source_ids: ["mm-2025", "phb-2024", "srd-5.2.1"]
-source_versions: ["Monster Manual", "Player's Handbook", "SRD 5.2.1"]
-srd_5_2_1_pages: [327]
+compendium-id: creatures-sphinx-of-wonder
+kind: "Creatures"
 ---
 
-# Sphinx of Wonder
+# Sphinx Of Wonder
 
-One creature entry with separately labeled source versions. Each book’s chapter links to its own version.
-
-## Monster Manual
-
-> [!statblock]
-> ### Sphinx of Wonder
->
-> *Tiny Celestial, Lawful Good*
->
-> ![[mm-p293-sphinx-of-wonder.png|320]]
->
-> **AC:** 13  
-> **Initiative:** +3 (13)  
-> **HP:** 24 (7d4 + 7)  
-> **Speed:** 20 ft., [[Flying|Fly]] 40 ft.  
->
-> | | | MOD | SAVE | | | MOD | SAVE | | | MOD | SAVE |
-> |:--|--:|--:|--:|:--|--:|--:|--:|:--|--:|--:|--:|
-> | **Str** | 6 | -2 | -2 | **Dex** | 17 | +3 | +3 | **Con** | 13 | +1 | +1 |
-> | **Int** | 15 | +2 | +2 | **Wis** | 12 | +1 | +1 | **Cha** | 11 | +0 | +0 |
->
-> **Skills:** [[Arcana|Arcana]] +4, [[Religion|Religion]] +4, [[Stealth|Stealth]] +5  
-> **Resistances:** Necrotic, Psychic, Radiant  
-> **Senses:** [[Compendium/Rules/Senses/Darkvision|Darkvision]] 60 ft.; [[Passive Perception|Passive Perception]] 11  
-> **Languages:** Celestial, Common  
-> **CR:** 1 (XP 200; PB +2)  
->
-> #### Traits
->
-> ***Magic Resistance.*** The sphinx has Advantage on saving throws against spells and other magical effects.
->
-> #### Actions
->
-> ***Rend.*** *Melee Attack Roll:* +5, reach 5 ft. *Hit:* 5 (1d4 + 3) Slashing damage plus 7 (2d6) Radiant damage.
->
-> #### Reactions
->
-> ***Burst of Ingenuity (2/Day).*** *Trigger:* The sphinx or another creature within 30 feet makes an ability check or a saving throw. *Response:* The sphinx adds 2 to the roll.
->
-> **Source:** [[D&D 5.5E - Monster Manual.pdf|Monster Manual]]
-
-## Player's Handbook
-
-> [!statblock]
-> ### Sphinx of Wonder
->
-> *Tiny Celestial, Lawful Good*
->
-> ![[mm-p293-sphinx-of-wonder.png|320]]
->
-> **AC:** 13  
-> **Initiative:** +3 (13)  
-> **HP:** 24 (7d4 + 7)  
-> **Speed:** 20 ft., Fly 40 ft.  
->
-> | | | MOD | SAVE | | | MOD | SAVE | | | MOD | SAVE |
-> |:--|--:|--:|--:|:--|--:|--:|--:|:--|--:|--:|--:|
-> | **Str** | 6 | -2 | -2 | **Dex** | 17 | +3 | +3 | **Con** | 13 | +1 | +1 |
-> | **Int** | 15 | +2 | +2 | **Wis** | 12 | +1 | +1 | **Cha** | 11 | +0 | +0 |
->
-> **Skills:** Arcana +4, Religion +4, Stealth +5  
-> **Resistances:** Necrotic, Psychic, Radiant  
-> **Senses:** [[Compendium/Rules/Senses/Darkvision|Darkvision]] 60 ft.; [[Passive Perception|Passive Perception]] 11  
-> **Languages:** Celestial, Common  
-> **CR:** 1 (XP 200; PB +2)  
->
-> #### Traits
->
-> ***Magic Resistance.*** The sphinx has [[Advantage|Advantage]] on saving throws against spells and other magical effects.
->
-> #### Actions
->
-> ***Rend.*** *Melee [[Attack|Attack]] Roll:* +5, reach 5 ft. *Hit:* 5 (1d4 + 3) Slashing damage plus 7 (2d6) Radiant damage.
->
-> #### Reactions
->
-> ***Burst of Ingenuity (2/Day).*** *Trigger:* The sphinx or another creature within 30 feet makes an ability check or a saving throw. *Response:* The sphinx adds 2 to the roll.
->
-> [[Appendix B - Creature Stat Blocks|Appendix B — Creature Stat Blocks]] · [[Sphinx of Wonder#Monster Manual|Monster Manual version]]
->
-> **Source:** [[D&D 5.5E - Player's Handbook.pdf#page=360|Player's Handbook]]
+<!-- dnd-compendium:begin creatures-sphinx-of-wonder/srd-5.2.1 -->
 
 ## SRD 5.2.1
 
-> [!statblock]
-> ### Sphinx of Wonder
+> [!player-character]
+> ```dnd-compendium-entry
+> creatures-sphinx-of-wonder
+> ```
 >
-> *Tiny Celestial, Lawful Good*
->
-> ![[mm-p293-sphinx-of-wonder.png|320]]
->
-> **AC:** 13  
-> **Initiative:** +3 (13)  
-> **HP:** 24 (7d4 + 7)  
-> **Speed:** 20 ft., [[Flying|Fly]] 40 ft.  
->
-> | | | MOD | SAVE | | | MOD | SAVE | | | MOD | SAVE |
-> |:--|--:|--:|--:|:--|--:|--:|--:|:--|--:|--:|--:|
-> | **Str** | 6 | -2 | -2 | **Dex** | 17 | +3 | +3 | **Con** | 13 | +1 | +1 |
-> | **Int** | 15 | +2 | +2 | **Wis** | 12 | +1 | +1 | **Cha** | 11 | +0 | +0 |
->
-> **Skills:** [[Arcana|Arcana]] +4, [[Religion|Religion]] +4, [[Stealth|Stealth]] +5  
-> **Resistances:** Necrotic, Psychic, Radiant  
-> **Senses:** [[Compendium/Rules/Senses/Darkvision|Darkvision]] 60 ft.; [[Passive Perception|Passive Perception]] 11  
-> **Languages:** Celestial, Common  
-> **CR:** 1 (XP 200; PB +2)  
->
-> #### Traits
->
-> ***Magic Resistance.*** The sphinx has Advantage on saving throws against spells and other magical effects.
->
-> #### Actions
->
-> ***Rend.*** *Melee Attack Roll:* +5, reach 5 ft. *Hit:* 5 (1d4 + 3) Slashing damage plus 7 (2d6) Radiant damage.
->
-> #### Reactions
->
-> ***Burst of Ingenuity (2/Day).*** *Trigger:* The sphinx or another creature within 30 feet makes an ability check or a saving throw. *Response:* The sphinx adds 2 to the roll.
->
-> **Source:** [[SRD_CC_v5.2.1.pdf#page=327|SRD 5.2.1, p. 327]]
+> > [!player-reference]- Imported source reference
+> > ### Sphinx Of Wonder
+> >
+> > *Creatures · SRD 5.2.1*
+> >
+> > Tiny Celestial, Lawful Good
+> >
+> > **AC:** 13
+> >
+> > **Initiative:** +3 (13)
+> >
+> > **HP:** 24 (7d4 + 7)
+> >
+> > **Speed:** 20 ft., Fly 40 ft.
+> >
+> > | Ability | Score | Modifier | Save |
+> > | --- | --- | --- | --- |
+> > | STR | 6 | −2 | −2 |
+> > | DEX | 17 | +3 | +3 |
+> > | CON | 13 | +1 | +1 |
+> > | INT | 15 | +2 | +2 |
+> > | WIS | 12 | +1 | +1 |
+> > | CHA | 11 | +0 | +0 |
+> >
+> > **Skills:** Arcana +4, Religion +4, Stealth +5
+> >
+> > **Resistances:** Necrotic, Psychic, Radiant
+> >
+> > **Senses:** Darkvision 60 ft.; Passive Perception 11
+> >
+> > **Languages:** Celestial, Common
+> >
+> > **CR:** 1 (XP 200; PB +2)
+> >
+> > #### Traits
+> >
+> > #### Magic Resistance
+> >
+> > The sphinx has Advantage on saving throws against spells and other magical effects.
+> >
+> > #### Actions
+> >
+> > #### Rend
+> >
+> > Melee Attack Roll: +5, reach 5 ft. Hit: 5 (1d4 + 3) Slashing damage plus 7 (2d6) Radiant damage.
+> >
+> > #### Reactions
+> >
+> > #### Burst of Ingenuity (2/Day)
+> >
+> > Trigger: The sphinx or another creature within 30 feet makes an ability check or a saving throw. Response: The sphinx adds 2 to the roll.
+> >
+> > > [!player-reference]- Source reference
+> > > [System Reference Document 5.2.1, p. 327](https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf#page=327)
+> > >
+> > > This work includes material from the System Reference Document 5.2.1 ("SRD 5.2.1") by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.
 
-## Source References
-
-- [[Appendix B - Creature Stat Blocks|Player's Handbook — Appendix B - Creature Stat Blocks]]
+<!-- dnd-compendium:end creatures-sphinx-of-wonder/srd-5.2.1 -->

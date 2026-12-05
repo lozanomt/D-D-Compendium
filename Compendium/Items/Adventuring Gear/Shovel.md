@@ -1,42 +1,33 @@
 ---
-tags:
-  - equipment
-cssclasses:
-  - "dnd-book"
-  - "dnd-phb"
-entity_id: 148f5dbd-1f2d-5112-8ff0-4c8c6e9e9639
-entity_type: item
-source_ids: ["phb-2024", "srd-5.2.1"]
-srd_5_2_1_pages: [99]
-source_versions: ["Player's Handbook", "SRD 5.2.1"]
+compendium-id: adventuring-gear-shovel
+kind: "Adventuring Gear"
 ---
 
 # Shovel
 
-## Player's Handbook
-
-> [!info]
-> ### Shovel [[Shovel|(2 GP)]]
->
-> ![[Placeholder.png|320]]
->
-> Working for 1 hour, you can use a Shovel to dig a hole that is 5 feet on each side in soil or similar material.
->
-> **Weight:** 5 lb.  
->
-> **Source:** [[D&D 5.5E - Player's Handbook.pdf|Player's Handbook]]
+<!-- dnd-compendium:begin adventuring-gear-shovel/srd-5.2.1 -->
 
 ## SRD 5.2.1
 
-> [!info]
-> ### Shovel
+> [!player-character]
+> ```dnd-compendium-entry
+> adventuring-gear-shovel
+> ```
 >
-> ![[Placeholder.png|320]]
->
-> Working for 1 hour, you can use a Shovel to dig a hole that is 5 feet on each side in soil or similar material.
->
-> **Source:** [[SRD_CC_v5.2.1.pdf#page=99|SRD 5.2.1, p. 99]]
+> > [!player-reference]- Imported source reference
+> > ### Shovel
+> >
+> > *Adventuring Gear · SRD 5.2.1*
+> >
+> > **Weight:** 5 lb.
+> >
+> > **Cost:** 2 GP
+> >
+> > Working for 1 hour, you can use a Shovel to dig a hole that is 5 feet on each side in soil or similar material.
+> >
+> > > [!player-reference]- Source reference
+> > > [System Reference Document 5.2.1, p. 99](https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf#page=99) · [Equipment table, p. 95](https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf#page=95)
+> > >
+> > > This work includes material from the System Reference Document 5.2.1 ("SRD 5.2.1") by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.
 
-## Source References
-
-- [[Chapter 6 - Equipment|Player's Handbook — Chapter 6 - Equipment]]
+<!-- dnd-compendium:end adventuring-gear-shovel/srd-5.2.1 -->

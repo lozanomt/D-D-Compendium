@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "activeProfile": "official",
+  "profiles": {
+    "official": {
+      "displayMode": "all-enabled",
+      "sources": [
+        {
+          "enabled": true,
+          "sourceId": "phb-2024",
+          "priority": 1
+        },
+        {
+          "enabled": true,
+          "sourceId": "mm-2025",
+          "priority": 2
+        },
+        {
+          "enabled": true,
+          "sourceId": "srd-5.2.1",
+          "priority": 3
+        },
+        {
+          "enabled": true,
+          "sourceId": "dmg-2024",
+          "priority": 4
+        }
+      ]
+    },
+    "monster-manual-primary": {
+      "displayMode": "primary-only",
+      "sources": [
+        {
+          "sourceId": "mm-2025",
+          "enabled": true,
+          "priority": 1
+        },
+        {
+          "sourceId": "srd-5.2.1",
+          "enabled": true,
+          "priority": 2
+        },
+        {
+          "sourceId": "phb-2024",
+          "enabled": true,
+          "priority": 3
+        },
+        {
+          "sourceId": "dmg-2024",
+          "enabled": true,
+          "priority": 4
+        }
+      ]
+    }
+  }
+}

@@ -1,112 +1,60 @@
 ---
-tags:
-  - creature
-cssclasses:
-  - "dnd-book"
-  - "dnd-mm"
-entity_id: 7c61258e-8488-5f97-bdba-f772344db6aa
-entity_type: creature
-source_ids: ["mm-2025", "phb-2024", "srd-5.2.1"]
-source_versions: ["Monster Manual", "Player's Handbook", "SRD 5.2.1"]
-srd_5_2_1_pages: [351]
+compendium-id: creatures-giant-goat
+kind: "Creatures"
 ---
 
 # Giant Goat
 
-One creature entry with separately labeled source versions. Each book’s chapter links to its own version.
-
-## Monster Manual
-
-> [!statblock]
-> ### Giant Goat
->
-> *Large Beast, Unaligned*
->
-> ![[mm-p359-giant-goat.png|320]]
->
-> **AC:** 11  
-> **Initiative:** +1 (11)  
-> **HP:** 19 (3d10 + 3)  
-> **Speed:** 40 ft., [[Climbing|Climb]] 30 ft.  
->
-> | | | MOD | SAVE | | | MOD | SAVE | | | MOD | SAVE |
-> |:--|--:|--:|--:|:--|--:|--:|--:|:--|--:|--:|--:|
-> | **Str** | 17 | +3 | +5 | **Dex** | 13 | +1 | +1 | **Con** | 12 | +1 | +1 |
-> | **Int** | 3 | -4 | -4 | **Wis** | 12 | +1 | +1 | **Cha** | 6 | -2 | -2 |
->
-> **Skills:** [[Perception|Perception]] +3  
-> **Senses:** [[Compendium/Rules/Senses/Darkvision|Darkvision]] 60 ft.; [[Passive Perception|Passive Perception]] 13  
-> **Languages:** None  
-> **CR:** 1/2 (XP 100; PB +2)  
->
-> #### Actions
->
-> ***Ram.*** *Melee Attack Roll:* +5, reach 5 ft. *Hit:* 6 (1d6 + 3) Bludgeoning damage. If the target is a Large or smaller creature and the goat moved 20+ feet straight toward it immediately before the hit, the target takes an extra 5 (2d4) Bludgeoning damage and has the [[Prone|Prone]] condition.
->
-> **Source:** [[D&D 5.5E - Monster Manual.pdf|Monster Manual]]
-
-## Player's Handbook
-
-> [!statblock]
-> ### Giant Goat
->
-> *Large Beast, Unaligned*
->
-> ![[mm-p359-giant-goat.png|320]]
->
-> **AC:** 11  
-> **Initiative:** +1 (11)  
-> **HP:** 19 (3d10 + 3)  
-> **Speed:** 40 ft., Climb 30 ft.  
->
-> | | | MOD | SAVE | | | MOD | SAVE | | | MOD | SAVE |
-> |:--|--:|--:|--:|:--|--:|--:|--:|:--|--:|--:|--:|
-> | **Str** | 17 | +3 | +5 | **Dex** | 13 | +1 | +1 | **Con** | 12 | +1 | +1 |
-> | **Int** | 3 | -4 | -4 | **Wis** | 12 | +1 | +1 | **Cha** | 6 | -2 | -2 |
->
-> **Skills:** Perception +3  
-> **Senses:** [[Compendium/Rules/Senses/Darkvision|Darkvision]] 60 ft.; [[Passive Perception|Passive Perception]] 13  
-> **Languages:** None  
-> **CR:** 1/2 (XP 100; PB +2)  
->
-> #### Actions
->
-> ***Ram.*** *Melee [[Attack|Attack]] Roll:* +5, reach 5 ft. *Hit:* 6 (1d6 + 3) Bludgeoning damage. If the goat moved at least 20 feet straight toward the target immediately before the hit, the target takes an extra 5 (2d4) Bludgeoning damage and, if it is Huge or smaller, has the [[Prone|Prone]] condition.
->
-> [[Appendix B - Creature Stat Blocks|Appendix B — Creature Stat Blocks]] · [[Giant Goat#Monster Manual|Monster Manual version]]
->
-> **Source:** [[D&D 5.5E - Player's Handbook.pdf#page=353|Player's Handbook]]
+<!-- dnd-compendium:begin creatures-giant-goat/srd-5.2.1 -->
 
 ## SRD 5.2.1
 
-> [!statblock]
-> ### Giant Goat
+> [!player-character]
+> ```dnd-compendium-entry
+> creatures-giant-goat
+> ```
 >
-> *Large Beast, Unaligned*
->
-> ![[mm-p359-giant-goat.png|320]]
->
-> **AC:** 11  
-> **Initiative:** +1 (11)  
-> **HP:** 19 (3d10 + 3)  
-> **Speed:** 40 ft., [[Climbing|Climb]] 30 ft.  
->
-> | | | MOD | SAVE | | | MOD | SAVE | | | MOD | SAVE |
-> |:--|--:|--:|--:|:--|--:|--:|--:|:--|--:|--:|--:|
-> | **Str** | 17 | +3 | +5 | **Dex** | 13 | +1 | +1 | **Con** | 12 | +1 | +1 |
-> | **Int** | 3 | -4 | -4 | **Wis** | 12 | +1 | +1 | **Cha** | 6 | -2 | -2 |
->
-> **Skills:** [[Perception|Perception]] +3  
-> **Senses:** [[Compendium/Rules/Senses/Darkvision|Darkvision]] 60 ft.; [[Passive Perception|Passive Perception]] 13  
-> **Languages:** None  
-> **CR:** 1/2 (XP 100; PB +2)  
->
-> #### Actions
->
-> ***Ram.*** *Melee Attack Roll:* +5, reach 5 ft. *Hit:* 6 (1d6 + 3) Bludgeoning damage. If the target is a Large or smaller creature and the goat moved 20+ feet straight toward it immediately before the hit, the target takes an extra 5 (2d4) Bludgeoning damage and has the [[Prone|Prone]] condition.
->
-> **Source:** [[SRD_CC_v5.2.1.pdf#page=351|SRD 5.2.1, p. 351]]
+> > [!player-reference]- Imported source reference
+> > ### Giant Goat
+> >
+> > *Creatures · SRD 5.2.1*
+> >
+> > Large Beast, Unaligned
+> >
+> > **AC:** 11
+> >
+> > **Initiative:** +1 (11)
+> >
+> > **HP:** 19 (3d10 + 3)
+> >
+> > **Speed:** 40 ft., Climb 30 ft.
+> >
+> > | Ability | Score | Modifier | Save |
+> > | --- | --- | --- | --- |
+> > | STR | 17 | +3 | +5 |
+> > | DEX | 13 | +1 | +1 |
+> > | CON | 12 | +1 | +1 |
+> > | INT | 3 | −4 | −4 |
+> > | WIS | 12 | +1 | +1 |
+> > | CHA | 6 | −2 | −2 |
+> >
+> > **Skills:** Perception +3
+> >
+> > **Senses:** Darkvision 60 ft.; Passive Perception 13
+> >
+> > **Languages:** None
+> >
+> > **CR:** 1/2 (XP 100; PB +2)
+> >
+> > #### Actions
+> >
+> > #### Ram
+> >
+> > Melee Attack Roll: +5, reach 5 ft. Hit: 6 (1d6 + 3) Bludgeoning damage. If the target is a Large or smaller creature and the goat moved 20+ feet straight toward it immediately before the hit, the target takes an extra 5 (2d4) Bludgeoning damage and has the Prone condition.
+> >
+> > > [!player-reference]- Source reference
+> > > [System Reference Document 5.2.1, p. 351](https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf#page=351)
+> > >
+> > > This work includes material from the System Reference Document 5.2.1 ("SRD 5.2.1") by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.
 
-## Source References
-
-- [[Appendix B - Creature Stat Blocks|Player's Handbook — Appendix B - Creature Stat Blocks]]
+<!-- dnd-compendium:end creatures-giant-goat/srd-5.2.1 -->

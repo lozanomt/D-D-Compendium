@@ -1,43 +1,33 @@
 ---
-tags:
-  - equipment
-cssclasses:
-  - "dnd-book"
-  - "dnd-phb"
-entity_id: 20452ae7-af82-575e-8b4b-e4df597d00d4
-entity_type: item
-source_ids: ["phb-2024", "srd-5.2.1"]
-srd_5_2_1_pages: [94]
-source_versions: ["Player's Handbook", "SRD 5.2.1"]
+compendium-id: tools-navigator-s-tools
+kind: "Tools"
 ---
 
 # Navigator's Tools
 
-## Player's Handbook
-
-> [!info]
-> ### Navigator's Tools [[Navigator's Tools|(25 GP)]]
->
-> ![[Placeholder.png|320]]
->
-> **Ability:** Wisdom **Weight:** 2 lb.
-> [[Utilize|Utilize]]: Plot a course (DC 10), or determine position by stargazing (DC 15)
->
-> **Source:** [[D&D 5.5E - Player's Handbook.pdf|Player's Handbook]]
+<!-- dnd-compendium:begin tools-navigator-s-tools/srd-5.2.1 -->
 
 ## SRD 5.2.1
 
-> [!info]
-> ### Navigator's Tools
+> [!player-character]
+> ```dnd-compendium-entry
+> tools-navigator-s-tools
+> ```
 >
-> ![[Placeholder.png|320]]
->
-> Ability: Wisdom  Weight: 2 lb.
->
-> [[Utilize|Utilize]]: Plot a course (DC 10), or determine position by stargazing (DC 15)
->
-> **Source:** [[SRD_CC_v5.2.1.pdf#page=94|SRD 5.2.1, p. 94]]
+> > [!player-reference]- Imported source reference
+> > ### Navigator's Tools
+> >
+> > *Tools · SRD 5.2.1*
+> >
+> > **Cost:** 25 GP
+> >
+> > **Ability:** Wisdom Weight: 2 lb.
+> >
+> > **Utilize:** Plot a course (DC 10), or determine position by stargazing (DC 15)
+> >
+> > > [!player-reference]- Source reference
+> > > [System Reference Document 5.2.1, p. 94](https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf#page=94)
+> > >
+> > > This work includes material from the System Reference Document 5.2.1 ("SRD 5.2.1") by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.
 
-## Source References
-
-- [[Chapter 6 - Equipment|Player's Handbook — Chapter 6 - Equipment]]
+<!-- dnd-compendium:end tools-navigator-s-tools/srd-5.2.1 -->

@@ -8,6 +8,7 @@ const CharacterAPI = CoreModule.customCore;
 const Rules = require("./lib/character-rules.js");
 const CharacterSheet = require("./lib/character-sheet.js");
 const Descriptions = require("./lib/description-renderer.js");
+const Compendium = require("./lib/compendium.js");
 const RUNTIME_KEY = "__customRuntime";
 
 function formatPlayerNote(text) {
@@ -131,15 +132,25 @@ class CustomDnDBeyondImporter extends ImporterCore {
     }
   }
 
+  addSettingTab(tab) {
+    const definitions = tab.getSettingDefinitions.bind(tab);
+    tab.getSettingDefinitions = () => [
+      Compendium.importSetting(this),
+      ...definitions()
+    ];
+    return super.addSettingTab(tab);
+  }
+
   async onload() {
     await super.onload();
 
     // Native Markdown stat blocks share the player sheet's ability reflow.
     this.registerMarkdownPostProcessor((el, context) => {
+      Compendium.styleCards(el);
       const contents = [...el.querySelectorAll(".callout[data-callout='statblock'] > .callout-content")];
       if (el.matches?.(".callout[data-callout='statblock'] > .callout-content")) contents.unshift(el);
       for (const content of contents) this.layoutCoreStats(content);
-      for (const table of el.querySelectorAll(".callout[data-callout='statblock'] table")) {
+      for (const table of el.querySelectorAll(".callout:is([data-callout='statblock'],[data-callout='compendium-card']) table")) {
         if (table.dataset.responsiveAbilities) continue;
         const rows = [...table.tBodies].flatMap(body => [...body.rows]);
         const abilities = new Map();
@@ -154,6 +165,7 @@ class CustomDnDBeyondImporter extends ImporterCore {
         }
         const order = ['STR','DEX','CON','INT','WIS','CHA'];
         if (abilities.size !== 6 || !order.every(name => abilities.has(name))) continue;
+        if (table.closest(".callout[data-callout='compendium-card']")) table.classList.add("dndcustom-mm-abilities");
         const root = table.closest('.callout-content');
         if (!root) continue;
         table.dataset.responsiveAbilities = 'true';
@@ -168,6 +180,9 @@ class CustomDnDBeyondImporter extends ImporterCore {
       }
     });
 
+    this.registerMarkdownCodeBlockProcessor("dnd-compendium-entry", (source, el, context) =>
+      Compendium.renderEntry(this,source,el,context)
+    );
     this.registerMarkdownCodeBlockProcessor("dnd-player-character", (source, el, context) =>
       this.renderPlayerStatblock(source, el, context)
     );

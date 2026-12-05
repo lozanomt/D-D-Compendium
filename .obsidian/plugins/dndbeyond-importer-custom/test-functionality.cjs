@@ -50,7 +50,19 @@ function app(originalEnabled=false){return {plugins:{enabledPlugins:new Set(orig
 async function start(active=false){const p=new Custom();p.processors=new Map();p.app=app(active);await p.onload();return p;}
 (async()=>{
  const p=await start();
- assert.deepEqual([...p.processors.keys()].sort(),['dnd-custom-hp-tracker','dnd-custom-sheet-launcher','dnd-hp-tracker','dnd-player-character','dnd-sheet-launcher']);
+ assert.deepEqual([...p.processors.keys()].sort(),['dnd-compendium-entry','dnd-custom-hp-tracker','dnd-custom-sheet-launcher','dnd-hp-tracker','dnd-player-character','dnd-sheet-launcher']);
+ obsidian.MarkdownRenderer={render:async(app,markdown,el)=>el.createEl('p',{text:markdown})};
+ for(const [id,title,section] of [['species-dragonborn','Dragonborn','Species'],['spell-animate-objects','Animate Objects','Spell effect'],['spell-acid-arrow','Acid Arrow','Spell effect'],['adventuring-gear-bedroll','Bedroll','Item details'],['creatures-aboleth','Aboleth','Stat block']]){
+   const root=new Element();
+   Element.prototype.querySelectorAll=()=>[];
+   await p.processors.get('dnd-compendium-entry')(id,root,{sourcePath:'sample.md',addChild(){}});
+   const card=root.children[0];
+   if(id==='species-dragonborn')assert(card.walk().some(el=>el.textContent.includes('#### Breath Weapon\n\nWhen you take')));
+   if(id==='spell-animate-objects')assert(card.walk().some(el=>el.textContent.includes('#### Using a Higher-Level Spell Slot') && el.textContent.includes('### Animated Object')));
+   assert(root.walk().some(el=>el.textContent===title && el.classes.has('dndcustom-cs-char-name')));
+   assert(root.walk().some(el=>el.textContent===section && el.classes.has('dndcustom-cs-section-hdr')));
+ }
+ delete Element.prototype.querySelectorAll;
  assert.equal(p.charCache.size,0);
  const hpEl=new Element();p.processors.get('dnd-hp-tracker')('charId:123\nmaxHp:31\ncurrentHp:31\ntempHp:0',hpEl,{});
  const amount=hpEl.walk().find(e=>e.classes.has('dndcustom-hp-amt-input'));amount.value='5';

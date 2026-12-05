@@ -1,54 +1,33 @@
 ---
-tags:
-  - equipment
-cssclasses:
-  - "dnd-book"
-  - "dnd-phb"
-entity_id: f01cdfdb-1b08-5076-a82d-44f2ee85d686
-entity_type: item
-source_ids: ["phb-2024", "srd-5.2.1"]
-srd_5_2_1_pages: [92]
-source_versions: ["Player's Handbook", "SRD 5.2.1"]
+compendium-id: armor-shield
+kind: "Armor"
 ---
 
 # Shield
 
-## Player's Handbook
-
-> [!info]
-> ### Shield [[Compendium/Items/Armor/Shield|(10 GP)]]
-> *Shield ([[Utilize|Utilize]] Action to Don or Doff)*
->
-> ![[phb-p221-shield.png|320]]
->
-> **Stealth:** -  
-> **Weight:** 6 lb.  
-> **Armor Class:** (AC):** +2  
-> **Strength:** -  
->
-> **Source:** [[D&D 5.5E - Player's Handbook.pdf|Player's Handbook]]
+<!-- dnd-compendium:begin armor-shield/srd-5.2.1 -->
 
 ## SRD 5.2.1
 
-> [!info]
-> ### Shield
+> [!player-character]
+> ```dnd-compendium-entry
+> armor-shield
+> ```
 >
-> *[[Compendium/Spells/Level 1/Shield|Shield]] ([[Utilize|Utilize]] [[Action|Action]] to Don or Doff)*
->
-> ![[phb-p221-shield.png|320]]
->
-> **Armor Class:** +2  
->
-> **Strength:** —  
->
-> **Stealth:** —  
->
-> **Weight:** 6 lb.  
->
-> **Cost:** 10 GP  
->
-> **Source:** [[SRD_CC_v5.2.1.pdf#page=92|SRD 5.2.1, p. 92]]
+> > [!player-reference]- Imported source reference
+> > ### Shield
+> >
+> > *Armor · SRD 5.2.1*
+> >
+> > *Shield (Utilize Action to Don or Doff)*
+> >
+> > | Armor | Armor Class | Strength | Stealth | Weight | Cost |
+> > | --- | --- | --- | --- | --- | --- |
+> > | Shield | +2 | — | — | 6 lb. | 10 GP |
+> >
+> > > [!player-reference]- Source reference
+> > > [System Reference Document 5.2.1, p. 92](https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf#page=92)
+> > >
+> > > This work includes material from the System Reference Document 5.2.1 ("SRD 5.2.1") by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.
 
-## Source References
-
-- [[Chapter 6 - Equipment|Player's Handbook — Chapter 6 - Equipment]]
+<!-- dnd-compendium:end armor-shield/srd-5.2.1 -->

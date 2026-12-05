@@ -1,82 +1,66 @@
 ---
-tags:
-  - creature
-cssclasses:
-  - "dnd-book"
-  - "dnd-mm"
-entity_id: 1378b6bd-0151-523f-97dd-3b6513079465
-entity_type: creature
-source_ids: ["mm-2025", "srd-5.2.1"]
-srd_5_2_1_pages: [356]
-source_versions: ["Monster Manual", "SRD 5.2.1"]
+compendium-id: creatures-hyena
+kind: "Creatures"
 ---
 
 # Hyena
 
-## Monster Manual
-
-> [!statblock]
-> ### Hyena
->
-> *Medium Beast, Unaligned*
->
-> ![[Placeholder.png|320]]
->
-> **AC:** 11  
-> **Initiative:** +1 (11)  
-> **HP:** 5 (1d8 + 1)  
-> **Speed:** 50 ft.  
->
-> | | | MOD | SAVE | | | MOD | SAVE | | | MOD | SAVE |
-> |:--|--:|--:|--:|:--|--:|--:|--:|:--|--:|--:|--:|
-> | **Str** | 11 | +0 | +0 | **Dex** | 13 | +1 | +1 | **Con** | 12 | +1 | +1 |
-> | **Int** | 2 | -4 | -4 | **Wis** | 12 | +1 | +1 | **Cha** | 5 | -3 | -3 |
->
-> **Skills:** [[Perception|Perception]] +3  
-> **Senses:** [[Compendium/Rules/Senses/Darkvision|Darkvision]] 60 ft.; [[Passive Perception|Passive Perception]] 13  
-> **Languages:** None  
-> **CR:** 0 (XP 10; PB +2)  
->
-> #### Traits
->
-> ***Pack Tactics.*** The hyena has Advantage on an attack roll against a creature if at least one of the hyena's allies is within 5 feet of the creature and the ally doesn't have the [[Incapacitated|Incapacitated]] condition.
->
-> #### Actions
->
-> ***Bite.*** *Melee Attack Roll:* +2, reach 5 ft. *Hit:* 3 (1d6) Piercing damage.
->
-> **Source:** [[D&D 5.5E - Monster Manual.pdf|Monster Manual]]
+<!-- dnd-compendium:begin creatures-hyena/srd-5.2.1 -->
 
 ## SRD 5.2.1
 
-> [!statblock]
-> ### Hyena
+> [!player-character]
+> ```dnd-compendium-entry
+> creatures-hyena
+> ```
 >
-> *Medium Beast, Unaligned*
->
-> ![[Placeholder.png|320]]
->
-> **AC:** 11  
-> **Initiative:** +1 (11)  
-> **HP:** 5 (1d8 + 1)  
-> **Speed:** 50 ft.  
->
-> | | | MOD | SAVE | | | MOD | SAVE | | | MOD | SAVE |
-> |:--|--:|--:|--:|:--|--:|--:|--:|:--|--:|--:|--:|
-> | **Str** | 11 | +0 | +0 | **Dex** | 13 | +1 | +1 | **Con** | 12 | +1 | +1 |
-> | **Int** | 2 | -4 | -4 | **Wis** | 12 | +1 | +1 | **Cha** | 5 | -3 | -3 |
->
-> **Skills:** [[Perception|Perception]] +3  
-> **Senses:** [[Compendium/Rules/Senses/Darkvision|Darkvision]] 60 ft.; [[Passive Perception|Passive Perception]] 13  
-> **Languages:** None  
-> **CR:** 0 (XP 10; PB +2)  
->
-> #### Traits
->
-> ***Pack Tactics.*** The hyena has Advantage on an attack roll against a creature if at least one of the hyena's allies is within 5 feet of the creature and the ally doesn't have the [[Incapacitated|Incapacitated]] condition.
->
-> #### Actions
->
-> ***Bite.*** *Melee Attack Roll:* +2, reach 5 ft. *Hit:* 3 (1d6) Piercing damage.
->
-> **Source:** [[SRD_CC_v5.2.1.pdf#page=356|SRD 5.2.1, p. 356]]
+> > [!player-reference]- Imported source reference
+> > ### Hyena
+> >
+> > *Creatures · SRD 5.2.1*
+> >
+> > Medium Beast, Unaligned
+> >
+> > **AC:** 11
+> >
+> > **Initiative:** +1 (11)
+> >
+> > **HP:** 5 (1d8 + 1)
+> >
+> > **Speed:** 50 ft.
+> >
+> > | Ability | Score | Modifier | Save |
+> > | --- | --- | --- | --- |
+> > | STR | 11 | +0 | +0 |
+> > | DEX | 13 | +1 | +1 |
+> > | CON | 12 | +1 | +1 |
+> > | INT | 2 | −4 | −4 |
+> > | WIS | 12 | +1 | +1 |
+> > | CHA | 5 | −3 | −3 |
+> >
+> > **Skills:** Perception +3
+> >
+> > **Senses:** Darkvision 60 ft.; Passive Perception 13
+> >
+> > **Languages:** None
+> >
+> > **CR:** 0 (XP 10; PB +2)
+> >
+> > #### Traits
+> >
+> > #### Pack Tactics
+> >
+> > The hyena has Advantage on an attack roll against a creature if at least one of the hyena’s allies is within 5 feet of the creature and the ally doesn’t have the Incapacitated condition.
+> >
+> > #### Actions
+> >
+> > #### Bite
+> >
+> > Melee Attack Roll: +2, reach 5 ft. Hit: 3 (1d6) Piercing damage.
+> >
+> > > [!player-reference]- Source reference
+> > > [System Reference Document 5.2.1, p. 356](https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf#page=356)
+> > >
+> > > This work includes material from the System Reference Document 5.2.1 ("SRD 5.2.1") by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.
+
+<!-- dnd-compendium:end creatures-hyena/srd-5.2.1 -->

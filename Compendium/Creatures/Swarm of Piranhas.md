@@ -1,88 +1,72 @@
 ---
-tags:
-  - creature
-cssclasses:
-  - "dnd-book"
-  - "dnd-mm"
-entity_id: c74bb5f6-d33e-5ab9-8e2f-9ff6d0c422e0
-entity_type: creature
-source_ids: ["mm-2025", "srd-5.2.1"]
-srd_5_2_1_pages: [362]
-source_versions: ["Monster Manual", "SRD 5.2.1"]
+compendium-id: creatures-swarm-of-piranhas
+kind: "Creatures"
 ---
 
-# Swarm of Piranhas
+# Swarm Of Piranhas
 
-## Monster Manual
-
-> [!statblock]
-> ### Swarm of Piranhas
->
-> *Medium Swarm of Tiny Beasts, Unaligned*
->
-> ![[Placeholder.png|320]]
->
-> **AC:** 13  
-> **Initiative:** +3 (13)  
-> **HP:** 28 (8d8 - 8)  
-> **Speed:** 5 ft., [[Swimming|Swim]] 40 ft.  
->
-> | | | MOD | SAVE | | | MOD | SAVE | | | MOD | SAVE |
-> |:--|--:|--:|--:|:--|--:|--:|--:|:--|--:|--:|--:|
-> | **Str** | 13 | +1 | +1 | **Dex** | 16 | +3 | +3 | **Con** | 9 | -1 | -1 |
-> | **Int** | 1 | -5 | -5 | **Wis** | 7 | -2 | -2 | **Cha** | 2 | -4 | -4 |
->
-> **Resistances:** Bludgeoning, Piercing, Slashing  
-> **Immunities:** [[Charmed|Charmed]], [[Frightened|Frightened]], [[Grappled|Grappled]], [[Paralyzed|Paralyzed]], [[Petrified|Petrified]], [[Prone|Prone]], [[Restrained|Restrained]], [[Stunned|Stunned]]  
-> **Senses:** [[Compendium/Rules/Senses/Darkvision|Darkvision]] 60 ft.; [[Passive Perception|Passive Perception]] 8  
-> **Languages:** None  
-> **CR:** 1 (XP 200; PB +2)  
->
-> #### Traits
->
-> ***Swarm.*** The swarm can occupy another creature's space and vice versa, and the swarm can move through any opening large enough for a Tiny piranha. The swarm can't regain Hit Points or gain Temporary Hit Points.
->
-> ***Water Breathing.*** The swarm can breathe only underwater.
->
-> #### Actions
->
-> ***Bites.*** *Melee Attack Roll:* +5 (with Advantage if the target doesn't have all its Hit Points), reach 5 ft. *Hit:* 8 (2d4 + 3) Piercing damage, or 5 (1d4 + 3) Piercing damage if the swarm is Bloodied.
->
-> **Source:** [[D&D 5.5E - Monster Manual.pdf|Monster Manual]]
+<!-- dnd-compendium:begin creatures-swarm-of-piranhas/srd-5.2.1 -->
 
 ## SRD 5.2.1
 
-> [!statblock]
-> ### Swarm of Piranhas
+> [!player-character]
+> ```dnd-compendium-entry
+> creatures-swarm-of-piranhas
+> ```
 >
-> *Medium Swarm of Tiny Beasts, Unaligned*
->
-> ![[Placeholder.png|320]]
->
-> **AC:** 13  
-> **Initiative:** +3 (13)  
-> **HP:** 28 (8d8 - 8)  
-> **Speed:** 5 ft., [[Swimming|Swim]] 40 ft.  
->
-> | | | MOD | SAVE | | | MOD | SAVE | | | MOD | SAVE |
-> |:--|--:|--:|--:|:--|--:|--:|--:|:--|--:|--:|--:|
-> | **Str** | 13 | +1 | +1 | **Dex** | 16 | +3 | +3 | **Con** | 9 | -1 | -1 |
-> | **Int** | 1 | -5 | -5 | **Wis** | 7 | -2 | -2 | **Cha** | 2 | -4 | -4 |
->
-> **Resistances:** Bludgeoning, Piercing, Slashing  
-> **Immunities:** [[Charmed|Charmed]], [[Frightened|Frightened]], [[Grappled|Grappled]], [[Paralyzed|Paralyzed]], [[Petrified|Petrified]], [[Prone|Prone]], [[Restrained|Restrained]], [[Stunned|Stunned]]  
-> **Senses:** [[Compendium/Rules/Senses/Darkvision|Darkvision]] 60 ft.; [[Passive Perception|Passive Perception]] 8  
-> **Languages:** None  
-> **CR:** 1 (XP 200; PB +2)  
->
-> #### Traits
->
-> ***Swarm.*** The swarm can occupy another creature's space and vice versa, and the swarm can move through any opening large enough for a Tiny piranha. The swarm can't regain Hit Points or gain Temporary Hit Points.
->
-> ***Water Breathing.*** The swarm can breathe only underwater.
->
-> #### Actions
->
-> ***Bites.*** *Melee Attack Roll:* +5 (with Advantage if the target doesn't have all its Hit Points), reach 5 ft. *Hit:* 8 (2d4 + 3) Piercing damage, or 5 (1d4 + 3) Piercing damage if the swarm is Bloodied.
->
-> **Source:** [[SRD_CC_v5.2.1.pdf#page=362|SRD 5.2.1, p. 362]]
+> > [!player-reference]- Imported source reference
+> > ### Swarm Of Piranhas
+> >
+> > *Creatures · SRD 5.2.1*
+> >
+> > Medium Swarm of Tiny Beasts, Unaligned
+> >
+> > **AC:** 13
+> >
+> > **Initiative:** +3 (13)
+> >
+> > **HP:** 28 (8d8 − 8)
+> >
+> > **Speed:** 5 ft., Swim 40 ft.
+> >
+> > | Ability | Score | Modifier | Save |
+> > | --- | --- | --- | --- |
+> > | STR | 13 | +1 | +1 |
+> > | DEX | 16 | +3 | +3 |
+> > | CON | 9 | −1 | −1 |
+> > | INT | 1 | −5 | −5 |
+> > | WIS | 7 | −2 | −2 |
+> > | CHA | 2 | −4 | −4 |
+> >
+> > **Resistances:** Bludgeoning, Piercing, Slashing
+> >
+> > **Immunities:** Charmed, Frightened, Grappled, Paralyzed, Petrified, Prone, Restrained, Stunned
+> >
+> > **Senses:** Darkvision 60 ft.; Passive Perception 8
+> >
+> > **Languages:** None
+> >
+> > **CR:** 1 (XP 200; PB +2)
+> >
+> > #### Traits
+> >
+> > #### Swarm
+> >
+> > The swarm can occupy another creature’s space and vice versa, and the swarm can move through any opening large enough for a Tiny piranha. The swarm can’t regain Hit Points or gain Temporary Hit Points.
+> >
+> > #### Water Breathing
+> >
+> > The swarm can breathe only underwater.
+> >
+> > #### Actions
+> >
+> > #### Bites
+> >
+> > Melee Attack Roll: +5 (with Advantage if the target doesn’t have all its Hit Points), reach 5 ft. Hit: 8 (2d4 + 3) Piercing damage, or 5 (1d4 + 3) Piercing damage if the swarm is Bloodied.
+> >
+> > > [!player-reference]- Source reference
+> > > [System Reference Document 5.2.1, p. 362](https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf#page=362)
+> > >
+> > > This work includes material from the System Reference Document 5.2.1 ("SRD 5.2.1") by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.
+
+<!-- dnd-compendium:end creatures-swarm-of-piranhas/srd-5.2.1 -->

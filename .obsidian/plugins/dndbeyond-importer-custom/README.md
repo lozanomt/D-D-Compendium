@@ -1,6 +1,14 @@
 # DnD Beyond Importer — Custom
 
-Personal fork of [DnD Beyond Importer 1.1.4](https://github.com/Webcreator3478/D-D-Beyond-Character-Importer---Obsidian-Plugin), with a theme-aware player statblock and local adventuring controls. Current version: **0.6.4**.
+Personal fork of Jktaisa’s [DnD Beyond Importer 1.1.4](https://github.com/Webcreator3478/D-D-Beyond-Character-Importer---Obsidian-Plugin), with a theme-aware player statblock, local adventuring controls, and bulk compendium import. Current version **0.8.1**.
+
+## Import compendium content
+
+Open **Settings → Community plugins → DnD Beyond Importer - Custom → Options** and choose **Import all accessible content**. The button fetches the English SRD PDF from D&D Beyond and verifies its release fingerprint before importing the matching pre-extracted cards. Reading imported cards works offline. The result lists notes created, cards added to existing notes, cards already present, and entries needing review. Reopening the options during an import shows its current progress.
+
+The importer builds each card from the official English SRD 5.2.1 PDF. It uses the player sheet’s callout border, title, subtitle, responsive statistics, section navigation, and folded source reference. Each reference links to the printed rule on D&D Beyond. Tables use selectable text extracted from the cited PDF. Repeat imports upgrade verified prior cards and preserve text outside their managed sections. Modified or unrecognized source sections are flagged for review.
+
+This work includes material from the System Reference Document 5.2.1 ("SRD 5.2.1") by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.
 
 ## Using the sheet
 

@@ -1,42 +1,31 @@
 ---
-tags:
-  - equipment
-cssclasses:
-  - "dnd-book"
-  - "dnd-phb"
-entity_id: 481d73f4-f496-5b80-bd29-eae46517eb8e
-entity_type: item
-source_ids: ["phb-2024", "srd-5.2.1"]
-srd_5_2_1_pages: [98]
-source_versions: ["Player's Handbook", "SRD 5.2.1"]
+compendium-id: adventuring-gear-map
+kind: "Adventuring Gear"
 ---
 
 # Map
 
-## Player's Handbook
-
-> [!info]
-> ### Map [[Map|(1 GP)]]
->
-> ![[Placeholder.png|320]]
->
-> If you consult an accurate Map, you gain a +5 bonus to Wisdom ([[Survival|Survival]]) checks you make to find your way in the place represented on it.
->
-> **Weight:** -  
->
-> **Source:** [[D&D 5.5E - Player's Handbook.pdf|Player's Handbook]]
+<!-- dnd-compendium:begin adventuring-gear-map/srd-5.2.1 -->
 
 ## SRD 5.2.1
 
-> [!info]
-> ### Map
+> [!player-character]
+> ```dnd-compendium-entry
+> adventuring-gear-map
+> ```
 >
-> ![[Placeholder.png|320]]
->
-> If you consult an accurate Map, you gain a +5 bonus to Wisdom (Survival) checks you make to find your way in the place represented on it.
->
-> **Source:** [[SRD_CC_v5.2.1.pdf#page=98|SRD 5.2.1, p. 98]]
+> > [!player-reference]- Imported source reference
+> > ### Map
+> >
+> > *Adventuring Gear · SRD 5.2.1*
+> >
+> > **Cost:** 1 GP
+> >
+> > If you consult an accurate Map, you gain a +5 bonus to Wisdom (Survival) checks you make to find your way in the place represented on it.
+> >
+> > > [!player-reference]- Source reference
+> > > [System Reference Document 5.2.1, p. 98](https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf#page=98)
+> > >
+> > > This work includes material from the System Reference Document 5.2.1 ("SRD 5.2.1") by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.
 
-## Source References
-
-- [[Chapter 6 - Equipment|Player's Handbook — Chapter 6 - Equipment]]
+<!-- dnd-compendium:end adventuring-gear-map/srd-5.2.1 -->

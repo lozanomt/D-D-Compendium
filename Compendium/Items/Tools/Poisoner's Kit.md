@@ -1,44 +1,35 @@
 ---
-tags:
-  - equipment
-cssclasses:
-  - "dnd-book"
-  - "dnd-phb"
-entity_id: 4f19bb41-898d-5808-a9bc-f327ad1b86fd
-entity_type: item
-source_ids: ["phb-2024", "srd-5.2.1"]
-srd_5_2_1_pages: [94]
-source_versions: ["Player's Handbook", "SRD 5.2.1"]
+compendium-id: tools-poisoner-s-kit
+kind: "Tools"
 ---
 
 # Poisoner's Kit
 
-## Player's Handbook
-
-> [!info]
-> ### Poisoner's Kit [[Poisoner's Kit|(50 GP)]]
->
-> ![[Placeholder.png|320]]
->
-> **Ability:** Intelligence **Weight:** 2 lb.
-> [[Utilize|Utilize]]: Detect a poisoned object (DC 10)
-> **Craft/Variants:** [[Basic Poison|Basic Poison]]
->
-> **Source:** [[D&D 5.5E - Player's Handbook.pdf|Player's Handbook]]
+<!-- dnd-compendium:begin tools-poisoner-s-kit/srd-5.2.1 -->
 
 ## SRD 5.2.1
 
-> [!info]
-> ### Poisoner's Kit
+> [!player-character]
+> ```dnd-compendium-entry
+> tools-poisoner-s-kit
+> ```
 >
-> ![[Placeholder.png|320]]
->
-> Ability: Intelligence Weight: 2 lb.
->
-> [[Utilize|Utilize]]: Detect a poisoned object (DC 10) Craft: Basic Poison
->
-> **Source:** [[SRD_CC_v5.2.1.pdf#page=94|SRD 5.2.1, p. 94]]
+> > [!player-reference]- Imported source reference
+> > ### Poisoner's Kit
+> >
+> > *Tools · SRD 5.2.1*
+> >
+> > **Cost:** 50 GP
+> >
+> > **Ability:** Intelligence Weight: 2 lb.
+> >
+> > **Utilize:** Detect a poisoned object (DC 10)
+> >
+> > **Craft:** Basic Poison
+> >
+> > > [!player-reference]- Source reference
+> > > [System Reference Document 5.2.1, p. 94](https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf#page=94)
+> > >
+> > > This work includes material from the System Reference Document 5.2.1 ("SRD 5.2.1") by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.
 
-## Source References
-
-- [[Chapter 6 - Equipment|Player's Handbook — Chapter 6 - Equipment]]
+<!-- dnd-compendium:end tools-poisoner-s-kit/srd-5.2.1 -->

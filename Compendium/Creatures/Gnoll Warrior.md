@@ -1,84 +1,68 @@
 ---
-tags:
-  - creature
-cssclasses:
-  - "dnd-book"
-  - "dnd-mm"
-entity_id: dee317e3-9245-5ebc-a8d1-65aa480dfb6b
-entity_type: creature
-source_ids: ["mm-2025", "srd-5.2.1"]
-srd_5_2_1_pages: [289]
-source_versions: ["Monster Manual", "SRD 5.2.1"]
+compendium-id: creatures-gnoll-warrior
+kind: "Creatures"
 ---
 
 # Gnoll Warrior
 
-## Monster Manual
-
-> [!statblock]
-> ### Gnoll Warrior
->
-> *Medium Fiend, Chaotic Evil*
->
-> ![[mm-p143-gnoll-warrior.png|320]]
->
-> **AC:** 15  
-> **Initiative:** +1 (11)  
-> **HP:** 27 (6d8)  
-> **Speed:** 30 ft.  
->
-> | | | MOD | SAVE | | | MOD | SAVE | | | MOD | SAVE |
-> |:--|--:|--:|--:|:--|--:|--:|--:|:--|--:|--:|--:|
-> | **Str** | 14 | +2 | +2 | **Dex** | 12 | +1 | +1 | **Con** | 11 | +0 | +0 |
-> | **Int** | 6 | -2 | -2 | **Wis** | 10 | +0 | +0 | **Cha** | 7 | -2 | -2 |
->
-> **Senses:** [[Compendium/Rules/Senses/Darkvision|Darkvision]] 60 ft.; [[Passive Perception|Passive Perception]] 10  
-> **Languages:** Gnoll  
-> **CR:** 1/2 (XP 100; PB +2)  
->
-> #### Actions
->
-> ***Rend.*** *Melee Attack Roll:* +4, reach 5 ft. *Hit:* 5 (1d6 + 2) Piercing damage.
->
-> ***Bone Bow.*** *Ranged Attack Roll:* +3, range 150/600 ft. *Hit:* 6 (1d10 + 1) Piercing damage.
->
-> #### Bonus Actions
->
-> ***Rampage (1/Day).*** Immediately after dealing damage to a creature that is already Bloodied, the gnoll moves up to half its Speed, and it makes one Rend attack.
->
-> **Source:** [[D&D 5.5E - Monster Manual.pdf|Monster Manual]]
+<!-- dnd-compendium:begin creatures-gnoll-warrior/srd-5.2.1 -->
 
 ## SRD 5.2.1
 
-> [!statblock]
-> ### Gnoll Warrior
+> [!player-character]
+> ```dnd-compendium-entry
+> creatures-gnoll-warrior
+> ```
 >
-> *Medium Fiend, Chaotic Evil*
->
-> ![[mm-p143-gnoll-warrior.png|320]]
->
-> **AC:** 15  
-> **Initiative:** +1 (11)  
-> **HP:** 27 (6d8)  
-> **Speed:** 30 ft.  
->
-> | | | MOD | SAVE | | | MOD | SAVE | | | MOD | SAVE |
-> |:--|--:|--:|--:|:--|--:|--:|--:|:--|--:|--:|--:|
-> | **Str** | 14 | +2 | +2 | **Dex** | 12 | +1 | +1 | **Con** | 11 | +0 | +0 |
-> | **Int** | 6 | -2 | -2 | **Wis** | 10 | +0 | +0 | **Cha** | 7 | -2 | -2 |
->
-> **Senses:** [[Compendium/Rules/Senses/Darkvision|Darkvision]] 60 ft.; [[Passive Perception|Passive Perception]] 10  
-> **Languages:** Gnoll  
-> **CR:** 1/2 (XP 100; PB +2)  
->
-> #### Actions
->
-> ***Rend.*** *Melee Attack Roll:* +4, reach 5 ft. *Hit:* 5 (1d6 + 2) Piercing damage.
->
-> ***Bone Bow.*** *Ranged Attack Roll:* +3, range 150/600 ft. *Hit:* 6 (1d10 + 1) Piercing damage.
->
-> #### Bonus Actions
->
-> ***Rampage (1/Day).*** Immediately after dealing damage to a creature that is already Bloodied, the gnoll moves up to half its Speed, and it makes one Rend attack.
->
-> **Source:** [[SRD_CC_v5.2.1.pdf#page=289|SRD 5.2.1, p. 289]]
+> > [!player-reference]- Imported source reference
+> > ### Gnoll Warrior
+> >
+> > *Creatures · SRD 5.2.1*
+> >
+> > Medium Fiend, Chaotic Evil
+> >
+> > **AC:** 15
+> >
+> > **Initiative:** +1 (11)
+> >
+> > **HP:** 27 (6d8)
+> >
+> > **Speed:** 30 ft.
+> >
+> > | Ability | Score | Modifier | Save |
+> > | --- | --- | --- | --- |
+> > | STR | 14 | +2 | +2 |
+> > | DEX | 12 | +1 | +1 |
+> > | CON | 11 | +0 | +0 |
+> > | INT | 6 | −2 | −2 |
+> > | WIS | 10 | +0 | +0 |
+> > | CHA | 7 | −2 | −2 |
+> >
+> > **Senses:** Darkvision 60 ft.; Passive Perception 10
+> >
+> > **Languages:** Gnoll
+> >
+> > **CR:** 1/2 (XP 100; PB +2)
+> >
+> > #### Actions
+> >
+> > #### Rend
+> >
+> > Melee Attack Roll: +4, reach 5 ft. Hit: 5 (1d6 + 2) Piercing damage.
+> >
+> > #### Bone Bow
+> >
+> > Ranged Attack Roll: +3, range 150/600 ft. Hit: 6 (1d10 + 1) Piercing damage.
+> >
+> > #### Bonus Actions
+> >
+> > #### Rampage (1/Day)
+> >
+> > Immediately after dealing damage to a creature that is already Bloodied, the gnoll moves up to half its Speed, and it makes one Rend attack.
+> >
+> > > [!player-reference]- Source reference
+> > > [System Reference Document 5.2.1, p. 289](https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf#page=289)
+> > >
+> > > This work includes material from the System Reference Document 5.2.1 ("SRD 5.2.1") by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.
+
+<!-- dnd-compendium:end creatures-gnoll-warrior/srd-5.2.1 -->
