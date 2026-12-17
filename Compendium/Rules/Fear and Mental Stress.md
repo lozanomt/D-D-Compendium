@@ -29,17 +29,11 @@ kind: "Rules"
 > >
 > > #### Sample Fear DCs
 > >
-> > ```text
-> > Example                                       Save DC
-> > When the characters open a sarcophagus, a        10
-> > harmless yet terrifying apparition appears.
-> > A character triggers a magical trap that         15
-> > creates an illusory manifestation of that
-> > character’s worst fears, visible only to that
-> > character.
-> > A portal to the Abyss opens, revealing a         20
-> > nightmarish realm of torment and slaughter.
-> > ```
+> > | Example | Save DC |
+> > | --- | --- |
+> > | When the characters open a sarcophagus, a harmless yet terrifying apparition appears. | 10 |
+> > | A character triggers a magical trap that creates an illusory manifestation of that character’s worst fears, visible only to that character. | 15 |
+> > | A portal to the Abyss opens, revealing a nightmarish realm of torment and slaughter. | 20 |
 > >
 > > Typically, a Frightened creature repeats the saving throw at the end of each of its turns, ending the effect on itself on a success.
 > >
@@ -59,19 +53,11 @@ kind: "Rules"
 > >
 > > #### Sample Mental Stress Effects
 > >
-> > ```text
-> >                                        Save    Psychic
-> > Example                                 DC    Damage
-> > A character ingests a hallucinogenic    10       1d6
-> > substance that distorts the charac-
-> > ter’s perception of reality.
-> > A character touches a fiendish idol     15       3d6
-> > that tears at the character’s mind,
-> > threatening to shatter it.
-> > A magical trap flings a character into  20       9d6
-> > the Far Realm until the end of that
-> > character’s next turn.
-> > ```
+> > | Example | Save DC | Psychic Damage |
+> > | --- | --- | --- |
+> > | A character ingests a hallucinogenic substance that distorts the character’s perception of reality. | 10 | 1d6 |
+> > | A character touches a fiendish idol that tears at the character’s mind, threatening to shatter it. | 15 | 3d6 |
+> > | A magical trap flings a character into the Far Realm until the end of that character’s next turn. | 20 | 9d6 |
 > >
 > > #### Prolonged Effects
 > >

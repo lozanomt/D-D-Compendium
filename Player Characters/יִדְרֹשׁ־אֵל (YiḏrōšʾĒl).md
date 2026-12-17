@@ -14,6 +14,96 @@ aliases:
 > tempHp:0
 > ```
 >
+> > <!-- dndcustom-current-reference:start -->
+> > [!player-reference]- Current character data (authoritative local snapshot)
+> > ## Current character statistics
+> > This managed reference uses the same calculation engine and local tracker state as the interactive card. Older imported references below are historical and may disagree. Conditions and temporary spell effects are not automatically applied by the rules engine.
+> > 
+> > **Character:** יִדְרֹשׁ־אֵל (Yiḏrōš-ʾĒl)
+> > **Classes:** Monk 3 / Cleric 1 · Level 4
+> > 
+> > | HP | AC | Speed | Initiative | Proficiency Bonus |
+> > | --- | --- | --- | --- | --- |
+> > | 31 / 31 | 15 | 40 ft | +3 | +2 |
+> > 
+> > ### Current ability scores and saving throws
+> > | Ability | Score | Modifier | Saving throw |
+> > | --- | --- | --- | --- |
+> > | STR | 8 | -1 | +1 |
+> > | DEX | 17 | +3 | +5 |
+> > | CON | 14 | +2 | +2 |
+> > | INT | 10 | +0 | +0 |
+> > | WIS | 15 | +2 | +2 |
+> > | CHA | 8 | -1 | -1 |
+> > 
+> > ### Current attacks and actions
+> > | Action | Type | Attack bonus | Dice | Modifier | Range |
+> > | --- | --- | --- | --- | --- | --- |
+> > | Unarmed Strike | Action | +5 | 1d4 | +3 | 5 ft. |
+> > | Unarmed Strike | Bonus Action | +5 | 1d4 | +3 | 5 ft. |
+> > | Unarmed Strike (Dex.) | Bonus Action | +5 | 1d4 | +3 | 5 ft. |
+> > | Ki Points | Other | — | — | — | — |
+> > | Flurry of Blows | Bonus Action | +5 | 1d4 | +3 | 5 ft. |
+> > | Patient Defense | Bonus Action | — | — | — | — |
+> > | Step of the Wind | Bonus Action | — | — | — | — |
+> > | Deflect Missiles | Reaction | — | 1d10 | +6 | — |
+> > | Deflect Missiles Attack | Reaction | +5 | 1d4 | +3 | 20 ft. |
+> > | Hand of Healing | Action | — | 1d4 | +2 | — |
+> > | Hand of Harm | Other | — | 1d4 | +2 | 5 ft. |
+> > 
+> > ### Current prepared and granted spells
+> > | Spell | Level | Spell attack | Save DC | Free uses remaining |
+> > | --- | --- | --- | --- | --- |
+> > | Spare the Dying | Cantrip | — | — | — |
+> > | Thaumaturgy | Cantrip | — | — | — |
+> > | Sacred Flame | Cantrip | — | 12 DEX | — |
+> > | Guidance | Cantrip | — | — | — |
+> > | Shield of Faith | 1 | — | — | — |
+> > | Command | 1 | — | 12 WIS | — |
+> > | Guiding Bolt | 1 | +4 | — | — |
+> > | Bless | 1 | — | — | — |
+> > | Cure Wounds | 1 | — | — | — |
+> > | Healing Word | 1 | — | — | 0/1 |
+> > | Augury | 2 | — | — | 1/1 |
+> > 
+> > ### Current spell slots and resources
+> > | Resource | Remaining / maximum |
+> > | --- | --- |
+> > | Level 1 spell slots | 2/2 |
+> > | Ki | 3/3 |
+> > | Monk d8 Hit Dice | 3/3 |
+> > | Cleric d8 Hit Dice | 1/1 |
+> > 
+> > ### Current inventory
+> > | Item | Quantity | Equipped | Attuned |
+> > | --- | --- | --- | --- |
+> > | Eldritch Claw Tattoo | 1 | No | No |
+> > | Quarterstaff | 1 | No | No |
+> > | Dart | 10 | No | No |
+> > | Clothes, Traveler's | 1 | No | No |
+> > | Hunting Trap | 1 | No | No |
+> > | Pouch | 1 | No | No |
+> > | Holy Symbol | 1 | No | No |
+> > 
+> > **Currency:** 0 CP · 0 SP · 0 EP · 20 GP · 0 PP
+> > **Active class features:** Implements of Mercy, Hand of Healing, Hand of Harm, Unarmored Defense, Martial Arts, Ki, Unarmored Movement, Monastic Tradition, Deflect Missiles, Proficiencies, Hit Points, Bonus Proficiency, Disciple of Life, Spellcasting, Divine Domain, Proficiencies, Hit Points
+> > **Tracked conditions:** None
+> > **Exhaustion:** 0
+> > **Concentration:** None
+> > **Heroic Inspiration:** No
+> > **Death saves:** 0 successes / 0 failures
+> > ### Current local notes
+> > | Field | Text |
+> > | --- | --- |
+> > | Session notes |  |
+> > 
+> > ### Current local companions
+> > | Name | Type | HP | Notes |
+> > | --- | --- | --- | --- |
+> > 
+> > <!-- dndcustom-current-reference:end -->
+>
+>
 > > [!player-reference]- Saved import reference (older snapshot)
 > > # יִדְרֹשׁ־אֵל (YiḏrōšʾĒl)
 > > 

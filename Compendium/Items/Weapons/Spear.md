@@ -1,6 +1,9 @@
 ---
 compendium-id: weapons-spear
-kind: "Weapons"
+kind: Weapons
+tags:
+  - damage
+  - combat
 ---
 
 # Spear
@@ -31,3 +34,29 @@ kind: "Weapons"
 > > > This work includes material from the System Reference Document 5.2.1 ("SRD 5.2.1") by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.
 
 <!-- dnd-compendium:end weapons-spear/srd-5.2.1 -->
+
+<!-- dnd-compendium:begin weapons-spear/ddb-equipment-14 -->
+<!-- ddb-sha256 1c70c5fd448706ff6f28d0b1cc923ba1fa7ad260c96ad7f300bb037600416ac7 -->
+## D&D Beyond Basic Rules
+
+> [!player-character]
+> ```dnd-compendium-entry
+> ddb {"name":"Spear","folder":"Items/Weapons","sourceName":"D&D Beyond Basic Rules"}
+> Type: Simple Melee Weapon Cost: 1 GP Weight: 3 lbs
+>
+> Proficiency with a Spear allows you to add your proficiency bonus to the attack roll for any attack you make with it.
+>
+> This weapon has the following mastery property. To use this property, you must have a feature that lets you use it.
+>
+> #### Sap
+>
+> If you hit a creature with this weapon, that creature has Disadvantage on its next attack roll before the start of your next turn.
+>
+> | Name | Cost | Damage | Weight | Properties |
+> | --- | --- | --- | --- | --- |
+> | Spear | 1 GP | 1d6 Piercing | 3 lbs | Thrown (range 20/60), Versatile (1d8), Sap |
+> ```
+>
+> > [!player-reference]- Imported source reference
+> > [Open on D&D Beyond](https://www.dndbeyond.com/equipment/14-spear)
+<!-- dnd-compendium:end weapons-spear/ddb-equipment-14 -->

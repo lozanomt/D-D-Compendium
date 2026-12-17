@@ -105,13 +105,11 @@ kind: "Rules"
 > >
 > > #### Travel Pace
 > >
-> > ```text
-> >               Distance Traveled Per …
-> > Pace          Minute         Hour         Day
-> > Fast          400 feet       4 miles      30 miles
-> > Normal        300 feet       3 miles      24 miles
-> > Slow          200 feet       2 miles      18 miles
-> > ```
+> > | Pace | Minute | Hour | Day |
+> > | --- | --- | --- | --- |
+> > | Fast | 400 feet | 4 miles | 30 miles |
+> > | Normal | 300 feet | 3 miles | 24 miles |
+> > | Slow | 200 feet | 2 miles | 18 miles |
 > >
 > > Each travel pace has a game effect, as defined below.
 > >

@@ -57,31 +57,28 @@ kind: "Classes"
 > >
 > > #### Ranger Features
 > >
-> > ```text
-> >         Proficiency
-> > Level      Bonus      Class Features
-> >   1         +2        Spellcasting, Favored Enemy,
-> >                       Weapon Mastery
-> >   2         +2        Deft Explorer, Fighting Style
-> >   3         +2        Ranger Subclass
-> >   4         +2        Ability Score Improvement
-> >   5         +3        Extra Attack
-> >   6         +3        Roving
-> >   7         +3        Subclass feature
-> >   8         +3        Ability Score Improvement
-> >   9         +4        Expertise
-> >   10        +4        Tireless
-> >   11        +4        Subclass feature
-> >   12        +4        Ability Score Improvement
-> >   13        +5        Relentless Hunter
-> >   14         +5       Nature’s Veil
-> >   15         +5       Subclass feature
-> >   16         +5       Ability Score Improvement
-> >   17        +6        Precise Hunter
-> >   18        +6        Feral Senses
-> >   19         +6       Epic Boon
-> >   20         +6       Foe Slayer
-> > ```
+> > | Level | Proficiency Bonus | Class Features |
+> > | --- | --- | --- |
+> > | 1 | +2 | Spellcasting, Favored Enemy, Weapon Mastery |
+> > | 2 | +2 | Deft Explorer, Fighting Style |
+> > | 3 | +2 | Ranger Subclass |
+> > | 4 | +2 | Ability Score Improvement |
+> > | 5 | +3 | Extra Attack |
+> > | 6 | +3 | Roving |
+> > | 7 | +3 | Subclass feature |
+> > | 8 | +3 | Ability Score Improvement |
+> > | 9 | +4 | Expertise |
+> > | 10 | +4 | Tireless |
+> > | 11 | +4 | Subclass feature |
+> > | 12 | +4 | Ability Score Improvement |
+> > | 13 | +5 | Relentless Hunter |
+> > | 14 | +5 | Nature’s Veil |
+> > | 15 | +5 | Subclass feature |
+> > | 16 | +5 | Ability Score Improvement |
+> > | 17 | +6 | Precise Hunter |
+> > | 18 | +6 | Feral Senses |
+> > | 19 | +6 | Epic Boon |
+> > | 20 | +6 | Foe Slayer |
 > >
 > > Prepared Spells of Level 1+. You prepare the list of level 1+ spells that are available for you to cast with this feature. To start, choose two level 1 Ranger spells. Cure Wounds and Ensnaring Strike are recommended.
 > >
@@ -89,15 +86,10 @@ kind: "Classes"
 > >
 > > If another Ranger feature gives you spells that you always have prepared, those spells don’t count against the number of spells you can prepare with this feature, but those spells otherwise count as Ranger spells for you.
 > >
-> > ```text
-> >                         —Spell Slots per Spell Level—
-> > Favored    Prepared
-> >  Enemy      Spells      1       2      3      4      5
-> >    2           2        2      —      —      —       —
-> > ```
-> >
-> > | 2 | 3 | 2 | — | — | — | — |
+> > | Favored Enemy | Prepared Spells | Slot 1 | Slot 2 | Slot 3 | Slot 4 | Slot 5 |
 > > | --- | --- | --- | --- | --- | --- | --- |
+> > | 2 | 2 | 2 | — | — | — | — |
+> > | 2 | 3 | 2 | — | — | — | — |
 > > | 2 | 4 | 3 | — | — | — | — |
 > > | 2 | 5 | 3 | — | — | — | — |
 > > | 3 | 6 | 4 | 2 | — | — | — |
@@ -209,61 +201,58 @@ kind: "Classes"
 > >
 > > #### Level 1 Ranger Spells
 > >
-> > ```text
-> > Spell                          School          Special
-> > Alarm                          Abjuration         R
-> > Animal Friendship              Enchantment        —
-> > Cure Wounds                    Abjuration         —
-> > Detect Magic                   Divination        C, R
-> > Detect Poison and Disease      Divination        C, R
-> > Ensnaring Strike               Conjuration        C
-> > Entangle                       Conjuration        C
-> > Fog Cloud                      Conjuration        C
-> > Goodberry                      Conjuration        —
-> > Hunter’s Mark                  Divination         C
-> > Jump                           Transmutation      —
-> > Longstrider                    Transmutation      —
-> > Speak with Animals             Divination         R
-> > ```
+> > | Spell | School | Special |
+> > | --- | --- | --- |
+> > | Alarm | Abjuration | R |
+> > | Animal Friendship | Enchantment | — |
+> > | Cure Wounds | Abjuration | — |
+> > | Detect Magic | Divination | C, R |
+> > | Detect Poison and Disease | Divination | C, R |
+> > | Ensnaring Strike | Conjuration | C |
+> > | Entangle | Conjuration | C |
+> > | Fog Cloud | Conjuration | C |
+> > | Goodberry | Conjuration | — |
+> > | Hunter’s Mark | Divination | C |
+> > | Jump | Transmutation | — |
+> > | Longstrider | Transmutation | — |
+> > | Speak with Animals | Divination | R |
 > >
 > > #### Level 2 Ranger Spells
 > >
-> > ```text
-> > Spell                          School          Special
-> > Aid                            Abjuration         —
-> > Animal Messenger               Enchantment        R
-> > Barkskin                       Transmutation      —
-> > Darkvision                     Transmutation      —
-> > Enhance Ability                Transmutation      C
-> > Find Traps                     Divination         —
-> > Gust of Wind                   Evocation          C
-> > Lesser Restoration             Abjuration         —
-> > Locate Animals or Plants       Divination         R
-> > Locate Object                  Divination         C
-> > Magic Weapon                   Transmutation      —
-> > Pass without Trace             Abjuration         C
-> > Protection from Poison         Abjuration         —
-> > Silence                        Illusion          C, R
-> > Spike Growth                   Transmutation      C
-> > ```
+> > | Spell | School | Special |
+> > | --- | --- | --- |
+> > | Aid | Abjuration | — |
+> > | Animal Messenger | Enchantment | R |
+> > | Barkskin | Transmutation | — |
+> > | Darkvision | Transmutation | — |
+> > | Enhance Ability | Transmutation | C |
+> > | Find Traps | Divination | — |
+> > | Gust of Wind | Evocation | C |
+> > | Lesser Restoration | Abjuration | — |
+> > | Locate Animals or Plants | Divination | R |
+> > | Locate Object | Divination | C |
+> > | Magic Weapon | Transmutation | — |
+> > | Pass without Trace | Abjuration | C |
+> > | Protection from Poison | Abjuration | — |
+> > | Silence | Illusion | C, R |
+> > | Spike Growth | Transmutation | C |
 > >
 > > #### Level 3 Ranger Spells
 > >
-> > ```text
-> > Spell                          School          Special
-> > Conjure Animals                Conjuration        C
-> > Daylight                       Evocation          —
-> > Dispel Magic                   Abjuration         —
-> > Meld into Stone                Transmutation      R
-> > Nondetection                   Abjuration         M
-> > Plant Growth                   Transmutation      —
-> > Protection from Energy         Abjuration         C
-> > Revivify                       Necromancy         M
-> > Speak with Plants              Transmutation      —
-> > Water Breathing                Transmutation      R
-> > Water Walk                     Transmutation      R
-> > Wind Wall                      Evocation          C
-> > ```
+> > | Spell | School | Special |
+> > | --- | --- | --- |
+> > | Conjure Animals | Conjuration | C |
+> > | Daylight | Evocation | — |
+> > | Dispel Magic | Abjuration | — |
+> > | Meld into Stone | Transmutation | R |
+> > | Nondetection | Abjuration | M |
+> > | Plant Growth | Transmutation | — |
+> > | Protection from Energy | Abjuration | C |
+> > | Revivify | Necromancy | M |
+> > | Speak with Plants | Transmutation | — |
+> > | Water Breathing | Transmutation | R |
+> > | Water Walk | Transmutation | R |
+> > | Wind Wall | Evocation | C |
 > >
 > > #### Level 4 Ranger Spells
 > >
@@ -277,12 +266,11 @@ kind: "Classes"
 > >
 > > #### Level 5 Ranger Spells
 > >
-> > ```text
-> > Spell                          School          Special
-> > Commune with Nature            Divination         R
-> > Greater Restoration            Abjuration         M
-> > Tree Stride                    Conjuration        C
-> > ```
+> > | Spell | School | Special |
+> > | --- | --- | --- |
+> > | Commune with Nature | Divination | R |
+> > | Greater Restoration | Abjuration | M |
+> > | Tree Stride | Conjuration | C |
 > >
 > > #### Ranger Subclass: Hunter
 > >

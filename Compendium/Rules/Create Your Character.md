@@ -215,14 +215,13 @@ kind: "Rules"
 > >
 > > #### Ability Scores and Modifiers
 > >
-> > ```text
-> > Score       Modifier          Score       Modifier
-> >   3            −4             12–13          +1
-> >  4–5           −3             14–15          +2
-> >  6–7           −2             16–17          +3
-> >  8–9           −1             18–19          +4
-> > 10–11          +0              20            +5
-> > ```
+> > | Score | Modifier | Score | Modifier |
+> > | --- | --- | --- | --- |
+> > | 3 | −4 | 12–13 | +1 |
+> > | 4–5 | −3 | 14–15 | +2 |
+> > | 6–7 | −2 | 16–17 | +3 |
+> > | 8–9 | −1 | 18–19 | +4 |
+> > | 10–11 | +0 | 20 | +5 |
 > >
 > > #### Step 4: Alignment
 > >
@@ -282,14 +281,12 @@ kind: "Rules"
 > >
 > > #### Level 1 Hit Points by Class
 > >
-> > ```text
-> > Class                             Hit Point Maximum
-> > Barbarian                           12 + Con. modifier
-> > Fighter, Paladin, or Ranger         10 + Con. modifier
-> > Bard, Cleric, Druid, Monk,           8 + Con. modifier
-> > Rogue, or Warlock
-> > Sorcerer or Wizard                   6 + Con. modifier
-> > ```
+> > | Class | Hit Point Maximum |
+> > | --- | --- |
+> > | Barbarian | 12 + Con. modifier |
+> > | Fighter, Paladin, or Ranger | 10 + Con. modifier |
+> > | Bard, Cleric, Druid, Monk, Rogue, or Warlock | 8 + Con. modifier |
+> > | Sorcerer or Wizard | 6 + Con. modifier |
 > >
 > > The character sheet includes room to note your current Hit Points when you take damage, as well as any Temporary Hit Points you might gain. There’s also space to track Death Saving Throws.
 > >

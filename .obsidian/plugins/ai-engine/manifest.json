@@ -1,0 +1,9 @@
+{
+  "id": "ai-engine",
+  "name": "D&D Compendium \u2014 AI Engine",
+  "version": "2.3.1",
+  "minAppVersion": "1.6.0",
+  "description": "Manage Colibri and Azure OpenAI connections and provide shared inference to other plugins.",
+  "author": "D&D Compendium",
+  "isDesktopOnly": true
+}

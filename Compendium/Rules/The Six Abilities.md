@@ -56,17 +56,16 @@ kind: "Rules"
 > >
 > > #### Ability Modifiers
 > >
-> > ```text
-> > Score       Modifier           Score      Modifier
-> >   1            −5              16–17         +3
-> >  2–3           −4              18–19         +4
-> >  4–5           −3             20–21          +5
-> >  6–7           −2             22–23          +6
-> >  8–9           −1             24–25          +7
-> > 10–11          +0             26–27          +8
-> > 12–13          +1             28–29          +9
-> > 14–15          +2               30           +10
-> > ```
+> > | Score | Modifier | Score | Modifier |
+> > | --- | --- | --- | --- |
+> > | 1 | −5 | 16–17 | +3 |
+> > | 2–3 | −4 | 18–19 | +4 |
+> > | 4–5 | −3 | 20–21 | +5 |
+> > | 6–7 | −2 | 22–23 | +6 |
+> > | 8–9 | −1 | 24–25 | +7 |
+> > | 10–11 | +0 | 26–27 | +8 |
+> > | 12–13 | +1 | 28–29 | +9 |
+> > | 14–15 | +2 | 30 | +10 |
 > >
 > > > [!player-reference]- Source reference
 > > > [System Reference Document 5.2.1, pp. 5–6](https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf#page=5)

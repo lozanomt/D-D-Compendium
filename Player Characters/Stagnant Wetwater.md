@@ -12,6 +12,100 @@ tags:
 > tempHp:0
 > ```
 >
+> > <!-- dndcustom-current-reference:start -->
+> > [!player-reference]- Current character data (authoritative local snapshot)
+> > ## Current character statistics
+> > This managed reference uses the same calculation engine and local tracker state as the interactive card. Older imported references below are historical and may disagree. Conditions and temporary spell effects are not automatically applied by the rules engine.
+> > 
+> > **Character:** Stagnant Wetwater
+> > **Classes:** Fighter 4 · Level 4
+> > 
+> > | HP | AC | Speed | Initiative | Proficiency Bonus |
+> > | --- | --- | --- | --- | --- |
+> > | 32 / 32 | 17 | 30 ft | +2 | +2 |
+> > 
+> > ### Current ability scores and saving throws
+> > | Ability | Score | Modifier | Saving throw |
+> > | --- | --- | --- | --- |
+> > | STR | 15 | +2 | +4 |
+> > | DEX | 15 | +2 | +2 |
+> > | CON | 12 | +1 | +3 |
+> > | INT | 15 | +2 | +2 |
+> > | WIS | 11 | +0 | +0 |
+> > | CHA | 8 | -1 | -1 |
+> > 
+> > ### Current attacks and actions
+> > | Action | Type | Attack bonus | Dice | Modifier | Range |
+> > | --- | --- | --- | --- | --- | --- |
+> > | Unarmed Strike | Action | +4 | — | +3 | 5 ft. |
+> > | Handaxe | Action | +4 | 1d6 | +2 | 20/60 ft. |
+> > | Handaxe | Action | +4 | 1d6 | +2 | 20/60 ft. |
+> > | Greatsword | Action | +4 | 2d6 | +2 | 5 ft. |
+> > | Crossbow, Heavy | Action | +4 | 1d10 | +2 | 100/400 ft. |
+> > | Claws | Action | +4 | 1d4 | +2 | 5 ft. |
+> > | Shell Defense | Action | — | — | — | — |
+> > | Second Wind | Bonus Action | — | 1d10 | +4 | — |
+> > | Action Surge | Other | — | — | — | — |
+> > | Weapon Bond | Other | — | — | — | — |
+> > | Fighting Style: Unarmed Fighting | Action | +4 | 1d8 | +2 | 5 ft. |
+> > | Fighting Style: Unarmed Fighting (grapple) | Other | — | 1d4 | +0 | — |
+> > | Fighting Style: Unarmed Fighting (armed) | Action | +4 | 1d6 | +2 | 5 ft. |
+> > | Telekinetic: Shove | Bonus Action | +2 | — | +2 | 30 ft. |
+> > 
+> > ### Current prepared and granted spells
+> > | Spell | Level | Spell attack | Save DC | Free uses remaining |
+> > | --- | --- | --- | --- | --- |
+> > | Shape Water | Cantrip | — | — | — |
+> > | Shocking Grasp | Cantrip | +4 | — | — |
+> > | Mage Hand | Cantrip | — | — | — |
+> > | Locate Object | 2 | — | — | — |
+> > 
+> > ### Current spell slots and resources
+> > | Resource | Remaining / maximum |
+> > | --- | --- |
+> > | Second Wind | 1/1 |
+> > | Action Surge | 1/1 |
+> > | Superiority Dice | 4/4 |
+> > | Fighter d10 Hit Dice | 4/4 |
+> > 
+> > ### Current inventory
+> > | Item | Quantity | Equipped | Attuned |
+> > | --- | --- | --- | --- |
+> > | Seeker's Compass | 1 | Yes | No |
+> > | Handaxe | 1 | Yes | No |
+> > | Handaxe | 1 | Yes | No |
+> > | Greatsword | 1 | Yes | No |
+> > | Crossbow, Heavy | 1 | Yes | No |
+> > | Backpack | 1 | No | No |
+> > | Clothes, Common | 1 | No | No |
+> > | Rope, Silk (50 feet) | 1 | No | No |
+> > | Bedroll | 1 | No | No |
+> > | Mess Kit | 1 | No | No |
+> > | Rations (1 day) | 10 | No | No |
+> > | Rope, Hempen (50 feet) | 1 | No | No |
+> > | Tinderbox | 1 | No | No |
+> > | Torch | 10 | No | No |
+> > | Waterskin | 1 | No | No |
+> > 
+> > **Currency:** 0 CP · 0 SP · 0 EP · 10 GP · 0 PP
+> > **Active class features:** Spellcasting, Weapon Bond, Fighting Style, Second Wind, Action Surge, Martial Archetype, Ability Score Improvement, Proficiencies, Hit Points
+> > **Tracked conditions:** None
+> > **Exhaustion:** 0
+> > **Concentration:** None
+> > **Heroic Inspiration:** No
+> > **Death saves:** 0 successes / 0 failures
+> > ### Current local notes
+> > | Field | Text |
+> > | --- | --- |
+> > | Session notes |  |
+> > 
+> > ### Current local companions
+> > | Name | Type | HP | Notes |
+> > | --- | --- | --- | --- |
+> > 
+> > <!-- dndcustom-current-reference:end -->
+>
+>
 > > [!player-reference]- Imported character reference
 > > # Stagnant Wetwater
 > > 

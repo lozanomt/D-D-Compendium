@@ -58,32 +58,28 @@ kind: "Classes"
 > >
 > > #### Bard Features
 > >
-> > ```text
-> >         Proficiency                               Bardic              Prepared     ——Spell Slots per Spell Level——
-> > Level     Bonus      Class Features                 Die    Cantrips     Spells    1   2    3   4    5   6    7   8    9
-> >   1         +2       Bardic Inspiration,            D6         2          4       2   —   —    —   —    —   —    —   —
-> >                      Spellcasting
-> >   2         +2       Expertise,                     D6         2          5       3   —   —    —   —    —   —    —   —
-> >                      Jack of All Trades
-> >   3         +2       Bard Subclass                  D6         2          6       4    2  —    —   —    —   —    —   —
-> >   4         +2       Ability Score Improvement      D6         3          7       4    3  —    —   —    —   —    —   —
-> >   5         +3       Font of Inspiration            D8         3          9       4    3   2   —   —    —   —    —   —
-> >   6         +3       Subclass feature               D8         3         10       4    3   3   —   —    —   —    —   —
-> >   7         +3       Countercharm                   D8         3          11      4    3   3    1  —    —   —    —   —
-> >   8         +3       Ability Score Improvement      D8         3         12       4    3   3    2  —    —   —    —   —
-> >   9         +4       Expertise                      D8         3          14      4    3   3    3   1   —   —    —   —
-> >   10        +4       Magical Secrets               D10         4          15      4    3   3    3   2   —   —    —   —
-> >   11        +4       —                             D10         4          16      4    3   3    3   2    1  —    —   —
-> >   12        +4       Ability Score Improvement     D10         4          16      4    3   3    3   2    1  —    —   —
-> >   13        +5       —                             D10         4          17      4    3   3    3   2    1   1   —   —
-> >   14        +5       Subclass feature              D10         4          17      4    3   3    3   2    1   1   —   —
-> >   15        +5       —                             D12         4          18      4    3   3    3   2    1   1    1  —
-> >   16        +5       Ability Score Improvement     D12         4          18      4    3   3    3   2    1   1    1   —
-> >   17        +6       —                             D12         4          19      4    3   3    3   2    1   1    1   1
-> >   18        +6       Superior Inspiration          D12         4         20       4    3   3    3   3    1   1    1   1
-> >   19        +6       Epic Boon                     D12         4          21      4    3   3    3   3    2   1    1   1
-> >   20        +6       Words of Creation             D12         4         22       4    3   3    3   3    2   2    1   1
-> > ```
+> > | Level | Proficiency Bonus | Class Features | Bardic Die | Cantrips | Prepared Spells | Slot 1 | Slot 2 | Slot 3 | Slot 4 | Slot 5 | Slot 6 | Slot 7 | Slot 8 | Slot 9 |
+> > | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+> > | 1 | +2 | Bardic Inspiration, Spellcasting | D6 | 2 | 4 | 2 | — | — | — | — | — | — | — | — |
+> > | 2 | +2 | Expertise, Jack of All Trades | D6 | 2 | 5 | 3 | — | — | — | — | — | — | — | — |
+> > | 3 | +2 | Bard Subclass | D6 | 2 | 6 | 4 | 2 | — | — | — | — | — | — | — |
+> > | 4 | +2 | Ability Score Improvement | D6 | 3 | 7 | 4 | 3 | — | — | — | — | — | — | — |
+> > | 5 | +3 | Font of Inspiration | D8 | 3 | 9 | 4 | 3 | 2 | — | — | — | — | — | — |
+> > | 6 | +3 | Subclass feature | D8 | 3 | 10 | 4 | 3 | 3 | — | — | — | — | — | — |
+> > | 7 | +3 | Countercharm | D8 | 3 | 11 | 4 | 3 | 3 | 1 | — | — | — | — | — |
+> > | 8 | +3 | Ability Score Improvement | D8 | 3 | 12 | 4 | 3 | 3 | 2 | — | — | — | — | — |
+> > | 9 | +4 | Expertise | D8 | 3 | 14 | 4 | 3 | 3 | 3 | 1 | — | — | — | — |
+> > | 10 | +4 | Magical Secrets | D10 | 4 | 15 | 4 | 3 | 3 | 3 | 2 | — | — | — | — |
+> > | 11 | +4 | — | D10 | 4 | 16 | 4 | 3 | 3 | 3 | 2 | 1 | — | — | — |
+> > | 12 | +4 | Ability Score Improvement | D10 | 4 | 16 | 4 | 3 | 3 | 3 | 2 | 1 | — | — | — |
+> > | 13 | +5 | — | D10 | 4 | 17 | 4 | 3 | 3 | 3 | 2 | 1 | 1 | — | — |
+> > | 14 | +5 | Subclass feature | D10 | 4 | 17 | 4 | 3 | 3 | 3 | 2 | 1 | 1 | — | — |
+> > | 15 | +5 | — | D12 | 4 | 18 | 4 | 3 | 3 | 3 | 2 | 1 | 1 | 1 | — |
+> > | 16 | +5 | Ability Score Improvement | D12 | 4 | 18 | 4 | 3 | 3 | 3 | 2 | 1 | 1 | 1 | — |
+> > | 17 | +6 | — | D12 | 4 | 19 | 4 | 3 | 3 | 3 | 2 | 1 | 1 | 1 | 1 |
+> > | 18 | +6 | Superior Inspiration | D12 | 4 | 20 | 4 | 3 | 3 | 3 | 3 | 1 | 1 | 1 | 1 |
+> > | 19 | +6 | Epic Boon | D12 | 4 | 21 | 4 | 3 | 3 | 3 | 3 | 2 | 1 | 1 | 1 |
+> > | 20 | +6 | Words of Creation | D12 | 4 | 22 | 4 | 3 | 3 | 3 | 3 | 2 | 2 | 1 | 1 |
 > >
 > > one of your Bardic Inspiration dice. A creature can have only one Bardic Inspiration die at a time.
 > >
@@ -215,58 +211,55 @@ kind: "Classes"
 > >
 > > #### Level 2 Bard Spells
 > >
-> > ```text
-> > Spell                          School          Special
-> > Aid                            Abjuration         —
-> > Animal Messenger               Enchantment        R
-> > Blindness/Deafness             Transmutation      —
-> > Calm Emotions                  Enchantment        C
-> > Detect Thoughts                Divination         C
-> > Enhance Ability                Transmutation      C
-> > Enlarge/Reduce                 Transmutation      C
-> > Enthrall                       Enchantment        C
-> > Heat Metal                     Transmutation      C
-> > Hold Person                    Enchantment        C
-> > ```
+> > | Spell | School | Special |
+> > | --- | --- | --- |
+> > | Aid | Abjuration | — |
+> > | Animal Messenger | Enchantment | R |
+> > | Blindness/Deafness | Transmutation | — |
+> > | Calm Emotions | Enchantment | C |
+> > | Detect Thoughts | Divination | C |
+> > | Enhance Ability | Transmutation | C |
+> > | Enlarge/Reduce | Transmutation | C |
+> > | Enthrall | Enchantment | C |
+> > | Heat Metal | Transmutation | C |
+> > | Hold Person | Enchantment | C |
 > >
-> > ```text
-> > Spell                          School          Special
-> > Invisibility                   Illusion           C
-> > Knock                          Transmutation      —
-> > Lesser Restoration             Abjuration         —
-> > Locate Animals or Plants       Divination         R
-> > Locate Object                  Divination         C
-> > Magic Mouth                    Illusion          R, M
-> > Mirror Image                   Illusion           —
-> > See Invisibility               Divination         —
-> > Shatter                        Evocation          —
-> > Silence                        Illusion          C, R
-> > Suggestion                     Enchantment        C
-> > Zone of Truth                  Enchantment        —
-> > ```
+> > | Spell | School | Special |
+> > | --- | --- | --- |
+> > | Invisibility | Illusion | C |
+> > | Knock | Transmutation | — |
+> > | Lesser Restoration | Abjuration | — |
+> > | Locate Animals or Plants | Divination | R |
+> > | Locate Object | Divination | C |
+> > | Magic Mouth | Illusion | R, M |
+> > | Mirror Image | Illusion | — |
+> > | See Invisibility | Divination | — |
+> > | Shatter | Evocation | — |
+> > | Silence | Illusion | C, R |
+> > | Suggestion | Enchantment | C |
+> > | Zone of Truth | Enchantment | — |
 > >
 > > #### Level 3 Bard Spells
 > >
-> > ```text
-> > Spell                          School          Special
-> > Bestow Curse                   Necromancy         C
-> > Clairvoyance                   Divination        C, M
-> > Dispel Magic                   Abjuration         —
-> > Fear                           Illusion           C
-> > Glyph of Warding               Abjuration         M
-> > Hypnotic Pattern               Illusion           C
-> > Major Image                    Illusion           C
-> > Mass Healing Word              Abjuration         —
-> > Nondetection                   Abjuration         M
-> > Plant Growth                   Transmutation      —
-> > Sending                        Divination         —
-> > Slow                           Transmutation      C
-> > Speak with Dead                Necromancy         —
-> > Speak with Plants              Transmutation      —
-> > Stinking Cloud                 Conjuration        C
-> > Tiny Hut                       Evocation          R
-> > Tongues                        Divination         —
-> > ```
+> > | Spell | School | Special |
+> > | --- | --- | --- |
+> > | Bestow Curse | Necromancy | C |
+> > | Clairvoyance | Divination | C, M |
+> > | Dispel Magic | Abjuration | — |
+> > | Fear | Illusion | C |
+> > | Glyph of Warding | Abjuration | M |
+> > | Hypnotic Pattern | Illusion | C |
+> > | Major Image | Illusion | C |
+> > | Mass Healing Word | Abjuration | — |
+> > | Nondetection | Abjuration | M |
+> > | Plant Growth | Transmutation | — |
+> > | Sending | Divination | — |
+> > | Slow | Transmutation | C |
+> > | Speak with Dead | Necromancy | — |
+> > | Speak with Plants | Transmutation | — |
+> > | Stinking Cloud | Conjuration | C |
+> > | Tiny Hut | Evocation | R |
+> > | Tongues | Divination | — |
 > >
 > > #### Level 4 Bard Spells
 > >
@@ -285,26 +278,25 @@ kind: "Classes"
 > >
 > > #### Level 5 Bard Spells
 > >
-> > ```text
-> > Spell                          School          Special
-> > Animate Objects                Transmutation      C
-> > Awaken                         Transmutation      M
-> > Dominate Person                Enchantment        C
-> > Dream                          Illusion           —
-> > Geas                           Enchantment        —
-> > Greater Restoration            Abjuration         M
-> > Hold Monster                   Enchantment        C
-> > Legend Lore                    Divination         M
-> > Mass Cure Wounds               Abjuration         —
-> > Mislead                        Illusion           C
-> > Modify Memory                  Enchantment        C
-> > Planar Binding                 Abjuration         M
-> > Raise Dead                     Necromancy         M
-> > Scrying                        Divination        C, M
-> > Seeming                        Illusion           —
-> > Telepathic Bond                Divination         R
-> > Teleportation Circle           Conjuration        M
-> > ```
+> > | Spell | School | Special |
+> > | --- | --- | --- |
+> > | Animate Objects | Transmutation | C |
+> > | Awaken | Transmutation | M |
+> > | Dominate Person | Enchantment | C |
+> > | Dream | Illusion | — |
+> > | Geas | Enchantment | — |
+> > | Greater Restoration | Abjuration | M |
+> > | Hold Monster | Enchantment | C |
+> > | Legend Lore | Divination | M |
+> > | Mass Cure Wounds | Abjuration | — |
+> > | Mislead | Illusion | C |
+> > | Modify Memory | Enchantment | C |
+> > | Planar Binding | Abjuration | M |
+> > | Raise Dead | Necromancy | M |
+> > | Scrying | Divination | C, M |
+> > | Seeming | Illusion | — |
+> > | Telepathic Bond | Divination | R |
+> > | Teleportation Circle | Conjuration | M |
 > >
 > > #### Level 6 Bard Spells
 > >

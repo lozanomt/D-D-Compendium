@@ -6,10 +6,39 @@ const CoreModule = require("./lib/importer.js");
 const ImporterCore = CoreModule.default || CoreModule;
 const CharacterAPI = CoreModule.customCore;
 const Rules = require("./lib/character-rules.js");
+const Features = require("./lib/feature-rules.js");
 const CharacterSheet = require("./lib/character-sheet.js");
 const Descriptions = require("./lib/description-renderer.js");
 const Compendium = require("./lib/compendium.js");
+const LibraryImport = require("./lib/library-import.js");
+const Account = require("./lib/account.js");
+const NPC = require("./lib/npc.js");
 const RUNTIME_KEY = "__customRuntime";
+
+const CURRENT_START = '<!-- dndcustom-current-reference:start -->';
+const CURRENT_END = '<!-- dndcustom-current-reference:end -->';
+// Match one standalone player card, preserving the surrounding note byte-for-byte.
+function currentReference(text, id, body, requireExisting = false) {
+  const eol = text.includes('\r\n') ? '\r\n' : '\n';
+  const card = /^> \[!player-character\][^\r\n]*\r?\n> ```dnd-player-character[ \t]*\r?\n((?:>[^\r\n]*\r?\n)*?)> ```[ \t]*(?=\r?\n|$)/gm;
+  const cards = [...text.matchAll(card)];
+  if (cards.length !== 1 || cards[0][1].match(/^>\s*charId\s*:\s*(\d+)\s*$/m)?.[1] !== id) return null;
+  const block = cards[0], pos = block.index + block[0].length;
+  const start = '> > ' + CURRENT_START, end = '> > ' + CURRENT_END;
+  const count = token => text.split(token).length - 1;
+  const generated = [start, '> > [!player-reference]- Current character data (authoritative local snapshot)', ...body.split('\n').map(line => '> > ' + line), end].join(eol);
+  if (count(CURRENT_START) || count(CURRENT_END)) {
+    if (count(CURRENT_START)!==1 || count(CURRENT_END)!==1) return null;
+    const a=text.indexOf(start), b=text.indexOf(end);
+    if(a<pos || b<a || text.slice(pos,a).replace(/[>\s]/g,'')!=='') return null;
+    if(a>0 && text[a-1]!=='\n' || b+end.length<text.length && !/^\r?\n/.test(text.slice(b+end.length)))return null;
+    return text.slice(0,a)+generated+text.slice(b+end.length);
+  }
+  if (requireExisting) return null;
+  return text.slice(0,pos)+eol+'>'+eol+generated+eol+'>'+text.slice(pos);
+}
+
+
 
 function formatPlayerNote(text) {
   const frontmatter = text.match(/^---\r?\n[\s\S]*?\r?\n---(?:\r?\n|$)/)?.[0] || '';
@@ -26,20 +55,48 @@ function formatPlayerNote(text) {
   return frontmatter + '\n' + result + '\n';
 }
 
+function importProfiles(app,settings){
+  const prior=settings.featureProfile||'importer';
+  const defaults=[{id:'importer',name:'Importer',provider:'colibri',temperature:0,output:512,timeout:30,reasoning:'off'}];
+  const localOnly=true;
+  const saved=settings.inference;
+  const legacy=app?.loadLocalStorage?.('ai-engine')?.profiles??app?.loadLocalStorage?.('ai-engine-legacy-profiles');
+  const items=new Map();
+  for(const p of Array.isArray(saved?.profiles)?saved.profiles:[...defaults,...(Array.isArray(legacy)?legacy:[])]){
+    if(!p||typeof p.id!=='string'||!/^[a-z0-9][a-z0-9_-]{0,70}$/i.test(p.id))continue;
+    if(p.provider==='azure'||(!saved&&p.id!==prior&&['research','discussion'].includes(p.id)))continue;
+    const {id,name,model,temperature,context,output,timeout,reasoning}=p;
+    items.set(id,{id,name:name||id,provider:localOnly?'colibri':p.provider||'default',model:model||'',
+      temperature:temperature??null,context:context??null,output:output??null,timeout:timeout??null,reasoning:reasoning||'default'});
+  }
+  const profiles=items.size?[...items.values()]:defaults.map(p=>({...p,model:''}));
+  const activeId=saved?.activeId||prior;
+  return {activeId:items.has(activeId)?activeId:profiles[0].id,profiles};
+}
+
 class CustomDnDBeyondImporter extends ImporterCore {
   constructor(...args) {
     super(...args);
     this.characterRules = Rules;
+    this.featureJobs=new Set();
+    this.linkUnavailable=(base,link,active)=>Features.unavailable(Rules,base,link,active);
+    this.characterActions=(char,scores)=>Features.apply(Rules,char,Rules.actionList(char,scores));
     this.descriptionRenderer = Descriptions;
     this.fullCharacterIds = new Set();
     this.widgetProcessors = new Map();
     this.pendingFetches = new Map();
     this.saveTimer = null;
     this.saveQueue = Promise.resolve();
+    this.referencePaths = new Map();
+    this.referenceTimers = new Map();
+    this.referenceJobs = new Map();
+    this.referenceDiscovery = null;
   }
 
   async loadSettings() {
     await super.loadSettings();
+    this.pluginSettings.inference=importProfiles(this.app,this.pluginSettings);
+    delete this.pluginSettings.featureProfile;
     const runtime = this.pluginSettings[RUNTIME_KEY];
     delete this.pluginSettings[RUNTIME_KEY];
     if (!runtime || runtime.version !== 1) return;
@@ -135,7 +192,55 @@ class CustomDnDBeyondImporter extends ImporterCore {
   addSettingTab(tab) {
     const definitions = tab.getSettingDefinitions.bind(tab);
     tab.getSettingDefinitions = () => [
-      Compendium.importSetting(this),
+      Compendium.importSetting(this,Account,LibraryImport),
+      ...Account.settings(this,Compendium.hasSrdSpell),
+      {name:'Character import profiles',desc:'Only this plugin uses these settings. Cached interpretations remain available offline.',
+        render:setting=>{
+          const api=(this.app?.plugins?.getPlugin?.('ai-engine')||this.app?.plugins?.plugins?.['ai-engine'])?.api;
+          if(api?.version!==2){
+            setting.descEl.createDiv({text:'Enable or update AI Engine to edit profiles.'});
+            return;
+          }
+          const panel=setting.settingEl.createDiv();
+          setting.settingEl.style.flexWrap='wrap';
+          panel.style.flexBasis='100%';
+          api.renderProfileEditor(panel,{state:this.pluginSettings.inference,localOnly:true,save:()=>{
+            for(const job of this.featureJobs)job.abort();
+            this.saveSettings().catch(()=>new Notice('Could not save import profiles.'));
+          }});
+        }},
+      {name:'Local AI for character features',desc:'Use D&D Compendium — AI Engine with local Colibri on import or refresh for unresolved feature interactions. Only relevant rule text and class details are sent. Validated rules work offline.',
+        render:setting=>{
+          const input=setting.controlEl.createEl('input',{type:'checkbox',attr:{'aria-label':'Local AI for character features'}});
+          const status=setting.descEl.createDiv({attr:{role:'status'}});
+          const check=setting.controlEl.createEl('button',{text:'Recheck features'});
+          check.onclick=async()=>{
+            if(this.checkingFeatures)return;
+            this.checkingFeatures=check.disabled=true;
+            let checked=0,review=0,interpreted=0;
+            try{
+              for(const id of [...this.fullCharacterIds]){
+                const char=this.charCache.get(id)?.char;
+                if(!char||this.referenceStopping)continue;
+                status.textContent='Checking character '+(checked+1)+' of '+this.fullCharacterIds.size;
+                await this.enrichFeatures(char);
+                checked++;
+                review+=char._featureRules.review.length;
+                interpreted+=char._featureRules.accepted.length;
+                this.notifySessionViews(id);
+              }
+              if(!this.referenceStopping)await this.saveSettings();
+              status.textContent=checked?checked+' characters checked. '+interpreted+' AI decisions applied, including cached results. '+review+' features need review.':'No imported characters available.';
+            }catch{status.textContent='Unable to complete the feature check.';}
+            finally{this.checkingFeatures=check.disabled=false;}
+          };
+          input.checked=this.pluginSettings.localFeatureAI!==false;
+          input.onchange=async()=>{
+            this.pluginSettings.localFeatureAI=input.checked;
+            if(!input.checked)for(const job of this.featureJobs)job.abort();
+            await this.saveSettings();
+          };
+        }},
       ...definitions()
     ];
     return super.addSettingTab(tab);
@@ -143,10 +248,11 @@ class CustomDnDBeyondImporter extends ImporterCore {
 
   async onload() {
     await super.onload();
+    NPC.register(this, Compendium);
 
     // Native Markdown stat blocks share the player sheet's ability reflow.
     this.registerMarkdownPostProcessor((el, context) => {
-      Compendium.styleCards(el);
+      Compendium.styleCards(el,context);
       const contents = [...el.querySelectorAll(".callout[data-callout='statblock'] > .callout-content")];
       if (el.matches?.(".callout[data-callout='statblock'] > .callout-content")) contents.unshift(el);
       for (const content of contents) this.layoutCoreStats(content);
@@ -204,6 +310,8 @@ class CustomDnDBeyondImporter extends ImporterCore {
       const previous = this.pluginState.get(key);
       const result = originalSet(key, value);
       this.queueSave();
+      const changedReference = /^dnd-custom-(?:hp|eq|session|slots|notes)-(\d+)$/.exec(key);
+      if (changedReference && previous !== value) this.scheduleReferenceSync(changedReference[1]);
       if(key.startsWith('dnd-custom-hp-') && previous)try {
         const before=JSON.parse(previous),after=JSON.parse(value),id=key.slice('dnd-custom-hp-'.length);
         if(['current','temp','dsS','dsF','max'].some(k=>before[k]!==after[k])) {
@@ -236,9 +344,34 @@ class CustomDnDBeyondImporter extends ImporterCore {
       set: value => { history = wrapHistory(value); this.queueSave(); },
     });
 
+    // Discover single-card notes even when they have never been opened this session.
+    const discover = () => { if(!this.referenceStopping) void this.discoverCharacterReferences().catch(error=>console.warn("Custom importer: reference discovery failed",error)); };
+    if(this.app.workspace.onLayoutReady) this.app.workspace.onLayoutReady(discover); else discover();
+    if(this.registerEvent && this.app.vault.on) {
+      for(const event of ['create','rename','modify']) this.registerEvent(this.app.vault.on(event,(file,oldPath)=>{
+        if(event==='rename' && oldPath) for(const paths of this.referencePaths.values())paths.delete(oldPath);
+        if(!this.referenceStopping && file?.extension==='md') void this.discoverReferenceFile(file).catch(error=>console.warn('Custom importer: reference file discovery failed',error));
+      }));
+      this.registerEvent(this.app.vault.on('delete',file=>{for(const paths of this.referencePaths.values())paths.delete(file.path);}));
+    }
+
+    this.addCommand({
+      id: "sync-active-character-reference",
+      name: "Synchronize current character reference in Markdown",
+      callback: async () => {
+        const file=this.app.workspace.getActiveFile();
+        try {
+          const id=file&&this.characterIdFromText(await this.readCharacterNote(file));
+          if(!id)throw Error("Open a single player character note first.");
+          await this.fetchCharacter(id);
+          if(!await this.syncCharacterReference(file,id))throw Error("Could not identify a supported single player card or its managed reference.");
+          new Notice("Current character reference synchronized. Historical notes preserved.");
+        }catch(error){new Notice(error.message||"Character reference sync failed.");}
+      }
+    });
     this.addCommand({
       id: "refresh-active-character-data",
-      name: "Custom: Refresh active character sheet data",
+      name: "Refresh active character sheet data",
       callback: async () => {
         const file = this.app.workspace.getActiveFile();
         const fm = file && this.app.metadataCache.getFileCache(file)?.frontmatter;
@@ -247,7 +380,8 @@ class CustomDnDBeyondImporter extends ImporterCore {
         if (!id) return void new Notice("Open a D&D Beyond character note first.");
         try {
           await this.fetchCharacter(String(id), true);
-          new Notice("Character sheet data refreshed. Your note was preserved.");
+          const synced = await this.syncCharacterReference(file,String(id));
+          new Notice(synced ? "Character data and current Markdown reference refreshed." : "Character sheet data refreshed. Your note was preserved.");
         } catch (error) {
           new Notice(error.message || "Character data could not be refreshed.");
         }
@@ -319,7 +453,7 @@ class CustomDnDBeyondImporter extends ImporterCore {
       const row=lines.findIndex(line=>line==='| HP | AC | Speed | Initiative | Proficiency Bonus |');
       if(row>=0 && lines[row+2]?.startsWith('|')) {
         const hp=lines[row+2].split('|')[1].trim();
-        lines[row+2]='| '+hp+' | '+metrics.ac+' | '+metrics.speed+' ft | '+Rules.signed(Rules.mod(working.stats.dex))+' | +'+metrics.pb+' |';
+        lines[row+2]='| '+hp+' | '+metrics.ac+' | '+metrics.speed+' ft | '+Rules.signed(metrics.initiative)+' | +'+metrics.pb+' |';
         text=lines.join('\n');
       }
     }
@@ -337,6 +471,11 @@ class CustomDnDBeyondImporter extends ImporterCore {
   }
 
 
+  async enrichFeatures(char){
+    try{await Features.enrich(this,Rules,char);}
+    catch{char._featureRules={accepted:[],review:['Character features']};}
+  }
+
   async enrichCharacter(character, force = false) {
     const signature=(character.classes||[]).filter(c=>c.definition?.canCastSpells||c.subclassDefinition?.canCastSpells).map(c=>c.id+':'+c.level+':'+(c.subclassDefinition?.id||c.definition.id)).join('|');
     if(!signature)return character;
@@ -353,22 +492,137 @@ class CustomDnDBeyondImporter extends ImporterCore {
     for(const c of classes) {
       const classId=c.subclassDefinition?.id||c.definition.id;
       if(!classId)continue;
-      const query='campaignId='+(character.campaign?.id||0)+'&sharingSetting='+(character.preferences?.sharingType||2)+'&classId='+classId+'&classLevel='+c.level;
       const group={characterClassId:c.id,level:c.level,prepared:[],known:[]};
-      for(const [kind,key] of [['always-prepared-spells','prepared'],['always-known-spells','known']])try {
-        const url='https://character-service.dndbeyond.com/character/v5/game-data/'+kind+'?'+query+(key==='known'?'&backgroundId='+(character.background?.definition?.id||0):'');
-        const response=await requestUrl({url,headers:{Accept:'application/json'}});
-        if(!Array.isArray(response.json?.data))throw Error('Spell list unavailable');
-        group[key]=response.json.data.filter(s=>s?.definition);
-      }catch(error){
-        result.status='partial';group[key]=old?.classes?.find(v=>v.characterClassId===c.id&&v.level===c.level)?.[key]||[];
-        console.warn('Custom importer: '+kind+' unavailable; retaining any cached spell list.',error.message);
+      for(const [kind,key] of [['always-prepared-spells','prepared'],['always-known-spells','known']]){
+        // Only a casting base class can supply the general list. Keep subclass grants separate.
+        const fallback=key==='known'&&c.definition.canCastSpells&&c.definition.id&&classId!==c.definition.id;
+        const ids=fallback?[classId,c.definition.id]:[classId];
+        let spells;
+        for(const id of ids){
+          const query='campaignId='+(character.campaign?.id||0)+'&sharingSetting='+(character.preferences?.sharingType||2)+'&classId='+id+'&classLevel='+c.level;
+          const url='https://character-service.dndbeyond.com/character/v5/game-data/'+kind+'?'+query+(key==='known'?'&backgroundId='+(character.background?.definition?.id||0):'');
+          try{
+            const response=await requestUrl({url,headers:{Accept:'application/json'}});
+            if(!Array.isArray(response.json?.data))continue;
+            spells=response.json.data.filter(s=>s?.definition);
+            if(spells.length||!fallback)break;
+          }catch(error){
+            if(error.status===429||error.status===401||error.status===403)break;
+          }
+        }
+        if(!spells||(key==='known'&&!spells.length)){
+          result.status='partial';
+          spells=old?.classes?.find(v=>v.characterClassId===c.id&&v.level===c.level)?.[key]||[];
+        }
+        group[key]=spells;
       }
       result.classes.push(group);
     }
     character._customSupplement=result;
     return character;
   }
+
+
+  currentCharacterReference(data) {
+    const working=this.sheetData(data), {char,stats}=working, m=Rules.metrics(char,stats);
+    const id=String(char.id), local=this.localSession(working), {profile,state,used}=local;
+    const hp=CharacterAPI.FullCharacterSheet.prototype.loadHP.call({plugin:this,char,stats});
+    const esc=v=>String(v??'—').replace(/[\r\n]+/g,' ').replace(/\|/g,'\\|').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+    const row=values=>'| '+values.map(esc).join(' | ')+' |';
+    const table=(headers,rows)=>[row(headers),row(headers.map(()=> '---')),...rows.map(row),''].join('\n');
+    const signed=Rules.signed, abilities=Rules.ABILITIES;
+    const lines=['## Current character statistics','This managed reference uses the same calculation engine and local tracker state as the interactive card. Older imported references below are historical and may disagree. Conditions and temporary spell effects are not automatically applied by the rules engine.','',
+      '**Character:** '+esc(char.name),'**Classes:** '+esc((char.classes||[]).map(c=>c.definition?.name+' '+c.level).join(' / '))+' · Level '+m.level,'',
+      table(['HP','AC','Speed','Initiative','Proficiency Bonus'],[[hp&&Number.isFinite(hp.current)&&Number.isFinite(hp.max)?hp.current+' / '+hp.max+(hp.temp?' (+'+hp.temp+' temp)':''):'Not initialized',m.ac,m.speed+' ft',signed(m.initiative),signed(m.pb)]]),
+      '### Current ability scores and saving throws',table(['Ability','Score','Modifier','Saving throw'],abilities.map(k=>[k.toUpperCase(),stats[k],signed(Rules.mod(stats[k])),signed(m.saves[k])])),
+      '### Current attacks and actions',table(['Action','Type','Attack bonus','Dice','Modifier','Range'],Rules.actionList(char,stats).filter(a=>a.name).map(a=>[a.name,a.group,a.attack==null?'—':signed(a.attack),a.dice||'—',a.dice||a.kind==='damage'?signed(a.bonus):'—',a.range||'—'])),
+      '### Current prepared and granted spells',table(['Spell','Level','Spell attack','Save DC','Free uses remaining'],profile.spells.filter(({spell:s,key,source})=>s.alwaysPrepared||!s.definition.level||(state.prepared[key]??(s.prepared||source!=='class'))).map(item=>{const s=item.spell,info=Rules.spellInfo(char,item,stats),max=s.limitedUse?.maxUses;return [s.definition.name,s.definition.level||'Cantrip',info.requiresAttack?signed(info.attack):'—',info.requiresSave?info.dc+' '+(info.save||''):'—',max>0?Math.max(0,max-(state.freeUsed[item.key]??s.limitedUse.numberUsed??0))+'/'+max:'—'];})),
+      '### Current spell slots and resources',table(['Resource','Remaining / maximum'],[...Object.entries(profile.slotMax).map(([l,max])=>['Level '+l+' spell slots',Math.max(0,max-(used[l]||0))+'/'+max]),...Object.entries(profile.pactMax).map(([l,max])=>['Level '+l+' pact slots',Math.max(0,max-(state.pactUsed[l]||0))+'/'+max]),...Object.values(state.resources).map(r=>[r.name,Math.max(0,r.max-(r.used||0))+'/'+r.max]),...profile.hitDice.map(d=>[d.name+' d'+d.die+' Hit Dice',Math.max(0,d.max-(state.hitDice[d.key]??d.used))+'/'+d.max])]),
+      '### Current inventory',table(['Item','Quantity','Equipped','Attuned'],char.inventory.map(i=>[i.definition?.name,i.quantity??1,i.equipped?'Yes':'No',i.isAttuned?'Yes':'No'])),
+      '**Currency:** '+['cp','sp','ep','gp','pp'].map(k=>esc(state.currency?.[k]??char.currencies?.[k]??0)+' '+k.toUpperCase()).join(' · '),
+      '**Active class features:** '+esc(Rules.activeFeatures(char).map(f=>f.definition.name).join(', ')),
+      '**Tracked conditions:** '+esc((state.conditions??(char.conditions||[]).map(c=>c.name).filter(Boolean)).join(', ')||'None'),
+      '**Exhaustion:** '+esc(state.exhaustion??0),'**Concentration:** '+esc(state.concentration?.name??state.concentration?.label??(state.concentration?'Tracked; see interactive sheet':'None')),
+      '**Heroic Inspiration:** '+((state.inspiration??!!char.inspiration)?'Yes':'No'),
+      '**Death saves:** '+esc(hp.dsS??0)+' successes / '+esc(hp.dsF??0)+' failures',
+      '### Current local notes',table(['Field','Text'],[...Object.entries(state.noteEdits||{}).map(([key,value])=>[key,value]),['Session notes',this.pluginState.get('dnd-custom-notes-'+id)||'']]),
+      '### Current local companions',table(['Name','Type','HP','Notes'],Object.values(state.extras||{}).map(e=>[e.name,e.type,e.current+'/'+e.max,e.notes]))];
+    return lines.join('\n');
+  }
+
+  async syncCharacterReference(file,id) {
+    id=String(id);
+    const vault=this.app.vault;
+    if(!file || vault.getAbstractFileByPath(file.path)!==file || typeof vault.process!=='function')return false;
+    const data=this.charCache.get(id);
+    if(!data?.char || !this.fullCharacterIds.has(id))return false;
+    const original=await this.readCharacterNote(file);
+    if(this.characterIdFromText(original)!==id)return false;
+    const update=text=>this.characterIdFromText(text)===id?currentReference(text,id,this.currentCharacterReference(this.charCache.get(id)||data),false):null;
+    const next=update(original);
+    if(next===null)return false;
+    if(next!==original) {
+      let accepted=false;
+      await vault.process(file,text=>{const updated=update(text);accepted=updated!==null;return updated??text;});
+      if(!accepted)return false;
+    }
+    const paths=this.referencePaths.get(id)||new Set();paths.add(file.path);this.referencePaths.set(id,paths);
+    return true;
+  }
+
+  async discoverReferenceFile(file, schedule=true) {
+    if(this.referenceStopping || !file || this.app.vault.getAbstractFileByPath(file.path)!==file)return;
+    const text=await this.readCharacterNote(file);
+    if(this.referenceStopping || this.app.vault.getAbstractFileByPath(file.path)!==file)return;
+    const id=this.characterIdFromText(text);
+    if(!id || currentReference(text,id,'',false)===null) {
+      for(const paths of this.referencePaths.values())paths.delete(file.path);
+      return;
+    }
+    for(const [other,paths] of this.referencePaths)if(other!==id)paths.delete(file.path);
+    const paths=this.referencePaths.get(id)||new Set();paths.add(file.path);this.referencePaths.set(id,paths);
+    if(schedule && this.fullCharacterIds.has(id))this.scheduleReferenceSync(id);
+  }
+
+  async discoverCharacterReferences() {
+    if(this.referenceDiscovery)return this.referenceDiscovery;
+    const job=(async()=>{
+      const files=this.app.vault.getMarkdownFiles();
+      for(let i=0;i<files.length&&!this.referenceStopping;i+=24) {
+        await Promise.all(files.slice(i,i+24).map(file=>this.discoverReferenceFile(file,false).catch(error=>console.warn('Custom importer: note discovery failed',error))));
+      }
+      for(const id of this.referencePaths.keys())if(this.fullCharacterIds.has(id))this.scheduleReferenceSync(id);
+    })();
+    this.referenceDiscovery=job;
+    try{await job;}finally{if(this.referenceDiscovery===job)this.referenceDiscovery=null;}
+  }
+
+  scheduleReferenceSync(id) {
+    id=String(id);
+    if(!this.referencePaths.get(id)?.size||this.referenceStopping)return;
+    clearTimeout(this.referenceTimers.get(id));
+    this.referenceTimers.set(id,setTimeout(()=>{
+      this.referenceTimers.delete(id);
+      void this.syncKnownReferences(id).catch(error=>console.warn('Custom importer: current reference synchronization failed',error));
+    },500));
+  }
+
+  async syncKnownReferences(id) {
+    id=String(id);
+    const previous=this.referenceJobs.get(id)||Promise.resolve();
+    const job=previous.catch(()=>{}).then(async()=>{
+      if(!this.fullCharacterIds.has(id))return;
+      for(const path of [...(this.referencePaths.get(id)||[])]) {
+        const file=this.app.vault.getAbstractFileByPath(path);
+        try {
+          if(!await this.syncCharacterReference(file,id))this.referencePaths.get(id)?.delete(path);
+        }catch(error){console.warn('Custom importer: current reference synchronization failed for '+path,error);}
+      }
+    });
+    this.referenceJobs.set(id,job);
+    try{await job;}finally{if(this.referenceJobs.get(id)===job)this.referenceJobs.delete(id);}
+  }
+
 
   sheetData(data) {
     const equipment=this.readTracker('dnd-custom-eq-'+data.char.id,{});
@@ -378,7 +632,7 @@ class CustomDnDBeyondImporter extends ImporterCore {
   }
 
   async fetchCharacter(id, force = false) {
-    if (!force && this.fullCharacterIds.has(id)) { const cached=this.charCache.get(id); await this.enrichCharacter(cached.char); return cached; }
+    if (!force && this.fullCharacterIds.has(id)) { const cached=this.charCache.get(id); await this.enrichCharacter(cached.char); this.scheduleReferenceSync(id); return cached; }
     if (this.pendingFetches.has(id)) return this.pendingFetches.get(id);
     const pending = (async () => {
       const response = await requestUrl({
@@ -388,8 +642,10 @@ class CustomDnDBeyondImporter extends ImporterCore {
       const character = response.json?.data;
       if (!character || String(character.id) !== id) throw new Error("Unexpected character response.");
       await this.enrichCharacter(character, force);
+      await this.enrichFeatures(character);
       const entry = this.cacheFullCharacter(character);
       await this.saveSettings();
+      await this.syncKnownReferences(id).catch(error=>console.warn("Custom importer: current reference refresh failed",error));
       return entry;
     })();
     this.pendingFetches.set(id, pending);
@@ -439,15 +695,21 @@ class CustomDnDBeyondImporter extends ImporterCore {
     const state=this.readTracker('dnd-custom-session-'+id,{});
     state.prepared ||= {}; state.freeUsed ||= {}; state.hitDice ||= {}; state.resources ||= {};
     // Ignore obsolete local capacity overrides; totals always come from class/import data.
-    state.slotMax = {}; state.pactMax = {}; state.pactUsed ||= {};
+    const importedUsed=slots=>Object.fromEntries(Object.values(slots||{}).filter(s=>s.used>0).map(s=>[s.level,Number(s.used)]));
+    state.slotMax = {}; state.pactMax = {}; state.pactUsed ||= importedUsed(data.char.pactMagic);
     const monk=(data.char.classes||[]).find(c=>c.definition?.name==='Monk' && c.level>=2);
-    if(monk)state.resources.monk={name:Rules.legacy(data.char)?'Ki':'Focus',max:monk.level,used:state.resources.monk?.used||0,reset:'short'};
-    for(const [source,list] of Object.entries(data.char.actions||{}))for(const action of list||[]){
-      const use=action?.limitedUse;if(!(use?.maxUses>0)||action.name==='Ki Points'&&monk)continue;
+    state.pendingUses ||= {};
+    const actions=Object.entries(data.char.actions||{}).flatMap(([source,list])=>(list||[]).filter(Boolean).map(action=>({source,action})));
+    const pool=actions.find(({action})=>/^(ki|focus) points?$/i.test(action.name))?.action;
+    if(monk)state.resources.monk={name:pool?.name.split(' ')[0]||(Rules.legacy(data.char)?'Ki':'Focus'),max:monk.level,
+      used:state.resources.monk?.used??pool?.limitedUse?.numberUsed??0,reset:'short'};
+    for(const {source,action} of actions){
+      const use=action.limitedUse;if(!(use?.maxUses>0)||action===pool&&monk)continue;
       const key='action:'+source+':'+action.id;
-      if(!state.resources[key])state.resources[key]={name:action.name,max:use.maxUses,used:use.numberUsed||0,reset:use.resetType===1?'short':use.resetType===2?'long':'manual'};
+      state.resources[key]={name:action.name,max:use.maxUses,used:state.resources[key]?.used??use.numberUsed??0,
+        reset:use.resetType===1?'short':use.resetType===2?'long':'manual'};
     }
-    return {profile,state,used:this.readTracker('dnd-custom-slots-'+id,{})};
+    return {profile,state,used:this.readTracker('dnd-custom-slots-'+id,importedUsed(data.char.spellSlots))};
   }
 
   saveLocalSession(data, local) {
@@ -461,23 +723,113 @@ class CustomDnDBeyondImporter extends ImporterCore {
   }
 
 
-  setLocalPrepared(data,key,value) {
-    const local=this.localSession(data),item=local.profile.spells.find(x=>x.key===key);
-    if(!item)throw Error('Spell is unavailable.');
-    if(item.spell.alwaysPrepared || !item.spell.definition.level)throw Error('This spell is always available.');
-    const c=(data.char.classes||[]).find(c=>c.id===item.sourceId);
-    const known=local.profile.spells.filter(x=>x.sourceId===item.sourceId&&x.spell.definition.level>0&&!x.spell.alwaysPrepared&&(local.state.prepared[x.key]??x.spell.prepared));
-    let limit=c?.definition?.spellRules?.levelPreparedSpellMaxes?.[c.level];
-    if(!limit && c && Rules.legacy(data.char) && ['Cleric','Druid','Wizard','Paladin'].includes(c.definition.name)) {
+  preparationSummary(data,local,sourceId) {
+    const c=(data.char.classes||[]).find(c=>c.id===sourceId);
+    const known=local.profile.spells.filter(x=>x.source==='class'&&x.sourceId===sourceId&&x.spell.definition.level>0&&!x.spell.alwaysPrepared&&(local.state.prepared[x.key]??x.spell.prepared));
+    const rules=[c?.subclassDefinition?.spellRules,c?.definition?.spellRules];
+    const maximum=field=>rules.map(r=>r?.[field]?.[c?.level]).find(n=>n>0);
+    let limit=maximum('levelPreparedSpellMaxes');
+    if(!limit && c && Rules.legacy({classes:[c]}) && ['Cleric','Druid','Wizard','Paladin'].includes(c.definition.name)) {
       const ability=c.definition.spellCastingAbilityId||5;
       limit=Math.max(1,Rules.mod(data.stats[Rules.ABILITIES[ability-1]])+(c.definition.name==='Paladin'?Math.floor(c.level/2):c.level));
     }
+    limit ||= maximum('levelSpellKnownMaxes');
+    return {c,known,limit};
+  }
+
+  setLocalPrepared(data,key,value) {
+    const local=this.localSession(data),item=local.profile.spells.find(x=>x.key===key);
+    if(!item)throw Error('Spell is unavailable.');
+    if(item.source!=='class'||item.spell.alwaysPrepared || !item.spell.definition.level)throw Error('This spell is always available.');
+    const {c,known,limit}=this.preparationSummary(data,local,item.sourceId);
     if(value && limit && !known.some(x=>x.key===key)&&known.length>=limit)throw Error('You can prepare '+limit+' '+c.definition.name+' spells, plus always-prepared spells. Unprepare one first.');
     this.trackerUndo(data,local);local.state.prepared[key]=value;this.saveLocalSession(data,local);
   }
 
-  castLocalSpell(data,key,source) {
-    const local=this.localSession(data),{profile,state,used}=local;
+  spellChoices(local,item) {
+    const {state,used,profile}=local,s=item.spell,level=s.definition.level||0,choices=[];
+    const limit=Number(s.limitedUse?.maxUses)||0;
+    if(limit>0){
+      const left=Math.max(0,limit-(state.freeUsed[item.key]??s.limitedUse.numberUsed??0));
+      choices.push({value:'free',label:'Free use ('+left+'/'+limit+')',left});
+    }
+    if(!level&&!limit)choices.push({value:'cantrip',label:'Cantrip',left:Infinity});
+    if(level)for(const [pool,maxima,counts] of [['slot',profile.slotMax,used],['pact',profile.pactMax,state.pactUsed]]){
+      for(const [n,max] of Object.entries(maxima)){
+        if(Number(n)<level||max<=0)continue;
+        const left=Math.max(0,max-(counts[n]||0));
+        choices.push({value:pool+':'+n,label:(pool==='pact'?'Pact level ':'Level ')+n+' slot ('+left+'/'+max+')',left});
+      }
+    }
+    return choices;
+  }
+
+  // A paid use survives redraws. Attack, damage and additional strikes share its payment.
+  cardUse(data,plan,step) {
+    const local=this.localSession(data),{state}=local;
+    const {id,spellKey,source,resourceKey,cost=1,name,strikes=1,hasEffect,hasAttack}=plan;
+    let active=state.pendingUses[id];
+    const spend=()=>{
+      if(spellKey)this.castLocalSpell(data,spellKey,source,local);
+      else{
+        const r=state.resources[resourceKey];
+        if(!r||r.max-r.used<cost)throw Error('Not enough '+(r?.name||'uses')+' remaining.');
+        this.trackerUndo(data,local);
+        r.used+=cost;
+        state.lastAction='Used '+name+' ('+(r.max-r.used)+'/'+r.max+' '+r.name+' left)';
+      }
+    };
+    if(strikes>1){
+      const taken=Rules.actionsTaken(active,strikes);
+      if(step==='reset')delete state.pendingUses[id];
+      else if(['attack','effect','use','linked'].includes(step)){
+        let link;
+        if(step==='linked'){
+          const base=this.characterActions(data.char,data.stats).find(a=>a.id===id);
+          link=base?.links?.find(l=>l.target===plan.target);
+          if(!link||base.strikes!==strikes||base.resourceKey!==resourceKey)throw Error('This interaction is unavailable.');
+          const reason=this.linkUnavailable(base,link,active);
+          if(reason)throw Error(reason);
+        }
+        if(taken>=strikes)throw Error('Reset the action counter first.');
+        const extra=link?.cost||0;
+        const pool=state.resources[resourceKey];
+        if(extra&&(!pool||pool.max-pool.used<extra+(active?0:cost)))throw Error('Not enough points for this strike.');
+        if(!active){
+          if(resourceKey||spellKey)spend();
+          else this.trackerUndo(data,local);
+        }
+        if(extra){
+          pool.used+=extra;
+          state.lastAction='Used '+link.feature+' ('+(pool.max-pool.used)+'/'+pool.max+' '+pool.name+' left)';
+        }
+        const links={...active?.links};
+        if(link)links[link.target]=(links[link.target]||0)+1;
+        const checkOnly=step==='attack'&&hasEffect;
+        state.pendingUses[id]={taken:taken+(checkOnly?0:1),links};
+      }else return;
+    }else if(step==='finish'){
+      delete state.pendingUses[id];
+    }else{
+      if(!active){
+        if(step==='miss')throw Error('No attack in progress.');
+        spend();
+        active={source,remaining:strikes,awaitingDamage:false};
+      }else if(step==='use'||active.source!==source)throw Error('Finish the current use first.');
+      if(step==='attack'&&active.awaitingDamage)throw Error('Resolve damage or mark a miss first.');
+      if(step==='attack'&&hasEffect)active.awaitingDamage=true;
+      else if(step!=='use'||(!hasAttack&&!hasEffect)){
+        active.remaining--;
+        active.awaitingDamage=false;
+      }
+      if(active.remaining>0)state.pendingUses[id]=active;
+      else delete state.pendingUses[id];
+    }
+    this.saveLocalSession(data,local);
+  }
+
+  castLocalSpell(data,key,source,transaction) {
+    const local=transaction||this.localSession(data),{profile,state,used}=local;
     const item=profile.spells.find(x=>x.key===key);if(!item)throw Error('Spell is no longer in the imported list.');
     const s=item.spell,d=s.definition||{},level=d.level||0;
     const prepared=s.alwaysPrepared||level===0||(state.prepared[key] ?? (s.prepared||item.source!=='class'));
@@ -494,7 +846,9 @@ class CustomDnDBeyondImporter extends ImporterCore {
     if(source==='free')state.freeUsed[key]=(state.freeUsed[key]??s.limitedUse.numberUsed??0)+1;
     else if(level>0){const [pool,n]=source.split(':');const counts=pool==='pact'?state.pactUsed:used;counts[n]=Number(counts[n]||0)+1;}
     if(d.concentration)state.concentration={key,name:d.name};
-    state.lastAction='Cast '+d.name+(level>0?' ('+source+')':'');this.saveLocalSession(data,local);
+    const payment=source==='free'?'free use':source.startsWith('pact:')?'Pact level '+source.slice(5):'Level '+source.slice(5);
+    state.lastAction='Cast '+d.name+(level>0?' ('+payment+')':'');
+    if(!transaction)this.saveLocalSession(data,local);
   }
 
 
@@ -536,6 +890,7 @@ class CustomDnDBeyondImporter extends ImporterCore {
   restLocalCharacter(data,kind,draft) {
     const local=this.localSession(data),{state,profile}=local;
     this.trackerUndo(data,local);
+    state.pendingUses={};
     if(kind==='short'&&draft){state.hitDice={...draft.hitDice};this.pluginState.set('dnd-custom-hp-'+data.char.id,JSON.stringify(draft.hp));}
     if(kind==='long') {
       local.used={};state.pactUsed={};state.concentration=null;state.exhaustion=Math.max(0,Number(state.exhaustion||0)-1);
@@ -574,8 +929,8 @@ class CustomDnDBeyondImporter extends ImporterCore {
     // Slot usage and concentration remain within Spellcasting; rest actions follow it.
     for(const [pool,base,over,counts] of [['slot',profile.slotMax,state.slotMax,used],['pact',profile.pactMax,state.pactMax,state.pactUsed]]) {
       for(const [level,maximum] of Object.entries({...base,...over}).filter(([,n])=>n>0)) {
-        const row=make('div',panel,undefined,'dndcustom-session-line');make('span',row,(pool==='pact'?'Pact ':'Level ')+level+': '+Math.max(0,maximum-(counts[level]||0))+'/'+maximum+' available');
-        for(let i=0;i<maximum;i++){const spent=i<Number(counts[level]||0);const b=button(row,spent?'●':'○',()=>change(l=>{const target=pool==='pact'?l.state.pactUsed:l.used;target[level]=Math.max(0,Math.min(maximum,Number(target[level]||0)+(spent?-1:1)));}));b.title=(spent?'Recover':'Spend')+' one '+pool+' slot at level '+level;b.setAttribute('aria-label',b.title);}
+        const row=make('div',panel,undefined,'dndcustom-session-line');make('span',row,(pool==='pact'?'Pact level ':'Level ')+level+' slots: '+Math.max(0,maximum-(counts[level]||0))+'/'+maximum+' available');
+        for(let i=0;i<maximum;i++){const spent=i<Number(counts[level]||0);const b=button(row,spent?'\u25cb':'\u25cf',()=>change(l=>{const target=pool==='pact'?l.state.pactUsed:l.used;target[level]=Math.max(0,Math.min(maximum,Number(target[level]||0)+(spent?-1:1)));}));b.title=(spent?'Recover':'Spend')+' one '+pool+' slot at level '+level;b.setAttribute('aria-label',b.title);}
       }
     }
     if(!Object.values({...profile.slotMax,...state.slotMax,...profile.pactMax,...state.pactMax}).some(n=>n>0))make('p',panel,'No spell slots are available from the imported class data.');
@@ -589,17 +944,8 @@ class CustomDnDBeyondImporter extends ImporterCore {
       const imported=Boolean(s.prepared||s.alwaysPrepared||item.source!=='class'||level===0),prepared=s.alwaysPrepared||level===0||(state.prepared[key]??imported);
       row.querySelector('.dndcustom-cs-spell-prep-dot')?.remove();
       const controls=make('div',row,undefined,'dndcustom-spell-controls');controls.addEventListener('click',e=>e.stopPropagation());
-      if(level>0&&item.source==='class'&&!s.alwaysPrepared){const label=make('label',controls);const input=make('input',label);input.type='checkbox';input.checked=prepared;input.setAttribute('aria-label','Prepare '+d.name);label.append(' Prepared');input.addEventListener('change',()=>{try{this.setLocalPrepared(data,key,input.checked);}catch(error){input.checked=!input.checked;new Notice(error.message);}this.notifySessionViews(data.char.id);});}
+      if(level>0&&item.source==='class'&&!s.alwaysPrepared){const label=make('label',controls);const input=make('input',label);input.type='checkbox';input.checked=prepared;input.setAttribute('aria-label','Prepare '+d.name);label.append(prepared?' Prepared':' Prepare');input.addEventListener('change',()=>{try{this.setLocalPrepared(data,key,input.checked);}catch(error){input.checked=!input.checked;new Notice(error.message);}this.notifySessionViews(data.char.id);});}
       else make('span',controls,level===0?'Cantrip':s.alwaysPrepared?'Always prepared':'Granted spell','dndcustom-session-status');
-      const source=make('select',controls);source.setAttribute('aria-label','Cast '+d.name+' using');
-      const option=(value,text)=>{const o=make('option',source,text);o.value=value;};
-      if(level===0)option('cantrip','No slot');
-      else {
-        const limit=Number(s.limitedUse?.maxUses)||0;if(limit>0){const left=Math.max(0,limit-(state.freeUsed[key]??s.limitedUse.numberUsed??0));if(left)option('free','Free use ('+left+'/'+limit+')');else make('span',controls,'Free use: 0/'+limit,'dndcustom-session-status');}
-        for(const [pool,base,over,counts] of [['slot',profile.slotMax,state.slotMax,used],['pact',profile.pactMax,state.pactMax,state.pactUsed]])for(const [n,max] of Object.entries({...base,...over}))if(Number(n)>=level&&max>0)option(pool+':'+n,(pool==='pact'?'Pact ':'Slot ')+n+' ('+Math.max(0,max-(counts[n]||0))+' left)');
-      }
-      if(level===0)source.hidden=true;
-      const cast=button(controls,'Cast',()=>this.castLocalSpell(data,key,source.value));cast.disabled=!prepared||!source.options.length;
       row.classList.toggle('dndcustom-spell-unprepared',!prepared);
     });
     this.sessionViews ||= new Map();const views=this.sessionViews.get(String(data.char.id))||new Set();this.sessionViews.set(String(data.char.id),views);views.add(rerender);
@@ -792,7 +1138,6 @@ class CustomDnDBeyondImporter extends ImporterCore {
 
   async renderPlayerStatblock(source, el, context = {}) {
     const id = source.match(/^\s*charId\s*:\s*(\d+)\s*$/m)?.[1];
-    const rewriteNote = /^\s*refreshMode\s*:\s*note\s*$/m.test(source);
     const frame = el.createDiv({ cls: "dndcustom-player-statblock dnd-book" });
     frame.setAttr("role", "group");
     frame.setAttr("aria-label", "Interactive player character stat block");
@@ -845,14 +1190,11 @@ class CustomDnDBeyondImporter extends ImporterCore {
         }
         const header = content.querySelector(".dndcustom-mm-tools") || content.querySelector(".dndcustom-cs-header");
         const refresh = header.createEl("button", { cls: "dndcustom-refresh-btn", text: "Refresh" });
-        refresh.setAttr("title", rewriteNote ? "Re-import this generated character note" : "Refresh character data without changing your note");
+        refresh.setAttr("title", "Refresh character data and synchronize the current Markdown reference; preserve your notes");
         refresh.addEventListener("click", async () => {
           refresh.disabled = true;
           try {
-            if (rewriteNote) {
-              await this.importCharacter(id);
-              await render();
-            } else await render(true);
+            await render(true);
           } catch (error) {
             new Notice(error.message || "Character refresh failed.");
           } finally {
@@ -861,6 +1203,9 @@ class CustomDnDBeyondImporter extends ImporterCore {
         });
         };
         sheet.afterRender();
+        // Register newly opened cards and create/update the reference automatically.
+        const file=context.sourcePath&&this.app.vault.getAbstractFileByPath(context.sourcePath);
+        if(file && !disposed) await this.discoverReferenceFile(file).catch(error=>console.warn('Custom importer: could not inspect current reference',error));
       } catch (error) {
         if (disposed) return;
         releaseSheet();
@@ -933,13 +1278,25 @@ class CustomDnDBeyondImporter extends ImporterCore {
     const entry = id && this.charCache.get(id);
     if (entry?.char) {
       await this.enrichCharacter(entry.char);
+      await this.enrichFeatures(entry.char);
       this.fullCharacterIds.add(id);
       await this.saveSettings();
+      await this.discoverCharacterReferences();
+      await this.syncKnownReferences(id);
     }
     return result;
   }
 
   async onunload() {
+    this.referenceStopping=true;
+    for(const job of this.featureJobs)job.abort();
+    const pendingReferenceIds=[...this.referenceTimers.keys()];
+    for(const timer of this.referenceTimers.values())clearTimeout(timer);
+    this.referenceTimers.clear();
+    await Promise.all(pendingReferenceIds.map(id=>this.syncKnownReferences(id).catch(error=>console.warn("Custom importer: final reference sync failed",error))));
+    await Promise.allSettled([...this.referenceJobs.values()]);
+    Compendium.cancelImport(this);
+    Account.close(this);
     if (this.saveTimer !== null) clearTimeout(this.saveTimer);
     this.saveTimer = null;
     await this.saveSettings();

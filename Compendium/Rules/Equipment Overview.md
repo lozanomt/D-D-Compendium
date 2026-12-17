@@ -29,14 +29,13 @@ kind: "Rules"
 > >
 > > #### Coin Values
 > >
-> > ```text
-> > Coin                          Value in GP
-> > Copper Piece (CP)                1/100
-> > Silver Piece (SP)                 1/10
-> > Electrum Piece (EP)               1/2
-> > Gold Piece (GP)                    1
-> > Platinum Piece (PP)               10
-> > ```
+> > | Coin | Value in GP |
+> > | --- | --- |
+> > | Copper Piece (CP) | 1/100 |
+> > | Silver Piece (SP) | 1/10 |
+> > | Electrum Piece (EP) | 1/2 |
+> > | Gold Piece (GP) | 1 |
+> > | Platinum Piece (PP) | 10 |
 > >
 > > #### Weapons
 > >
@@ -130,55 +129,50 @@ kind: "Rules"
 > >
 > > #### Weapons
 > >
-> > ```text
-> > Name                 Damage              Properties                                           Mastery     Weight       Cost
-> > Simple Melee Weapons
-> >   Club               1d4 Bludgeoning    Light                                                 Slow            2 lb.     1 SP
-> >   Dagger             1d4 Piercing       Finesse, Light, Thrown (Range 20/60)                  Nick            1 lb.    2 GP
-> >   Greatclub          1d8 Bludgeoning    Two-Handed                                            Push          10 lb.      2 SP
-> >   Handaxe            1d6 Slashing       Light, Thrown (Range 20/60)                           Vex             2 lb.    5 GP
-> >   Javelin            1d6 Piercing       Thrown (Range 30/120)                                 Slow            2 lb.     5 SP
-> >   Light Hammer       1d4 Bludgeoning    Light, Thrown (Range 20/60)                           Nick            2 lb.    2 GP
-> >   Mace               1d6 Bludgeoning    —                                                     Sap             4 lb.    5 GP
-> >   Quarterstaff       1d6 Bludgeoning    Versatile (1d8)                                       Topple          4 lb.     2 SP
-> >   Sickle             1d4 Slashing       Light                                                 Nick            2 lb.    1 GP
-> >   Spear              1d6 Piercing       Thrown (Range 20/60), Versatile (1d8)                 Sap             3 lb.    1 GP
-> > Simple Ranged Weapons
-> >   Dart               1d4 Piercing       Finesse, Thrown (Range 20/60)                         Vex           1/4 lb.    5 CP
-> >   Light Crossbow     1d8 Piercing       Ammunition (Range 80/320; Bolt), Loading,             Slow            5 lb.   25 GP
-> >                                         Two-Handed
-> >   Shortbow           1d6 Piercing       Ammunition (Range 80/320; Arrow), Two-Handed          Vex             2 lb.   25 GP
-> >   Sling              1d4 Bludgeoning    Ammunition (Range 30/120; Bullet)                     Slow             —        1 SP
-> > Martial Melee Weapons
-> >   Battleaxe          1d8 Slashing       Versatile (1d10)                                      Topple          4 lb.   10 GP
-> >   Flail              1d8 Bludgeoning    —                                                     Sap             2 lb.   10 GP
-> >   Glaive             1d10 Slashing      Heavy, Reach, Two-Handed                              Graze           6 lb.   20 GP
-> >   Greataxe           1d12 Slashing      Heavy, Two-Handed                                     Cleave          7 lb.   30 GP
-> >   Greatsword         2d6 Slashing       Heavy, Two-Handed                                     Graze           6 lb.   50 GP
-> >   Halberd            1d10 Slashing      Heavy, Reach, Two-Handed                              Cleave          6 lb.   20 GP
-> >   Lance              1d10 Piercing      Heavy, Reach, Two-Handed (unless mounted)             Topple          6 lb.   10 GP
-> >   Longsword          1d8 Slashing       Versatile (1d10)                                      Sap             3 lb.   15 GP
-> >   Maul               2d6 Bludgeoning    Heavy, Two-Handed                                     Topple        10 lb.    10 GP
-> >   Morningstar        1d8 Piercing       —                                                     Sap             4 lb.   15 GP
-> >   Pike               1d10 Piercing      Heavy, Reach, Two-Handed                              Push          18 lb.     5 GP
-> >   Rapier             1d8 Piercing       Finesse                                               Vex             2 lb.   25 GP
-> >   Scimitar           1d6 Slashing       Finesse, Light                                        Nick            3 lb.   25 GP
-> >   Shortsword         1d6 Piercing       Finesse, Light                                        Vex             2 lb.   10 GP
-> >   Trident            1d8 Piercing       Thrown (Range 20/60), Versatile (1d10)                Topple          4 lb.    5 GP
-> >   Warhammer          1d8 Bludgeoning    Versatile (1d10)                                      Push            5 lb.   15 GP
-> >   War Pick           1d8 Piercing       Versatile (1d10)                                      Sap             2 lb.    5 GP
-> >   Whip               1d4 Slashing       Finesse, Reach                                        Slow            3 lb.    2 GP
-> > Martial Ranged Weapons
-> >   Blowgun            1 Piercing         Ammunition (Range 25/100; Needle), Loading            Vex             1 lb.   10 GP
-> >   Hand Crossbow      1d6 Piercing       Ammunition (Range 30/120; Bolt), Light, Loading       Vex             3 lb.   75 GP
-> >   Heavy Crossbow     1d10 Piercing      Ammunition (Range 100/400; Bolt), Heavy, Loading,     Push          18 lb.    50 GP
-> >                                         Two-Handed
-> >   Longbow            1d8 Piercing       Ammunition (Range 150/600; Arrow), Heavy,             Slow            2 lb.   50 GP
-> >                                         Two-Handed
-> >   Musket             1d12 Piercing      Ammunition (Range 40/120; Bullet), Loading,           Slow          10 lb.   500 GP
-> >                                         Two-Handed
-> >   Pistol             1d10 Piercing      Ammunition (Range 30/90; Bullet), Loading             Vex             3 lb.  250 GP
-> > ```
+> > | Name | Damage | Properties | Mastery | Weight | Cost |
+> > | --- | --- | --- | --- | --- | --- |
+> > | Simple Melee Weapons |  |  |  |  |  |
+> > | Club | 1d4 Bludgeoning | Light | Slow | 2 lb. | 1 SP |
+> > | Dagger | 1d4 Piercing | Finesse, Light, Thrown (Range 20/60) | Nick | 1 lb. | 2 GP |
+> > | Greatclub | 1d8 Bludgeoning | Two-Handed | Push | 10 lb. | 2 SP |
+> > | Handaxe | 1d6 Slashing | Light, Thrown (Range 20/60) | Vex | 2 lb. | 5 GP |
+> > | Javelin | 1d6 Piercing | Thrown (Range 30/120) | Slow | 2 lb. | 5 SP |
+> > | Light Hammer | 1d4 Bludgeoning | Light, Thrown (Range 20/60) | Nick | 2 lb. | 2 GP |
+> > | Mace | 1d6 Bludgeoning | — | Sap | 4 lb. | 5 GP |
+> > | Quarterstaff | 1d6 Bludgeoning | Versatile (1d8) | Topple | 4 lb. | 2 SP |
+> > | Sickle | 1d4 Slashing | Light | Nick | 2 lb. | 1 GP |
+> > | Spear | 1d6 Piercing | Thrown (Range 20/60), Versatile (1d8) | Sap | 3 lb. | 1 GP |
+> > | Simple Ranged Weapons |  |  |  |  |  |
+> > | Dart | 1d4 Piercing | Finesse, Thrown (Range 20/60) | Vex | 1/4 lb. | 5 CP |
+> > | Light Crossbow | 1d8 Piercing | Ammunition (Range 80/320; Bolt), Loading, Two-Handed | Slow | 5 lb. | 25 GP |
+> > | Shortbow | 1d6 Piercing | Ammunition (Range 80/320; Arrow), Two-Handed | Vex | 2 lb. | 25 GP |
+> > | Sling | 1d4 Bludgeoning | Ammunition (Range 30/120; Bullet) | Slow | — | 1 SP |
+> > | Martial Melee Weapons |  |  |  |  |  |
+> > | Battleaxe | 1d8 Slashing | Versatile (1d10) | Topple | 4 lb. | 10 GP |
+> > | Flail | 1d8 Bludgeoning | — | Sap | 2 lb. | 10 GP |
+> > | Glaive | 1d10 Slashing | Heavy, Reach, Two-Handed | Graze | 6 lb. | 20 GP |
+> > | Greataxe | 1d12 Slashing | Heavy, Two-Handed | Cleave | 7 lb. | 30 GP |
+> > | Greatsword | 2d6 Slashing | Heavy, Two-Handed | Graze | 6 lb. | 50 GP |
+> > | Halberd | 1d10 Slashing | Heavy, Reach, Two-Handed | Cleave | 6 lb. | 20 GP |
+> > | Lance | 1d10 Piercing | Heavy, Reach, Two-Handed (unless mounted) | Topple | 6 lb. | 10 GP |
+> > | Longsword | 1d8 Slashing | Versatile (1d10) | Sap | 3 lb. | 15 GP |
+> > | Maul | 2d6 Bludgeoning | Heavy, Two-Handed | Topple | 10 lb. | 10 GP |
+> > | Morningstar | 1d8 Piercing | — | Sap | 4 lb. | 15 GP |
+> > | Pike | 1d10 Piercing | Heavy, Reach, Two-Handed | Push | 18 lb. | 5 GP |
+> > | Rapier | 1d8 Piercing | Finesse | Vex | 2 lb. | 25 GP |
+> > | Scimitar | 1d6 Slashing | Finesse, Light | Nick | 3 lb. | 25 GP |
+> > | Shortsword | 1d6 Piercing | Finesse, Light | Vex | 2 lb. | 10 GP |
+> > | Trident | 1d8 Piercing | Thrown (Range 20/60), Versatile (1d10) | Topple | 4 lb. | 5 GP |
+> > | Warhammer | 1d8 Bludgeoning | Versatile (1d10) | Push | 5 lb. | 15 GP |
+> > | War Pick | 1d8 Piercing | Versatile (1d10) | Sap | 2 lb. | 5 GP |
+> > | Whip | 1d4 Slashing | Finesse, Reach | Slow | 3 lb. | 2 GP |
+> > | Martial Ranged Weapons |  |  |  |  |  |
+> > | Blowgun | 1 Piercing | Ammunition (Range 25/100; Needle), Loading | Vex | 1 lb. | 10 GP |
+> > | Hand Crossbow | 1d6 Piercing | Ammunition (Range 30/120; Bolt), Light, Loading | Vex | 3 lb. | 75 GP |
+> > | Heavy Crossbow | 1d10 Piercing | Ammunition (Range 100/400; Bolt), Heavy, Loading, Two-Handed | Push | 18 lb. | 50 GP |
+> > | Longbow | 1d8 Piercing | Ammunition (Range 150/600; Arrow), Heavy, Two-Handed | Slow | 2 lb. | 50 GP |
+> > | Musket | 1d12 Piercing | Ammunition (Range 40/120; Bullet), Loading, Two-Handed | Slow | 10 lb. | 500 GP |
+> > | Pistol | 1d10 Piercing | Ammunition (Range 30/90; Bullet), Loading | Vex | 3 lb. | 250 GP |
 > >
 > > #### Armor
 > >
@@ -204,26 +198,25 @@ kind: "Rules"
 > >
 > > #### Armor
 > >
-> > ```text
-> > Armor                          Armor Class (AC)               Strength         Stealth            Weight        Cost
-> > Light Armor (1 Minute to Don or Doff)
-> >   Padded Armor                 11 + Dex modifier              —                Disadvantage          8 lb.      5 GP
-> >   Leather Armor                11 + Dex modifier              —                —                    10 lb.     10 GP
-> >   Studded Leather Armor        12 + Dex modifier              —                —                    13 lb.     45 GP
-> > Medium Armor (5 Minutes to Don and 1 Minute to Doff)
-> >   Hide Armor                   12 + Dex modifier (max 2)      —                —                    12 lb.     10 GP
-> >   Chain Shirt                  13 + Dex modifier (max 2)      —                —                    20 lb.     50 GP
-> >   Scale Mail                   14 + Dex modifier (max 2)      —                Disadvantage         45 lb.     50 GP
-> >   Breastplate                  14 + Dex modifier (max 2)      —                —                    20 lb.    400 GP
-> >   Half Plate Armor             15 + Dex modifier (max 2)      —                Disadvantage         40 lb.    750 GP
-> > Heavy Armor (10 Minutes to Don and 5 Minutes to Doff)
-> >   Ring Mail                    14                             —                Disadvantage         40 lb.     30 GP
-> >   Chain Mail                   16                             Str 13           Disadvantage         55 lb.     75 GP
-> >   Splint Armor                 17                             Str 15           Disadvantage         60 lb.    200 GP
-> >   Plate Armor                  18                             Str 15           Disadvantage         65 lb.  1,500 GP
-> > Shield (Utilize Action to Don or Doff)
-> >   Shield                       +2                             —                —                     6 lb.     10 GP
-> > ```
+> > | Armor | Armor Class (AC) | Strength | Stealth | Weight | Cost |
+> > | --- | --- | --- | --- | --- | --- |
+> > | Light Armor (1 Minute to Don or Doff) |  |  |  |  |  |
+> > | Padded Armor | 11 + Dex modifier | — | Disadvantage | 8 lb. | 5 GP |
+> > | Leather Armor | 11 + Dex modifier | — | — | 10 lb. | 10 GP |
+> > | Studded Leather Armor | 12 + Dex modifier | — | — | 13 lb. | 45 GP |
+> > | Medium Armor (5 Minutes to Don and 1 Minute to Doff) |  |  |  |  |  |
+> > | Hide Armor | 12 + Dex modifier (max 2) | — | — | 12 lb. | 10 GP |
+> > | Chain Shirt | 13 + Dex modifier (max 2) | — | — | 20 lb. | 50 GP |
+> > | Scale Mail | 14 + Dex modifier (max 2) | — | Disadvantage | 45 lb. | 50 GP |
+> > | Breastplate | 14 + Dex modifier (max 2) | — | — | 20 lb. | 400 GP |
+> > | Half Plate Armor | 15 + Dex modifier (max 2) | — | Disadvantage | 40 lb. | 750 GP |
+> > | Heavy Armor (10 Minutes to Don and 5 Minutes to Doff) |  |  |  |  |  |
+> > | Ring Mail | 14 | — | Disadvantage | 40 lb. | 30 GP |
+> > | Chain Mail | 16 | Str 13 | Disadvantage | 55 lb. | 75 GP |
+> > | Splint Armor | 17 | Str 15 | Disadvantage | 60 lb. | 200 GP |
+> > | Plate Armor | 18 | Str 15 | Disadvantage | 65 lb. | 1,500 GP |
+> > | Shield (Utilize Action to Don or Doff) |  |  |  |  |  |
+> > | Shield | +2 | — | — | 6 lb. | 10 GP |
 > >
 > > #### Tools
 > >
@@ -253,106 +246,103 @@ kind: "Rules"
 > >
 > > #### Adventuring Gear
 > >
-> > ```text
-> > Item                               Weight         Cost
-> > Acid                                   1 lb.     25 GP
-> > Alchemist’s Fire                       1 lb.     50 GP
-> > Ammunition                           Varies      Varies
-> > Antitoxin                                —       50 GP
-> > Arcane Focus                         Varies      Varies
-> > Backpack                               5 lb.      2 GP
-> > Ball Bearings                          2 lb.      1 GP
-> > Barrel                                70 lb.      2 GP
-> > Basket                                 2 lb.       4 SP
-> > Bedroll                                7 lb.      1 GP
-> > Bell                                     —        1 GP
-> > Blanket                                3 lb.       5 SP
-> > Block and Tackle                       5 lb.      1 GP
-> > Book                                   5 lb.     25 GP
-> > Bottle, Glass                          2 lb.      2 GP
-> > Bucket                                 2 lb.      5 CP
-> > Burglar’s Pack                        42 lb.     16 GP
-> > Caltrops                               2 lb.      1 GP
-> > Candle                                   —        1 CP
-> > Case, Crossbow Bolt                    1 lb.      1 GP
-> > Case, Map or Scroll                    1 lb.      1 GP
-> > Chain                                 10 lb.      5 GP
-> > Chest                                 25 lb.      5 GP
-> > Climber’s Kit                         12 lb.     25 GP
-> > Clothes, Fine                          6 lb.     15 GP
-> > Clothes, Traveler’s                    4 lb.      2 GP
-> > Component Pouch                        2 lb.     25 GP
-> > Costume                                4 lb.      5 GP
-> > Crowbar                                5 lb.      2 GP
-> > Diplomat’s Pack                       39 lb.     39 GP
-> > Druidic Focus                        Varies      Varies
-> > Dungeoneer’s Pack                     55 lb.     12 GP
-> > Entertainer’s Pack                  58½ lb.      40 GP
-> > Explorer’s Pack                       55 lb.     10 GP
-> > Flask                                  1 lb.      2 CP
-> > Grappling Hook                         4 lb.      2 GP
-> > Healer’s Kit                           3 lb.      5 GP
-> > Holy Symbol                          Varies      Varies
-> > Holy Water                             1 lb.     25 GP
-> > Hunting Trap                          25 lb.      5 GP
-> > Ink                                      —       10 GP
-> > ```
+> > | Item | Weight | Cost |
+> > | --- | --- | --- |
+> > | Acid | 1 lb. | 25 GP |
+> > | Alchemist’s Fire | 1 lb. | 50 GP |
+> > | Ammunition | Varies | Varies |
+> > | Antitoxin | — | 50 GP |
+> > | Arcane Focus | Varies | Varies |
+> > | Backpack | 5 lb. | 2 GP |
+> > | Ball Bearings | 2 lb. | 1 GP |
+> > | Barrel | 70 lb. | 2 GP |
+> > | Basket | 2 lb. | 4 SP |
+> > | Bedroll | 7 lb. | 1 GP |
+> > | Bell | — | 1 GP |
+> > | Blanket | 3 lb. | 5 SP |
+> > | Block and Tackle | 5 lb. | 1 GP |
+> > | Book | 5 lb. | 25 GP |
+> > | Bottle, Glass | 2 lb. | 2 GP |
+> > | Bucket | 2 lb. | 5 CP |
+> > | Burglar’s Pack | 42 lb. | 16 GP |
+> > | Caltrops | 2 lb. | 1 GP |
+> > | Candle | — | 1 CP |
+> > | Case, Crossbow Bolt | 1 lb. | 1 GP |
+> > | Case, Map or Scroll | 1 lb. | 1 GP |
+> > | Chain | 10 lb. | 5 GP |
+> > | Chest | 25 lb. | 5 GP |
+> > | Climber’s Kit | 12 lb. | 25 GP |
+> > | Clothes, Fine | 6 lb. | 15 GP |
+> > | Clothes, Traveler’s | 4 lb. | 2 GP |
+> > | Component Pouch | 2 lb. | 25 GP |
+> > | Costume | 4 lb. | 5 GP |
+> > | Crowbar | 5 lb. | 2 GP |
+> > | Diplomat’s Pack | 39 lb. | 39 GP |
+> > | Druidic Focus | Varies | Varies |
+> > | Dungeoneer’s Pack | 55 lb. | 12 GP |
+> > | Entertainer’s Pack | 58½ lb. | 40 GP |
+> > | Explorer’s Pack | 55 lb. | 10 GP |
+> > | Flask | 1 lb. | 2 CP |
+> > | Grappling Hook | 4 lb. | 2 GP |
+> > | Healer’s Kit | 3 lb. | 5 GP |
+> > | Holy Symbol | Varies | Varies |
+> > | Holy Water | 1 lb. | 25 GP |
+> > | Hunting Trap | 25 lb. | 5 GP |
+> > | Ink | — | 10 GP |
 > >
-> > ```text
-> > Item                                Weight        Cost
-> > Ink Pen                                  —        2 CP
-> > Jug                                    4 lb.      2 CP
-> > Ladder                                25 lb.       1 SP
-> > Lamp                                   1 lb.       5 SP
-> > Lantern, Bullseye                      2 lb.     10 GP
-> > Lantern, Hooded                        2 lb.      5 GP
-> > Lock                                   1 lb.     10 GP
-> > Magnifying Glass                         —     100 GP
-> > Manacles                               6 lb.      2 GP
-> > Map                                      —        1 GP
-> > Mirror                               1/2 lb.      5 GP
-> > Net                                    3 lb.      1 GP
-> > Oil                                    1 lb.       1 SP
-> > Paper                                    —         2 SP
-> > Parchment                                —         1 SP
-> > Perfume                                  —        5 GP
-> > Poison, Basic                            —     100 GP
-> > Pole                                   7 lb.      5 CP
-> > Pot, Iron                             10 lb.      2 GP
-> > Potion of Healing                    1/2 lb.     50 GP
-> > Pouch                                  1 lb.       5 SP
-> > Priest’s Pack                         29 lb.     33 GP
-> > Quiver                                 1 lb.      1 GP
-> > Ram, Portable                         35 lb.      4 GP
-> > Rations                                2 lb.       5 SP
-> > Robe                                   4 lb.      1 GP
-> > Rope                                   5 lb.      1 GP
-> > Sack                                 1/2 lb.      1 CP
-> > Scholar’s Pack                        22 lb.     40 GP
-> > Shovel                                 5 lb.      2 GP
-> > Signal Whistle                           —        5 CP
-> > Spell Scroll (Cantrip)                   —       30 GP
-> > Spell Scroll (Level 1)                   —       50 GP
-> > Spikes, Iron                           5 lb.      1 GP
-> > Spyglass                               1 lb.  1,000 GP
-> > String                                   —         1 SP
-> > Tent                                  20 lb.      2 GP
-> > Tinderbox                              1 lb.       5 SP
-> > Torch                                  1 lb.      1 CP
-> > Vial                                     —        1 GP
-> > Waterskin                         5 lb. (full)     2 SP
-> > ```
+> > | Item | Weight | Cost |
+> > | --- | --- | --- |
+> > | Ink Pen | — | 2 CP |
+> > | Jug | 4 lb. | 2 CP |
+> > | Ladder | 25 lb. | 1 SP |
+> > | Lamp | 1 lb. | 5 SP |
+> > | Lantern, Bullseye | 2 lb. | 10 GP |
+> > | Lantern, Hooded | 2 lb. | 5 GP |
+> > | Lock | 1 lb. | 10 GP |
+> > | Magnifying Glass | — | 100 GP |
+> > | Manacles | 6 lb. | 2 GP |
+> > | Map | — | 1 GP |
+> > | Mirror | 1/2 lb. | 5 GP |
+> > | Net | 3 lb. | 1 GP |
+> > | Oil | 1 lb. | 1 SP |
+> > | Paper | — | 2 SP |
+> > | Parchment | — | 1 SP |
+> > | Perfume | — | 5 GP |
+> > | Poison, Basic | — | 100 GP |
+> > | Pole | 7 lb. | 5 CP |
+> > | Pot, Iron | 10 lb. | 2 GP |
+> > | Potion of Healing | 1/2 lb. | 50 GP |
+> > | Pouch | 1 lb. | 5 SP |
+> > | Priest’s Pack | 29 lb. | 33 GP |
+> > | Quiver | 1 lb. | 1 GP |
+> > | Ram, Portable | 35 lb. | 4 GP |
+> > | Rations | 2 lb. | 5 SP |
+> > | Robe | 4 lb. | 1 GP |
+> > | Rope | 5 lb. | 1 GP |
+> > | Sack | 1/2 lb. | 1 CP |
+> > | Scholar’s Pack | 22 lb. | 40 GP |
+> > | Shovel | 5 lb. | 2 GP |
+> > | Signal Whistle | — | 5 CP |
+> > | Spell Scroll (Cantrip) | — | 30 GP |
+> > | Spell Scroll (Level 1) | — | 50 GP |
+> > | Spikes, Iron | 5 lb. | 1 GP |
+> > | Spyglass | 1 lb. | 1,000 GP |
+> > | String | — | 1 SP |
+> > | Tent | 20 lb. | 2 GP |
+> > | Tinderbox | 1 lb. | 5 SP |
+> > | Torch | 1 lb. | 1 CP |
+> > | Vial | — | 1 GP |
+> > | Waterskin | 5 lb. (full) | 2 SP |
 > >
 > > #### Ammunition
 > >
-> > ```text
-> > Type              Amount     Storage    Weight    Cost
-> > Arrows               20      Quiver        1 lb.  1 GP
-> > Bolts                20      Case        1½ lb.   1 GP
-> > Bullets, Firearm     10      Pouch         2 lb.  3 GP
-> > Bullets, Sling       20      Pouch       1½ lb.   4 CP
-> > Needles              50      Pouch         1 lb.  1 GP
-> > ```
+> > | Type | Amount | Storage | Weight | Cost |
+> > | --- | --- | --- | --- | --- |
+> > | Arrows | 20 | Quiver | 1 lb. | 1 GP |
+> > | Bolts | 20 | Case | 1½ lb. | 1 GP |
+> > | Bullets, Firearm | 10 | Pouch | 2 lb. | 3 GP |
+> > | Bullets, Sling | 20 | Pouch | 1½ lb. | 4 CP |
+> > | Needles | 50 | Pouch | 1 lb. | 1 GP |
 > >
 > > #### Mounts and Vehicles
 > >
@@ -372,34 +362,32 @@ kind: "Rules"
 > >
 > > #### Mounts and Other Animals
 > >
-> > ```text
-> > Item                   Carrying Capacity        Cost
-> > Camel                       450 lb.            50 GP
-> > Elephant                   1,320 lb.          200 GP
-> > Horse, Draft                540 lb.            50 GP
-> > Horse, Riding               480 lb.             75 GP
-> > Mastiff                      195 lb.           25 GP
-> > Mule                        420 lb.              8 GP
-> > Pony                        225 lb.            30 GP
-> > Warhorse                    540 lb.           400 GP
-> > ```
+> > | Item | Carrying Capacity | Cost |
+> > | --- | --- | --- |
+> > | Camel | 450 lb. | 50 GP |
+> > | Elephant | 1,320 lb. | 200 GP |
+> > | Horse, Draft | 540 lb. | 50 GP |
+> > | Horse, Riding | 480 lb. | 75 GP |
+> > | Mastiff | 195 lb. | 25 GP |
+> > | Mule | 420 lb. | 8 GP |
+> > | Pony | 225 lb. | 30 GP |
+> > | Warhorse | 540 lb. | 400 GP |
 > >
 > > #### Tack, Harness, and Drawn Vehicles
 > >
-> > ```text
-> > Item                             Weight           Cost
-> > Carriage                           600 lb.      100 GP
-> > Cart                               200 lb.       15 GP
-> > Chariot                            100 lb.      250 GP
-> > Feed per day                        10 lb.        5 CP
-> > Saddle
-> >   Exotic                            40 lb.       60 GP
-> >   Military                          30 lb.       20 GP
-> >   Riding                            25 lb.       10 GP
-> > Sled                               300 lb.       20 GP
-> > Stabling per day                       —           5 SP
-> > Wagon                              400 lb.       35 GP
-> > ```
+> > | Item | Weight | Cost |
+> > | --- | --- | --- |
+> > | Carriage | 600 lb. | 100 GP |
+> > | Cart | 200 lb. | 15 GP |
+> > | Chariot | 100 lb. | 250 GP |
+> > | Feed per day | 10 lb. | 5 CP |
+> > | Saddle |  |  |
+> > | Exotic | 40 lb. | 60 GP |
+> > | Military | 30 lb. | 20 GP |
+> > | Riding | 25 lb. | 10 GP |
+> > | Sled | 300 lb. | 20 GP |
+> > | Stabling per day | — | 5 SP |
+> > | Wagon | 400 lb. | 35 GP |
 > >
 > > #### Large Vehicles
 > >
@@ -411,16 +399,15 @@ kind: "Rules"
 > >
 > > #### Airborne and Waterborne Vehicles
 > >
-> > ```text
-> > Ship              Speed     Crew     Passengers    Cargo (Tons)     AC       HP     Damage Threshold            Cost
-> > Airship           8 mph      10           20             1          13      300              —             40,000 GP
-> > Galley            4 mph      80           —             150         15      500              20            30,000 GP
-> > Keelboat          1 mph       1           6             1/2         15      100              10             3,000 GP
-> > Longship          3 mph      40          150             10         15      300              15            10,000 GP
-> > Rowboat         1½ mph        1           3              —          11       50              —                 50 GP
-> > Sailing Ship      2 mph      20          20             100         15      300              15            10,000 GP
-> > Warship         2½ mph       60          60             200         15      500              20            25,000 GP
-> > ```
+> > | Ship | Speed | Crew | Passengers | Cargo (Tons) | AC | HP | Damage Threshold | Cost |
+> > | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+> > | Airship | 8 mph | 10 | 20 | 1 | 13 | 300 | — | 40,000 GP |
+> > | Galley | 4 mph | 80 | — | 150 | 15 | 500 | 20 | 30,000 GP |
+> > | Keelboat | 1 mph | 1 | 6 | 1/2 | 15 | 100 | 10 | 3,000 GP |
+> > | Longship | 3 mph | 40 | 150 | 10 | 15 | 300 | 15 | 10,000 GP |
+> > | Rowboat | 1½ mph | 1 | 3 | — | 11 | 50 | — | 50 GP |
+> > | Sailing Ship | 2 mph | 20 | 20 | 100 | 15 | 300 | 15 | 10,000 GP |
+> > | Warship | 2½ mph | 60 | 60 | 200 | 15 | 500 | 20 | 25,000 GP |
 > >
 > > #### Crew
 > >
@@ -514,16 +501,15 @@ kind: "Rules"
 > >
 > > #### Spellcasting Services
 > >
-> > ```text
-> > Spell Level    Availability                     Cost
-> >   Cantrip      Village, town, or city          30 GP
-> >      1         Village, town, or city          50 GP
-> >      2         Village, town, or city        200 GP
-> >      3         Town or city only             300 GP
-> >    4–5         Town or city only           2,000 GP
-> >    6–8         City only                  20,000 GP
-> >      9         City only                 100,000 GP
-> > ```
+> > | Spell Level | Availability | Cost |
+> > | --- | --- | --- |
+> > | Cantrip | Village, town, or city | 30 GP |
+> > | 1 | Village, town, or city | 50 GP |
+> > | 2 | Village, town, or city | 200 GP |
+> > | 3 | Town or city only | 300 GP |
+> > | 4–5 | Town or city only | 2,000 GP |
+> > | 6–8 | City only | 20,000 GP |
+> > | 9 | City only | 100,000 GP |
 > >
 > > #### Magic Items
 > >
@@ -613,19 +599,18 @@ kind: "Rules"
 > >
 > > #### Spell Scroll Costs
 > >
-> > ```text
-> > Spell Level         Time                   Cost
-> >   Cantrip           1 day                 15 GP
-> >      1              1 day                 25 GP
-> >      2              3 days               100 GP
-> >      3              5 days               150 GP
-> >      4             10 days             1,000 GP
-> >      5             25 days             1,500 GP
-> >      6             40 days            10,000 GP
-> >      7             50 days            12,500 GP
-> >      8             60 days            15,000 GP
-> >      9            120 days            50,000 GP
-> > ```
+> > | Spell Level | Time | Cost |
+> > | --- | --- | --- |
+> > | Cantrip | 1 day | 15 GP |
+> > | 1 | 1 day | 25 GP |
+> > | 2 | 3 days | 100 GP |
+> > | 3 | 5 days | 150 GP |
+> > | 4 | 10 days | 1,000 GP |
+> > | 5 | 25 days | 1,500 GP |
+> > | 6 | 40 days | 10,000 GP |
+> > | 7 | 50 days | 12,500 GP |
+> > | 8 | 60 days | 15,000 GP |
+> > | 9 | 120 days | 50,000 GP |
 > >
 > > > [!player-reference]- Source reference
 > > > [System Reference Document 5.2.1, pp. 89–103](https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf#page=89)

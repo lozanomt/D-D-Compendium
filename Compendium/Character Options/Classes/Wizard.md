@@ -57,32 +57,28 @@ kind: "Classes"
 > >
 > > #### Wizard Features
 > >
-> > ```text
-> >                                                                                 ——Spell Slots per Spell Level——
-> >         Proficiency                                               Prepared
-> > Level   Bonus        Class Features                    Cantrips     Spells     1   2    3   4    5   6    7   8    9
-> >   1         +2       Spellcasting, Ritual Adept,           3           4       2   —   —    —   —    —   —    —   —
-> >                      Arcane Recovery
-> >   2         +2       Scholar                               3           5       3   —   —    —   —    —   —    —   —
-> >   3         +2       Wizard Subclass                       3           6       4    2  —    —   —    —   —    —   —
-> >   4         +2       Ability Score Improvement             4           7       4    3  —    —   —    —   —    —   —
-> >   5         +3       Memorize Spell                        4           9       4    3   2   —   —    —   —    —   —
-> >   6         +3       Subclass feature                      4          10       4    3   3   —   —    —   —    —   —
-> >   7         +3       —                                     4          11       4    3   3    1  —    —   —    —   —
-> >   8         +3       Ability Score Improvement             4          12       4    3   3    2  —    —   —    —   —
-> >   9         +4       —                                     4          14       4    3   3    3   1   —   —    —   —
-> >   10        +4       Subclass feature                      5          15       4    3   3    3   2   —   —    —   —
-> >   11        +4       —                                     5          16       4    3   3    3   2    1  —    —   —
-> >   12        +4       Ability Score Improvement             5          16       4    3   3    3   2    1  —    —   —
-> >   13        +5       —                                     5          17       4    3   3    3   2    1   1   —   —
-> >   14        +5       Subclass feature                      5          18       4    3   3    3   2    1   1   —   —
-> >   15        +5       —                                     5          19       4    3   3    3   2    1   1    1  —
-> >   16        +5       Ability Score Improvement             5          21       4    3   3    3   2    1   1    1  —
-> >   17        +6       —                                     5          22       4    3   3    3   2    1   1    1   1
-> >   18        +6       Spell Mastery                         5          23       4    3   3    3   3    1   1    1   1
-> >   19        +6       Epic Boon                             5          24       4    3   3    3   3    2   1    1   1
-> >   20        +6       Signature Spells                      5          25       4    3   3    3   3    2   2    1   1
-> > ```
+> > | Level | Proficiency Bonus | Class Features | Cantrips | Prepared Spells | Slot 1 | Slot 2 | Slot 3 | Slot 4 | Slot 5 | Slot 6 | Slot 7 | Slot 8 | Slot 9 |
+> > | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+> > | 1 | +2 | Spellcasting, Ritual Adept, Arcane Recovery | 3 | 4 | 2 | — | — | — | — | — | — | — | — |
+> > | 2 | +2 | Scholar | 3 | 5 | 3 | — | — | — | — | — | — | — | — |
+> > | 3 | +2 | Wizard Subclass | 3 | 6 | 4 | 2 | — | — | — | — | — | — | — |
+> > | 4 | +2 | Ability Score Improvement | 4 | 7 | 4 | 3 | — | — | — | — | — | — | — |
+> > | 5 | +3 | Memorize Spell | 4 | 9 | 4 | 3 | 2 | — | — | — | — | — | — |
+> > | 6 | +3 | Subclass feature | 4 | 10 | 4 | 3 | 3 | — | — | — | — | — | — |
+> > | 7 | +3 | — | 4 | 11 | 4 | 3 | 3 | 1 | — | — | — | — | — |
+> > | 8 | +3 | Ability Score Improvement | 4 | 12 | 4 | 3 | 3 | 2 | — | — | — | — | — |
+> > | 9 | +4 | — | 4 | 14 | 4 | 3 | 3 | 3 | 1 | — | — | — | — |
+> > | 10 | +4 | Subclass feature | 5 | 15 | 4 | 3 | 3 | 3 | 2 | — | — | — | — |
+> > | 11 | +4 | — | 5 | 16 | 4 | 3 | 3 | 3 | 2 | 1 | — | — | — |
+> > | 12 | +4 | Ability Score Improvement | 5 | 16 | 4 | 3 | 3 | 3 | 2 | 1 | — | — | — |
+> > | 13 | +5 | — | 5 | 17 | 4 | 3 | 3 | 3 | 2 | 1 | 1 | — | — |
+> > | 14 | +5 | Subclass feature | 5 | 18 | 4 | 3 | 3 | 3 | 2 | 1 | 1 | — | — |
+> > | 15 | +5 | — | 5 | 19 | 4 | 3 | 3 | 3 | 2 | 1 | 1 | 1 | — |
+> > | 16 | +5 | Ability Score Improvement | 5 | 21 | 4 | 3 | 3 | 3 | 2 | 1 | 1 | 1 | — |
+> > | 17 | +6 | — | 5 | 22 | 4 | 3 | 3 | 3 | 2 | 1 | 1 | 1 | 1 |
+> > | 18 | +6 | Spell Mastery | 5 | 23 | 4 | 3 | 3 | 3 | 3 | 1 | 1 | 1 | 1 |
+> > | 19 | +6 | Epic Boon | 5 | 24 | 4 | 3 | 3 | 3 | 3 | 2 | 1 | 1 | 1 |
+> > | 20 | +6 | Signature Spells | 5 | 25 | 4 | 3 | 3 | 3 | 3 | 2 | 2 | 1 | 1 |
 > >
 > > When you reach Wizard levels 4 and 10, you learn another Wizard cantrip of your choice, as shown in the Cantrips column of the Wizard Features table.
 > >
@@ -177,39 +173,38 @@ kind: "Classes"
 > >
 > > #### Level 1 Wizard Spells
 > >
-> > ```text
-> > Spell                          School          Special
-> > Alarm                          Abjuration         R
-> > Burning Hands                  Evocation          —
-> > Charm Person                   Enchantment        —
-> > Chromatic Orb                  Evocation          M
-> > Color Spray                    Illusion           —
-> > Comprehend Languages           Divination         R
-> > Detect Magic                   Divination        C, R
-> > Disguise Self                  Illusion           —
-> > Expeditious Retreat            Transmutation      C
-> > False Life                     Necromancy         –
-> > Feather Fall                   Transmutation      —
-> > Find Familiar                  Conjuration       R, M
-> > Floating Disk                  Conjuration        R
-> > Fog Cloud                      Conjuration        C
-> > Grease                         Conjuration        —
-> > Hideous Laughter               Enchantment        C
-> > Ice Knife                      Conjuration        —
-> > Identify                       Divination        R, M
-> > Illusory Script                Illusion          R, M
-> > Jump                           Transmutation      —
-> > Longstrider                    Transmutation      —
-> > Mage Armor                     Abjuration         —
-> > Magic Missile                  Evocation          —
-> > Protection from Evil and Good  Abjuration        C, M
-> > Ray of Sickness                Necromancy         —
-> > Shield                         Abjuration         —
-> > Silent Image                   Illusion           C
-> > Sleep                          Enchantment        C
-> > Thunderwave                    Evocation          —
-> > Unseen Servant                 Conjuration        R
-> > ```
+> > | Spell | School | Special |
+> > | --- | --- | --- |
+> > | Alarm | Abjuration | R |
+> > | Burning Hands | Evocation | — |
+> > | Charm Person | Enchantment | — |
+> > | Chromatic Orb | Evocation | M |
+> > | Color Spray | Illusion | — |
+> > | Comprehend Languages | Divination | R |
+> > | Detect Magic | Divination | C, R |
+> > | Disguise Self | Illusion | — |
+> > | Expeditious Retreat | Transmutation | C |
+> > | False Life | Necromancy | – |
+> > | Feather Fall | Transmutation | — |
+> > | Find Familiar | Conjuration | R, M |
+> > | Floating Disk | Conjuration | R |
+> > | Fog Cloud | Conjuration | C |
+> > | Grease | Conjuration | — |
+> > | Hideous Laughter | Enchantment | C |
+> > | Ice Knife | Conjuration | — |
+> > | Identify | Divination | R, M |
+> > | Illusory Script | Illusion | R, M |
+> > | Jump | Transmutation | — |
+> > | Longstrider | Transmutation | — |
+> > | Mage Armor | Abjuration | — |
+> > | Magic Missile | Evocation | — |
+> > | Protection from Evil and Good | Abjuration | C, M |
+> > | Ray of Sickness | Necromancy | — |
+> > | Shield | Abjuration | — |
+> > | Silent Image | Illusion | C |
+> > | Sleep | Enchantment | C |
+> > | Thunderwave | Evocation | — |
+> > | Unseen Servant | Conjuration | R |
 > >
 > > #### Level 2 Wizard Spells
 > >
@@ -262,32 +257,31 @@ kind: "Classes"
 > > | Counterspell | Abjuration | — |
 > > | Dispel Magic | Abjuration | — |
 > >
-> > ```text
-> > Spell                          School          Special
-> > Fear                           Illusion           C
-> > Fireball                       Evocation          —
-> > Fly                            Transmutation      C
-> > Gaseous Form                   Transmutation      C
-> > Glyph of Warding               Abjuration         M
-> > Haste                          Transmutation      C
-> > Hypnotic Pattern               Illusion           C
-> > Lightning Bolt                 Evocation          —
-> > Magic Circle                   Abjuration         M
-> > Major Image                    Illusion           C
-> > Nondetection                   Abjuration         M
-> > Phantom Steed                  Illusion           R
-> > Protection from Energy         Abjuration         C
-> > Remove Curse                   Abjuration         —
-> > Sending                        Divination         —
-> > Sleet Storm                    Conjuration        C
-> > Slow                           Transmutation      C
-> > Speak with Dead                Necromancy         —
-> > Stinking Cloud                 Conjuration        C
-> > Tiny Hut                       Evocation          R
-> > Tongues                        Divination         —
-> > Vampiric Touch                 Necromancy         C
-> > Water Breathing                Transmutation      R
-> > ```
+> > | Spell | School | Special |
+> > | --- | --- | --- |
+> > | Fear | Illusion | C |
+> > | Fireball | Evocation | — |
+> > | Fly | Transmutation | C |
+> > | Gaseous Form | Transmutation | C |
+> > | Glyph of Warding | Abjuration | M |
+> > | Haste | Transmutation | C |
+> > | Hypnotic Pattern | Illusion | C |
+> > | Lightning Bolt | Evocation | — |
+> > | Magic Circle | Abjuration | M |
+> > | Major Image | Illusion | C |
+> > | Nondetection | Abjuration | M |
+> > | Phantom Steed | Illusion | R |
+> > | Protection from Energy | Abjuration | C |
+> > | Remove Curse | Abjuration | — |
+> > | Sending | Divination | — |
+> > | Sleet Storm | Conjuration | C |
+> > | Slow | Transmutation | C |
+> > | Speak with Dead | Necromancy | — |
+> > | Stinking Cloud | Conjuration | C |
+> > | Tiny Hut | Evocation | R |
+> > | Tongues | Divination | — |
+> > | Vampiric Touch | Necromancy | C |
+> > | Water Breathing | Transmutation | R |
 > >
 > > #### Level 4 Wizard Spells
 > >
@@ -325,33 +319,32 @@ kind: "Classes"
 > >
 > > #### Level 5 Wizard Spells
 > >
-> > ```text
-> > Spell                          School          Special
-> > Animate Objects                Transmutation      C
-> > Arcane Hand                    Evocation          C
-> > Cloudkill                      Conjuration        C
-> > Cone of Cold                   Evocation          —
-> > Conjure Elemental              Conjuration        C
-> > Contact Other Plane            Divination         R
-> > Creation                       Illusion           —
-> > Dominate Person                Enchantment        C
-> > Dream                          Illusion           —
-> > Geas                           Enchantment        —
-> > Hold Monster                   Enchantment        C
-> > Legend Lore                    Divination         M
-> > Mislead                        Illusion           C
-> > Modify Memory                  Enchantment        C
-> > Passwall                       Transmutation      —
-> > Planar Binding                 Abjuration         M
-> > Scrying                        Divination        C, M
-> > Seeming                        Illusion           —
-> > Summon Dragon                  Conjuration       C, M
-> > Telekinesis                    Transmutation      C
-> > Telepathic Bond                Divination         R
-> > Teleportation Circle           Conjuration        M
-> > Wall of Force                  Evocation          C
-> > Wall of Stone                  Evocation          C
-> > ```
+> > | Spell | School | Special |
+> > | --- | --- | --- |
+> > | Animate Objects | Transmutation | C |
+> > | Arcane Hand | Evocation | C |
+> > | Cloudkill | Conjuration | C |
+> > | Cone of Cold | Evocation | — |
+> > | Conjure Elemental | Conjuration | C |
+> > | Contact Other Plane | Divination | R |
+> > | Creation | Illusion | — |
+> > | Dominate Person | Enchantment | C |
+> > | Dream | Illusion | — |
+> > | Geas | Enchantment | — |
+> > | Hold Monster | Enchantment | C |
+> > | Legend Lore | Divination | M |
+> > | Mislead | Illusion | C |
+> > | Modify Memory | Enchantment | C |
+> > | Passwall | Transmutation | — |
+> > | Planar Binding | Abjuration | M |
+> > | Scrying | Divination | C, M |
+> > | Seeming | Illusion | — |
+> > | Summon Dragon | Conjuration | C, M |
+> > | Telekinesis | Transmutation | C |
+> > | Telepathic Bond | Divination | R |
+> > | Teleportation Circle | Conjuration | M |
+> > | Wall of Force | Evocation | C |
+> > | Wall of Stone | Evocation | C |
 > >
 > > #### Level 6 Wizard Spells
 > >

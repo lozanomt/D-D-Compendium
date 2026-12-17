@@ -98,3 +98,75 @@ kind: "Spells"
 > > > This work includes material from the System Reference Document 5.2.1 ("SRD 5.2.1") by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.
 
 <!-- dnd-compendium:end spell-suggestion/srd-5.2.1 -->
+
+<!-- dnd-compendium:begin spell-suggestion/ddb-spells-2619101 -->
+<!-- ddb-sha256 69d34a07af79b1e485c6f28ddb3d644e599518fe1cf0662caf80c1fb305bf8b0 -->
+## Player’s Handbook (2024)
+
+> [!player-character]
+> ```dnd-compendium-entry
+> ddb {"name":"Suggestion","folder":"Spells","sourceName":"Player’s Handbook (2024)"}
+> **Level:** 2nd
+>
+> **Casting Time:** 1 Action
+>
+> **Range:** 30 ft.
+>
+> **Components:** V, M *
+>
+> **Duration:** Concentration 8 Hours
+>
+> **School:** Enchantment
+>
+> **Attack/Save:** WIS Save
+>
+> **Damage/Effect:** Control (...)
+>
+> You suggest a course of activity—described in no more than 25 words—to one creature you can see within range that can hear and understand you. The suggestion must sound achievable and not involve anything that would obviously deal damage to the target or its allies. For example, you could say, “Fetch the key to the cult’s treasure vault, and give the key to me.” Or you could say, “Stop fighting, leave this library peacefully, and don’t return.”
+>
+> The target must succeed on a Wisdom saving throw or have the Charmed condition for the duration or until you or your allies deal damage to the target. The Charmed target pursues the suggestion to the best of its ability. The suggested activity can continue for the entire duration, but if the suggested activity can be completed in a shorter time, the spell ends for the target upon completing it.
+>
+> * - (a drop of honey)
+> ```
+>
+> > [!player-reference]- Imported source reference
+> > [Open on D&D Beyond](https://www.dndbeyond.com/spells/2619101-suggestion)
+<!-- dnd-compendium:end spell-suggestion/ddb-spells-2619101 -->
+
+<!-- dnd-compendium:begin spell-suggestion/ddb-spells-2269 -->
+<!-- ddb-sha256 6d86acfd5c4a8ae505fa805882186ba91ddf891f2353a05c0875f674f2308168 -->
+## Basic Rules (2014)
+
+> [!player-character]
+> ```dnd-compendium-entry
+> ddb {"name":"Suggestion","folder":"Spells","sourceName":"Basic Rules (2014)"}
+> **Level:** 2nd
+>
+> **Casting Time:** 1 Action
+>
+> **Range:** 30 ft.
+>
+> **Components:** V, M *
+>
+> **Duration:** Concentration 8 Hours
+>
+> **School:** Enchantment
+>
+> **Attack/Save:** WIS Save
+>
+> **Damage/Effect:** Control (...)
+>
+> You suggest a course of activity (limited to a sentence or two) and magically influence a creature you can see within range that can hear and understand you. Creatures that can't be charmed are immune to this effect. The suggestion must be worded in such a manner as to make the course of action sound reasonable. Asking the creature to stab itself, throw itself onto a spear, immolate itself, or do some other obviously harmful act ends the spell.
+>
+> The target must make a Wisdom saving throw. On a failed save, it pursues the course of action you described to the best of its ability. The suggested course of action can continue for the entire duration. If the suggested activity can be completed in a shorter time, the spell ends when the subject finishes what it was asked to do.
+>
+> You can also specify conditions that will trigger a special activity during the duration. For example, you might suggest that a knight give her warhorse to the first beggar she meets. If the condition isn't met before the spell expires, the activity isn't performed.
+>
+> If you or any of your companions damage the target, the spell ends.
+>
+> * - (a snake's tongue and either a bit of honeycomb or a drop of sweet oil)
+> ```
+>
+> > [!player-reference]- Imported source reference
+> > [Open on D&D Beyond](https://www.dndbeyond.com/spells/2269-suggestion)
+<!-- dnd-compendium:end spell-suggestion/ddb-spells-2269 -->

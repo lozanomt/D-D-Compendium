@@ -7,7 +7,7 @@ const {test} = require("node:test");
 class Element {
   constructor(text="") { this.textContent=text; this.children=[]; }
   createEl(tag, options={}) { const el=new Element(options.text); el.tag=tag; this.children.push(el); return el; }
-  createDiv() { return this.createEl("div"); }
+  createDiv(options) { return this.createEl("div",options); }
   prepend() {}
   addClass() {}
   replaceChildren() { this.children=[]; }
@@ -88,4 +88,26 @@ test("installed plugin settings bulk-import all bundled content twice", async()=
   await button.click();
   assert.deepEqual(vault.getMarkdownFiles().map(f=>f.text),before);
   assert.match(status.textContent,/1307 already present, 1 need review/);
+
+  assert.equal(setting.controlEl.children.length,1);
+  // Existing self-contained cards must render without a character or account session.
+  const source="spell-toll-the-dead/ddb-27-14615\n"+["Necromancy Cantrip","**Casting Time:** Action",
+    "**Range:** 60 feet","**Components:** V, S","**Duration:** Instantaneous",
+    "Test spell effect.","Second paragraph."].join("\n\n");
+  const moduleSource=fs.readFileSync(path.join(__dirname,"lib/compendium.js"),"utf8");
+  const compendium={exports:{}};
+  obsidian.MarkdownRenderer={render:async(app,markdown,el)=>el.createEl("p",{text:markdown})};
+  vm.runInNewContext(moduleSource,{module:compendium,require:id=>id==="obsidian"?obsidian:[]});
+  Element.prototype.createSpan=function(options){return this.createEl("span",options);};
+  Element.prototype.querySelectorAll=()=>[];
+  Element.prototype.remove=function(){assert.fail("Missing spell fields");};
+  Object.defineProperty(Element.prototype,"childElementCount",{get(){return this.children.length;}});
+  const root=new Element();
+  await compendium.exports.renderEntry({},source,root,{addChild(){},sourcePath:"Compendium/Spells/Toll the Dead.md"});
+  const [title,subtitle,stats,body]=root.children[0].children;
+  assert.equal(title.textContent,"Toll the Dead");
+  assert.match(subtitle.textContent,/Necromancy Cantrip.*Xanathar/);
+  assert.equal(stats.children.length,4);
+  assert.equal(body.children[0].textContent,"Spell effect");
+  assert.equal(body.children[1].textContent,"Test spell effect.\n\nSecond paragraph.");
 });

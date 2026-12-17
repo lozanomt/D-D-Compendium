@@ -62,30 +62,28 @@ kind: "Classes"
 > >
 > > #### Rogue Features
 > >
-> > ```text
-> >         Proficiency
-> > Level   Bonus         Class Features                                                           Sneak Attack
-> >   1         +2        Expertise, Sneak Attack, Thieves’ Cant, Weapon Mastery                         1d6
-> >   2         +2        Cunning Action                                                                 1d6
-> >   3         +2        Rogue Subclass, Steady Aim                                                     2d6
-> >   4         +2        Ability Score Improvement                                                      2d6
-> >   5         +3        Cunning Strike, Uncanny Dodge                                                  3d6
-> >   6         +3        Expertise                                                                      3d6
-> >   7         +3        Evasion, Reliable Talent                                                       4d6
-> >   8         +3        Ability Score Improvement                                                      4d6
-> >   9         +4        Subclass feature                                                               5d6
-> >   10        +4        Ability Score Improvement                                                      5d6
-> >   11        +4        Improved Cunning Strike                                                        6d6
-> >   12        +4        Ability Score Improvement                                                      6d6
-> >   13        +5        Subclass feature                                                               7d6
-> >   14        +5        Devious Strikes                                                                7d6
-> >   15        +5        Slippery Mind                                                                  8d6
-> >   16        +5        Ability Score Improvement                                                      8d6
-> >   17        +6        Subclass feature                                                               9d6
-> >   18        +6        Elusive                                                                        9d6
-> >   19        +6        Epic Boon                                                                     10d6
-> >  20         +6        Stroke of Luck                                                                10d6
-> > ```
+> > | Level | Proficiency Bonus | Class Features | Sneak Attack |
+> > | --- | --- | --- | --- |
+> > | 1 | +2 | Expertise, Sneak Attack, Thieves’ Cant, Weapon Mastery | 1d6 |
+> > | 2 | +2 | Cunning Action | 1d6 |
+> > | 3 | +2 | Rogue Subclass, Steady Aim | 2d6 |
+> > | 4 | +2 | Ability Score Improvement | 2d6 |
+> > | 5 | +3 | Cunning Strike, Uncanny Dodge | 3d6 |
+> > | 6 | +3 | Expertise | 3d6 |
+> > | 7 | +3 | Evasion, Reliable Talent | 4d6 |
+> > | 8 | +3 | Ability Score Improvement | 4d6 |
+> > | 9 | +4 | Subclass feature | 5d6 |
+> > | 10 | +4 | Ability Score Improvement | 5d6 |
+> > | 11 | +4 | Improved Cunning Strike | 6d6 |
+> > | 12 | +4 | Ability Score Improvement | 6d6 |
+> > | 13 | +5 | Subclass feature | 7d6 |
+> > | 14 | +5 | Devious Strikes | 7d6 |
+> > | 15 | +5 | Slippery Mind | 8d6 |
+> > | 16 | +5 | Ability Score Improvement | 8d6 |
+> > | 17 | +6 | Subclass feature | 9d6 |
+> > | 18 | +6 | Elusive | 9d6 |
+> > | 19 | +6 | Epic Boon | 10d6 |
+> > | 20 | +6 | Stroke of Luck | 10d6 |
 > >
 > > roll if you have Advantage on the roll and the attack uses a Finesse or a Ranged weapon. The extra damage’s type is the same as the weapon’s type.
 > >

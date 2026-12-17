@@ -51,12 +51,11 @@ kind: "Rules"
 > >
 > > At Higher Levels. You can scale the trap for higher levels by increasing the damage and the save DC, as shown in the following table.
 > >
-> > ```text
-> > Levels      Bludgeoning Damage          Save DC
-> >  5–10             22 (4d10)                15
-> > 11–16             55 (10d10)               17
-> > 17–20             99 (18d10)               19
-> > ```
+> > | Levels | Bludgeoning Damage | Save DC |
+> > | --- | --- | --- |
+> > | 5–10 | 22 (4d10) | 15 |
+> > | 11–16 | 55 (10d10) | 17 |
+> > | 17–20 | 99 (18d10) | 19 |
 > >
 > > #### Falling Net
 > >
@@ -116,12 +115,11 @@ kind: "Rules"
 > >
 > > At Higher Levels. You can scale the trap for higher levels by increasing the pit’s depth and damage, as shown in the following table.
 > >
-> > ```text
-> > Levels       Pit Depth         Bludgeoning Damage
-> >  5–10          30 feet               10 (3d6)
-> > 11–16          60 feet               21 (6d6)
-> > 17–20         120 feet               42 (12d6)
-> > ```
+> > | Levels | Pit Depth | Bludgeoning Damage |
+> > | --- | --- | --- |
+> > | 5–10 | 30 feet | 10 (3d6) |
+> > | 11–16 | 60 feet | 21 (6d6) |
+> > | 17–20 | 120 feet | 42 (12d6) |
 > >
 > > #### Poisoned Darts
 > >
@@ -157,12 +155,11 @@ kind: "Rules"
 > >
 > > At Higher Levels. You can scale the trap for higher levels by increasing the damage and the save DC, as shown in the following table.
 > >
-> > ```text
-> > Levels      Poison Damage          Save DC
-> >  5–10          11 (2d10)              13
-> > 11–16          22 (4d10)              15
-> > 17–20         55 (10d10)              17
-> > ```
+> > | Levels | Poison Damage | Save DC |
+> > | --- | --- | --- |
+> > | 5–10 | 11 (2d10) | 13 |
+> > | 11–16 | 22 (4d10) | 15 |
+> > | 17–20 | 55 (10d10) | 17 |
 > >
 > > #### Rolling Stone
 > >

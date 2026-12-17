@@ -1899,6 +1899,7 @@ body {
 .dndcustom-player-statblock .dndcustom-cs-close-btn { margin-left: auto; }
 .dndcustom-player-statblock .dndcustom-cs-header > .dndcustom-refresh-btn { flex: 0 0 auto; padding: 5px 8px; }
 /* Properties remain editable in Live Preview and Source mode. */
+.markdown-preview-view:has(.dnd-npc-frame) :is(.metadata-container, .inline-title),
 .markdown-preview-view:has(.callout[data-callout='player-character']) .metadata-container,
 .markdown-preview-view:has(.dndcustom-player-statblock) .metadata-container,
 .markdown-preview-view:has(.callout[data-callout='player-character']) .inline-title {
@@ -2183,3 +2184,153 @@ body {
   font-size: 1.2em !important;
   font-weight: 700 !important;
 }
+
+.dnd-npc-frame {
+  container: npc / inline-size;
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  margin: .5em auto 1.25em;
+  border: 1px solid color-mix(in srgb, var(--text-normal) 15%, transparent);
+  border-radius: 8px;
+  padding: 22px 24px;
+  background: rgb(0 0 0 / var(--dnd-statblock-opacity, .25));
+  overflow-wrap: anywhere;
+}
+.dnd-npc-frame .dnd-npc.dndcustom-cs-root { padding: 0; min-width: 0; }
+.dnd-npc .dndcustom-mm-meta-line { align-items: baseline; }
+.dnd-npc .dndcustom-mm-details > summary { display: list-item; }
+.dnd-npc .dndcustom-cs-header .npc-line { align-items: baseline; margin: 0; }
+.dnd-npc .dndcustom-mm-portrait img { max-width: min(100%, 320px); max-height: 320px; }
+.dnd-npc .dndcustom-mm-abilities { margin-inline: 0; }
+.dnd-npc .npc-panel .npc-text { margin-block: .25em .8em; }
+.dnd-npc .npc-edit-bar .mod-cta { font-weight: bold; }
+@media (max-width: 600px) { .dnd-npc-frame { padding: 16px; } }
+.dnd-npc .npc-line { display: flex; flex-wrap: wrap; align-items: center; gap: .5em; margin: .5em 0; }
+.dnd-npc .npc-line > .dndcustom-cs-char-name, .dnd-npc .npc-edit-bar strong { flex: 1; }
+.dnd-npc .npc-panel > .dndcustom-cs-section-hdr { margin: .8em 0 .25em; }
+.dnd-npc progress { display: block; width: 100%; height: 7px; accent-color: var(--color-green); }
+.dnd-npc .npc-edit-bar { position: sticky; top: 0; z-index: 2; background: var(--background-primary); padding: .5em; }
+.dnd-npc .npc-editor > details { border-bottom: 1px solid var(--background-modifier-border); padding: .5em 0; }
+.dnd-npc .npc-editor summary { display: list-item; margin: 0 0 .5em; }
+.dnd-npc .npc-skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 195px), 1fr)); gap: 0 1.2em; }
+.dnd-npc .npc-skills .npc-line { margin: 0; padding: .4em; border-bottom: 1px solid var(--background-modifier-border); }
+.dnd-npc .npc-skills small { margin-right: auto; }
+.dnd-npc .npc-training, .dnd-npc .npc-attack { display: grid; align-items: center; gap: .5em; grid-template-columns: minmax(0, 1fr) 9em 5em; }
+.dnd-npc .npc-attack { align-items: end; grid-template-columns: 2fr 1fr 1.5fr auto; margin-bottom: .6em; }
+.dnd-npc .npc-training select { width: 100%; }
+@container npc (max-width: 430px) {
+  .dnd-npc .npc-training, .dnd-npc .npc-attack { grid-template-columns: 1fr 1fr; }
+  .dnd-npc .npc-training span { grid-column: 1 / -1; }
+}
+.dnd-npc .npc-muted, .dnd-npc-form small { color: var(--text-muted); font-size: .9em; }
+.dnd-npc .npc-line > input[type=number] { width: 7em; }
+.dnd-npc .npc-text { white-space: pre-wrap; }
+.dnd-npc .npc-reference { padding: .45em 0; border-top: 1px solid var(--background-modifier-border); }
+.dnd-npc summary { cursor: pointer; font-weight: 600; }
+.dnd-npc .npc-content { overflow-x: auto; }
+.dnd-npc .npc-content .dndcustom-player-statblock { margin: .4em 0; }
+.dnd-npc-form { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%, 145px), 1fr)); gap: .8em; }
+.dnd-npc-form label { display: grid; gap: .25em; font-size: .9em; min-width: 0; }
+.dnd-npc-form input, .dnd-npc-form textarea { width: 100%; min-width: 0; }
+.dnd-npc-form textarea { min-height: 5em; resize: vertical; }
+.dnd-npc-form .npc-wide { grid-column: 1 / -1; }
+
+.modal.dndcustom-account {
+  width: min(1100px, 94vw);
+  max-width: 94vw;
+  height: 90vh;
+  max-height: 90vh;
+  background: var(--background-primary);
+}
+.dndcustom-account .modal-content {
+  display: flex;
+  flex-direction: column;
+  gap: .6rem;
+  flex: 1;
+  min-height: 0;
+}
+.dndcustom-account-controls {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .6rem;
+}
+.dndcustom-account-controls span, .dndcustom-account [role="status"] {
+  font-size: var(--font-ui-small);
+  color: var(--text-muted);
+}
+.dndcustom-account webview {
+  display: flex;
+  flex: 1;
+  min-height: 0;
+}
+
+.dndcustom-account-controls button[hidden] { display: none !important; }
+
+/* Keep generated headings available for editing and outline navigation. */
+.markdown-reading-view .dndcustom-outer-heading,
+.markdown-reading-view :is(.el-h1,.el-h2):has(> .dndcustom-outer-heading) {
+    display: none;
+}
+
+/* Companion stat blocks embedded in imported cards. */
+.dndcustom-mm-view .dndcustom-companion {
+  margin: 1em 0;
+  padding: .8em 1em;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 6px;
+  background: var(--background-primary-alt);
+  min-width: 0;
+  overflow-x: auto;
+}
+.dndcustom-mm-view .dndcustom-companion > :first-child { margin-top: 0; }
+.dndcustom-mm-view .dndcustom-companion > :last-child { margin-bottom: 0; }
+.dndcustom-mm-view .dndcustom-companion p { margin: .25em 0; }
+.dndcustom-mm-view .dndcustom-companion table:has(th:nth-child(6):last-child) {
+  width: 100%; table-layout: fixed; min-width: 27em; margin: .7em 0;
+}
+.dndcustom-mm-view .dndcustom-companion table:has(th:nth-child(6):last-child) :is(th,td) {
+  text-align: center; padding: .3em .15em; white-space: nowrap;
+}
+
+.dndcustom-roll-preview {
+  position: fixed;
+  z-index: var(--layer-tooltip, 9999);
+  pointer-events: none;
+  width: max-content;
+  max-width: min(18rem, calc(100vw - 12px));
+  overflow-wrap: anywhere;
+  padding: 8px 12px;
+  border: 1px solid var(--background-modifier-border-hover);
+  border-radius: 7px;
+  background: #202124;
+  opacity: 1;
+  color: var(--text-normal);
+  box-shadow: var(--shadow-s);
+  font: 13px/1.45 var(--font-interface);
+  font-variant-numeric: tabular-nums;
+}
+.theme-light .dndcustom-roll-preview { background: #ffffff; }
+.dndcustom-roll-preview strong {
+  display: block;
+  font-size: 16px;
+  margin: 2px 0;
+}
+.dndcustom-roll-preview div:not(:first-child) { color: var(--text-muted); }
+
+.dndcustom-mm-view .dndcustom-resource-count {
+  border:1px solid var(--background-modifier-border); border-radius:5px;
+  padding:3px 7px; font-size:var(--font-ui-small); font-variant-numeric:tabular-nums;
+}
+.dndcustom-mm-view .dndcustom-slot-choice { max-width:100%; height:auto; padding:3px 6px; }
+.dndcustom-mm-view .dndcustom-unavailable { color:var(--text-error); font-size:var(--font-ui-small); }
+
+.dndcustom-mm-view .dndcustom-unprepared { margin: 4px 0 12px; }
+.dndcustom-mm-view .dndcustom-unprepared > summary {
+  cursor: pointer; color: var(--text-muted); font-weight: 600; padding: 6px 0;
+}
+.dndcustom-mm-view .dndcustom-unprepared > summary:hover,
+.dndcustom-mm-view .dndcustom-unprepared[open] > summary { color: var(--text-normal); }
+
+.dndcustom-mm-view .dndcustom-preparation-inline { display: block; margin: 4px 0 8px; }

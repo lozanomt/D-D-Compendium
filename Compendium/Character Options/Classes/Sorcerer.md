@@ -61,38 +61,28 @@ kind: "Classes"
 > >
 > > #### Sorcerer Features
 > >
-> > ```text
-> >                                                                                 ——Spell Slots per Spell Level——
-> >         Proficiency                          Sorcery               Prepared
-> > Level   Bonus        Class Features           Points   Cantrips     Spells     1    2   3    4   5    6   7    8   9
-> >   1         +2       Spellcasting,              —          4           2       2   —    —   —    —   —    —   —    —
-> >                      Innate Sorcery
-> >   2         +2       Font of Magic,             2          4           4       3   —    —   —    —   —    —   —    —
-> >                      Metamagic
-> >   3         +2       Sorcerer Subclass          3          4           6       4    2   —   —    —   —    —   —    —
-> >   4         +2       Ability Score              4          5           7       4    3   —   —    —   —    —   —    —
-> >                      Improvement
-> >   5         +3       Sorcerous                  5          5           9       4    3   2   —    —   —    —   —    —
-> >                      Restoration
-> >   6         +3       Subclass feature           6          5          10       4    3   3   —    —   —    —   —    —
-> >   7         +3       Sorcery Incarnate          7          5          11       4    3   3    1   —   —    —   —    —
-> >   8         +3       Ability Score              8          5          12       4    3   3    2   —   —    —   —    —
-> >                      Improvement
-> >   9         +4       —                          9          5          14       4    3   3    3   1   —    —   —    —
-> >   10        +4       Metamagic                  10         6          15       4    3   3    3   2   —    —   —    —
-> >   11        +4       —                          11         6          16       4    3   3    3   2    1   —   —    —
-> >   12        +4       Ability Score              12         6          16       4    3   3    3   2    1   —   —    —
-> >                      Improvement
-> >   13        +5       —                          13         6          17       4    3   3    3   2    1   1   —    —
-> >   14        +5       Subclass feature           14         6          17       4    3   3    3   2    1   1   —    —
-> >   15        +5       —                          15         6          18       4    3   3    3   2    1   1    1   —
-> >   16        +5       Ability Score              16         6          18       4    3   3    3   2    1   1    1   —
-> >                      Improvement
-> >   17        +6       Metamagic                  17         6          19       4    3   3    3   2    1   1    1   1
-> >   18        +6       Subclass feature           18         6          20       4    3   3    3   3    1   1    1   1
-> >   19        +6       Epic Boon                  19         6          21       4    3   3    3   3    2   1    1   1
-> >   20        +6       Arcane Apotheosis          20         6          22       4    3   3    3   3    2   2    1   1
-> > ```
+> > | Level | Proficiency Bonus | Class Features | Sorcery Points | Cantrips | Prepared Spells | Slot 1 | Slot 2 | Slot 3 | Slot 4 | Slot 5 | Slot 6 | Slot 7 | Slot 8 | Slot 9 |
+> > | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+> > | 1 | +2 | Spellcasting, Innate Sorcery | — | 4 | 2 | 2 | — | — | — | — | — | — | — | — |
+> > | 2 | +2 | Font of Magic, Metamagic | 2 | 4 | 4 | 3 | — | — | — | — | — | — | — | — |
+> > | 3 | +2 | Sorcerer Subclass | 3 | 4 | 6 | 4 | 2 | — | — | — | — | — | — | — |
+> > | 4 | +2 | Ability Score Improvement | 4 | 5 | 7 | 4 | 3 | — | — | — | — | — | — | — |
+> > | 5 | +3 | Sorcerous Restoration | 5 | 5 | 9 | 4 | 3 | 2 | — | — | — | — | — | — |
+> > | 6 | +3 | Subclass feature | 6 | 5 | 10 | 4 | 3 | 3 | — | — | — | — | — | — |
+> > | 7 | +3 | Sorcery Incarnate | 7 | 5 | 11 | 4 | 3 | 3 | 1 | — | — | — | — | — |
+> > | 8 | +3 | Ability Score Improvement | 8 | 5 | 12 | 4 | 3 | 3 | 2 | — | — | — | — | — |
+> > | 9 | +4 | — | 9 | 5 | 14 | 4 | 3 | 3 | 3 | 1 | — | — | — | — |
+> > | 10 | +4 | Metamagic | 10 | 6 | 15 | 4 | 3 | 3 | 3 | 2 | — | — | — | — |
+> > | 11 | +4 | — | 11 | 6 | 16 | 4 | 3 | 3 | 3 | 2 | 1 | — | — | — |
+> > | 12 | +4 | Ability Score Improvement | 12 | 6 | 16 | 4 | 3 | 3 | 3 | 2 | 1 | — | — | — |
+> > | 13 | +5 | — | 13 | 6 | 17 | 4 | 3 | 3 | 3 | 2 | 1 | 1 | — | — |
+> > | 14 | +5 | Subclass feature | 14 | 6 | 17 | 4 | 3 | 3 | 3 | 2 | 1 | 1 | — | — |
+> > | 15 | +5 | — | 15 | 6 | 18 | 4 | 3 | 3 | 3 | 2 | 1 | 1 | 1 | — |
+> > | 16 | +5 | Ability Score Improvement | 16 | 6 | 18 | 4 | 3 | 3 | 3 | 2 | 1 | 1 | 1 | — |
+> > | 17 | +6 | Metamagic | 17 | 6 | 19 | 4 | 3 | 3 | 3 | 2 | 1 | 1 | 1 | 1 |
+> > | 18 | +6 | Subclass feature | 18 | 6 | 20 | 4 | 3 | 3 | 3 | 3 | 1 | 1 | 1 | 1 |
+> > | 19 | +6 | Epic Boon | 19 | 6 | 21 | 4 | 3 | 3 | 3 | 3 | 2 | 1 | 1 | 1 |
+> > | 20 | +6 | Arcane Apotheosis | 20 | 6 | 22 | 4 | 3 | 3 | 3 | 3 | 2 | 2 | 1 | 1 |
 > >
 > > spells. You regain all expended slots when you finish a Long Rest.
 > >
@@ -134,15 +124,13 @@ kind: "Classes"
 > >
 > > #### Creating Spell Slots
 > >
-> > ```text
-> > Spell Slot       Sorcery Point      Min. Sorcerer
-> >   Level              Cost               Level
-> >     1                  2                  2
-> >     2                  3                  3
-> >     3                  5                  5
-> >     4                  6                  7
-> >     5                  7                  9
-> > ```
+> > | Spell Slot Level | Sorcery Point Cost | Min. Sorcerer Level |
+> > | --- | --- | --- |
+> > | 1 | 2 | 2 |
+> > | 2 | 3 | 3 |
+> > | 3 | 5 | 5 |
+> > | 4 | 6 | 7 |
+> > | 5 | 7 | 9 |
 > >
 > > #### Level 2: Metamagic
 > >
@@ -273,30 +261,29 @@ kind: "Classes"
 > >
 > > #### Level 1 Sorcerer Spells
 > >
-> > ```text
-> > Spell                          School          Special
-> > Burning Hands                  Evocation          —
-> > Charm Person                   Enchantment        —
-> > Chromatic Orb                  Evocation          M
-> > Color Spray                    Illusion           —
-> > Comprehend Languages           Divination         R
-> > Detect Magic                   Divination        C, R
-> > Disguise Self                  Illusion           —
-> > Expeditious Retreat            Transmutation      C
-> > False Life                     Necromancy         –
-> > Feather Fall                   Transmutation      —
-> > Fog Cloud                      Conjuration        C
-> > Grease                         Conjuration        —
-> > Ice Knife                      Conjuration        —
-> > Jump                           Transmutation      —
-> > Mage Armor                     Abjuration         —
-> > Magic Missile                  Evocation          —
-> > Ray of Sickness                Necromancy         —
-> > Shield                         Abjuration         —
-> > Silent Image                   Illusion           C
-> > Sleep                          Enchantment        C
-> > Thunderwave                    Evocation          —
-> > ```
+> > | Spell | School | Special |
+> > | --- | --- | --- |
+> > | Burning Hands | Evocation | — |
+> > | Charm Person | Enchantment | — |
+> > | Chromatic Orb | Evocation | M |
+> > | Color Spray | Illusion | — |
+> > | Comprehend Languages | Divination | R |
+> > | Detect Magic | Divination | C, R |
+> > | Disguise Self | Illusion | — |
+> > | Expeditious Retreat | Transmutation | C |
+> > | False Life | Necromancy | – |
+> > | Feather Fall | Transmutation | — |
+> > | Fog Cloud | Conjuration | C |
+> > | Grease | Conjuration | — |
+> > | Ice Knife | Conjuration | — |
+> > | Jump | Transmutation | — |
+> > | Mage Armor | Abjuration | — |
+> > | Magic Missile | Evocation | — |
+> > | Ray of Sickness | Necromancy | — |
+> > | Shield | Abjuration | — |
+> > | Silent Image | Illusion | C |
+> > | Sleep | Enchantment | C |
+> > | Thunderwave | Evocation | — |
 > >
 > > #### Level 2 Sorcerer Spells
 > >
@@ -333,30 +320,29 @@ kind: "Classes"
 > >
 > > #### Level 3 Sorcerer Spells
 > >
-> > ```text
-> > Spell                          School          Special
-> > Blink                          Transmutation      —
-> > Clairvoyance                   Divination        C, M
-> > Counterspell                   Abjuration         —
-> > Daylight                       Evocation          —
-> > Dispel Magic                   Abjuration         —
-> > Fear                           Illusion           C
-> > Fireball                       Evocation          —
-> > Fly                            Transmutation      C
-> > Gaseous Form                   Transmutation      C
-> > Haste                          Transmutation      C
-> > Hypnotic Pattern               Illusion           C
-> > Lightning Bolt                 Evocation          —
-> > Major Image                    Illusion           C
-> > Protection from Energy         Abjuration         C
-> > Sleet Storm                    Conjuration        C
-> > Slow                           Transmutation      C
-> > Stinking Cloud                 Conjuration        C
-> > Tongues                        Divination         —
-> > Vampiric Touch                 Necromancy         C
-> > Water Breathing                Transmutation      R
-> > Water Walk                     Transmutation      R
-> > ```
+> > | Spell | School | Special |
+> > | --- | --- | --- |
+> > | Blink | Transmutation | — |
+> > | Clairvoyance | Divination | C, M |
+> > | Counterspell | Abjuration | — |
+> > | Daylight | Evocation | — |
+> > | Dispel Magic | Abjuration | — |
+> > | Fear | Illusion | C |
+> > | Fireball | Evocation | — |
+> > | Fly | Transmutation | C |
+> > | Gaseous Form | Transmutation | C |
+> > | Haste | Transmutation | C |
+> > | Hypnotic Pattern | Illusion | C |
+> > | Lightning Bolt | Evocation | — |
+> > | Major Image | Illusion | C |
+> > | Protection from Energy | Abjuration | C |
+> > | Sleet Storm | Conjuration | C |
+> > | Slow | Transmutation | C |
+> > | Stinking Cloud | Conjuration | C |
+> > | Tongues | Divination | — |
+> > | Vampiric Touch | Necromancy | C |
+> > | Water Breathing | Transmutation | R |
+> > | Water Walk | Transmutation | R |
 > >
 > > #### Level 4 Sorcerer Spells
 > >
@@ -463,15 +449,12 @@ kind: "Classes"
 > >
 > > #### Draconic Spells
 > >
-> > ```text
-> > Sorcerer
-> >   Level       Spells
-> >     3         Alter Self, Chromatic Orb, Command,
-> >               Dragon’s Breath
-> >     5         Fear, Fly
-> >     7         Arcane Eye, Charm Monster
-> >     9         Legend Lore, Summon Dragon
-> > ```
+> > | Sorcerer Level | Spells |
+> > | --- | --- |
+> > | 3 | Alter Self, Chromatic Orb, Command, Dragon’s Breath |
+> > | 5 | Fear, Fly |
+> > | 7 | Arcane Eye, Charm Monster |
+> > | 9 | Legend Lore, Summon Dragon |
 > >
 > > #### Level 6: Elemental Affinity
 > >

@@ -1,0 +1,9 @@
+DnD Beyond Importer — Custom 0.12.6
+
+Disable the plugin and back up the existing installation. Replace main.js and manifest.json; entry.js is the corresponding editable source. styles.css is unchanged. Keep data.json, spell-cache.json, and the original lib/ source tree.
+
+Managed current-character Markdown synchronization is automatic for supported, unambiguous single-player-card notes. Startup discovery uses local cached characters; no bulk network refresh. Opening, importing, refreshing, and supported persisted tracker changes schedule or perform synchronization. State edits coalesce for 500 ms, and writes use vault.process with a no-change check. The old reference and user-authored text outside the managed section remain intact. A manual recovery command remains available, but the Sync Markdown button is removed. If the entire managed section is removed, it is recreated automatically. Ambiguous or malformed notes are skipped.
+
+Current reference also includes Hit Dice, inspiration, death saves, local notes and tracked companions. It is a summary, not a full copy of all UI state. Existing explicit re-import semantics are unchanged; the card Refresh button now updates data rather than rebuilding the whole note.
+
+Validation: node syntax checks, 12 targeted tests on supplied cached character data, 4 mocked lifecycle checks, and the prior functionality suite with reconstructed modules and fixture passed. Live Obsidian, original full lib/tests tree, and full character rules suite not verified.

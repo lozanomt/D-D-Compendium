@@ -1,0 +1,4 @@
+---
+tags:
+  - non-player-character
+---

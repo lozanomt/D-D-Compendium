@@ -31,18 +31,16 @@ kind: "Rules"
 > >
 > > #### Spell Preparation by Class
 > >
-> > ```text
-> > Class        Change When You         Number of Spells
-> >              …
-> > Bard         Gain a level                  One
-> > Cleric       Finish a Long Rest             Any
-> > Druid        Finish a Long Rest             Any
-> > Paladin      Finish a Long Rest            One
-> > Ranger       Finish a Long Rest            One
-> > Sorcerer     Gain a level                  One
-> > Warlock      Gain a level                  One
-> > Wizard       Finish a Long Rest             Any
-> > ```
+> > | Class | Change When You … | Number of Spells |
+> > | --- | --- | --- |
+> > | Bard | Gain a level | One |
+> > | Cleric | Finish a Long Rest | Any |
+> > | Druid | Finish a Long Rest | Any |
+> > | Paladin | Finish a Long Rest | One |
+> > | Ranger | Finish a Long Rest | One |
+> > | Sorcerer | Gain a level | One |
+> > | Warlock | Gain a level | One |
+> > | Wizard | Finish a Long Rest | Any |
 > >
 > > Most spellcasting monsters don’t change their lists of prepared spells, but the GM is free to alter them.
 > >

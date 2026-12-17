@@ -41,30 +41,28 @@ kind: "Classes"
 > >
 > > #### Cleric Features
 > >
-> > ```text
-> >         Proficiency                                 Channel
-> > Level     Bonus      Class Features                 Divinity
-> >   1         +2       Spellcasting, Divine Order        —
-> >   2         +2       Channel Divinity                  2
-> >   3         +2       Cleric Subclass                   2
-> >   4         +2       Ability Score Improvement         2
-> >   5         +3       Sear Undead                       2
-> >   6         +3       Subclass feature                  3
-> >   7         +3       Blessed Strikes                   3
-> >   8         +3       Ability Score Improvement         3
-> >   9         +4       —                                 3
-> >   10        +4       Divine Intervention               3
-> >   11        +4       —                                 3
-> >   12        +4       Ability Score Improvement         3
-> >   13        +5       —                                 3
-> >   14        +5       Improved Blessed Strikes          3
-> >   15        +5       —                                 3
-> >   16        +5       Ability Score Improvement         3
-> >   17        +6       Subclass feature                  3
-> >   18        +6       —                                 4
-> >   19        +6       Epic Boon                         4
-> >   20        +6       Greater Divine Intervention       4
-> > ```
+> > | Level | Proficiency Bonus | Class Features | Channel Divinity |
+> > | --- | --- | --- | --- |
+> > | 1 | +2 | Spellcasting, Divine Order | — |
+> > | 2 | +2 | Channel Divinity | 2 |
+> > | 3 | +2 | Cleric Subclass | 2 |
+> > | 4 | +2 | Ability Score Improvement | 2 |
+> > | 5 | +3 | Sear Undead | 2 |
+> > | 6 | +3 | Subclass feature | 3 |
+> > | 7 | +3 | Blessed Strikes | 3 |
+> > | 8 | +3 | Ability Score Improvement | 3 |
+> > | 9 | +4 | — | 3 |
+> > | 10 | +4 | Divine Intervention | 3 |
+> > | 11 | +4 | — | 3 |
+> > | 12 | +4 | Ability Score Improvement | 3 |
+> > | 13 | +5 | — | 3 |
+> > | 14 | +5 | Improved Blessed Strikes | 3 |
+> > | 15 | +5 | — | 3 |
+> > | 16 | +5 | Ability Score Improvement | 3 |
+> > | 17 | +6 | Subclass feature | 3 |
+> > | 18 | +6 | — | 4 |
+> > | 19 | +6 | Epic Boon | 4 |
+> > | 20 | +6 | Greater Divine Intervention | 4 |
 > >
 > > #### As a Multiclass Character
 > >
@@ -84,31 +82,28 @@ kind: "Classes"
 > >
 > > Whenever you gain a Cleric level, you can replace one of your cantrips with another cantrip of your choice from the Cleric spell list.
 > >
-> > ```text
-> >                         ——Spell Slots per Spell Level——
-> >            Prepared
-> > Cantrips     Spells    1    2   3    4   5    6   7    8   9
-> >     3          4       2   —    —   —    —   —    —   —    —
-> >     3          5       3   —    —   —    —   —    —   —    —
-> >     3          6       4    2   —   —    —   —    —   —    —
-> >     4          7       4    3   —   —    —   —    —   —    —
-> >     4          9       4    3   2   —    —   —    —   —    —
-> >     4          10      4    3   3   —    —   —    —   —    —
-> >     4          11      4    3   3    1   —   —    —   —    —
-> >     4          12      4    3   3    2   —   —    —   —    —
-> >     4          14      4    3   3    3   1   —    —   —    —
-> >     5          15      4    3   3    3   2   —    —   —    —
-> >     5          16      4    3   3    3   2    1   —   —    —
-> >     5          16      4    3   3    3   2    1   —   —    —
-> >     5          17      4    3   3    3   2    1   1   —    —
-> >     5          17      4    3   3    3   2    1   1   —    —
-> >     5          18      4    3   3    3   2    1   1    1   —
-> >     5          18      4    3   3    3   2    1   1    1   —
-> >     5          19      4    3   3    3   2    1   1    1   1
-> >     5          20      4    3   3    3   3    1   1    1   1
-> >     5          21      4    3   3    3   3    2   1    1   1
-> >     5          22      4    3   3    3   3    2   2    1   1
-> > ```
+> > | Cantrips | Prepared Spells | Slot 1 | Slot 2 | Slot 3 | Slot 4 | Slot 5 | Slot 6 | Slot 7 | Slot 8 | Slot 9 |
+> > | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+> > | 3 | 4 | 2 | — | — | — | — | — | — | — | — |
+> > | 3 | 5 | 3 | — | — | — | — | — | — | — | — |
+> > | 3 | 6 | 4 | 2 | — | — | — | — | — | — | — |
+> > | 4 | 7 | 4 | 3 | — | — | — | — | — | — | — |
+> > | 4 | 9 | 4 | 3 | 2 | — | — | — | — | — | — |
+> > | 4 | 10 | 4 | 3 | 3 | — | — | — | — | — | — |
+> > | 4 | 11 | 4 | 3 | 3 | 1 | — | — | — | — | — |
+> > | 4 | 12 | 4 | 3 | 3 | 2 | — | — | — | — | — |
+> > | 4 | 14 | 4 | 3 | 3 | 3 | 1 | — | — | — | — |
+> > | 5 | 15 | 4 | 3 | 3 | 3 | 2 | — | — | — | — |
+> > | 5 | 16 | 4 | 3 | 3 | 3 | 2 | 1 | — | — | — |
+> > | 5 | 16 | 4 | 3 | 3 | 3 | 2 | 1 | — | — | — |
+> > | 5 | 17 | 4 | 3 | 3 | 3 | 2 | 1 | 1 | — | — |
+> > | 5 | 17 | 4 | 3 | 3 | 3 | 2 | 1 | 1 | — | — |
+> > | 5 | 18 | 4 | 3 | 3 | 3 | 2 | 1 | 1 | 1 | — |
+> > | 5 | 18 | 4 | 3 | 3 | 3 | 2 | 1 | 1 | 1 | — |
+> > | 5 | 19 | 4 | 3 | 3 | 3 | 2 | 1 | 1 | 1 | 1 |
+> > | 5 | 20 | 4 | 3 | 3 | 3 | 3 | 1 | 1 | 1 | 1 |
+> > | 5 | 21 | 4 | 3 | 3 | 3 | 3 | 2 | 1 | 1 | 1 |
+> > | 5 | 22 | 4 | 3 | 3 | 3 | 3 | 2 | 2 | 1 | 1 |
 > >
 > > When you reach Cleric levels 4 and 10, you learn another cantrip of your choice from the Cleric spell list, as shown in the Cantrips column of the Cleric Features table.
 > >
@@ -204,24 +199,23 @@ kind: "Classes"
 > >
 > > #### Level 1 Cleric Spells
 > >
-> > ```text
-> > Spell                          School          Special
-> > Bane                           Enchantment        C
-> > Bless                          Enchantment       C, M
-> > Command                        Enchantment        —
-> > Create or Destroy Water        Transmutation      —
-> > Cure Wounds                    Abjuration         —
-> > Detect Evil and Good           Divination         C
-> > Detect Magic                   Divination        C, R
-> > Detect Poison and Disease      Divination        C, R
-> > Guiding Bolt                   Evocation          —
-> > Healing Word                   Abjuration         —
-> > Inflict Wounds                 Necromancy         —
-> > Protection from Evil and Good  Abjuration        C, M
-> > Purify Food and Drink          Transmutation      R
-> > Sanctuary                      Abjuration         —
-> > Shield of Faith                Abjuration         C
-> > ```
+> > | Spell | School | Special |
+> > | --- | --- | --- |
+> > | Bane | Enchantment | C |
+> > | Bless | Enchantment | C, M |
+> > | Command | Enchantment | — |
+> > | Create or Destroy Water | Transmutation | — |
+> > | Cure Wounds | Abjuration | — |
+> > | Detect Evil and Good | Divination | C |
+> > | Detect Magic | Divination | C, R |
+> > | Detect Poison and Disease | Divination | C, R |
+> > | Guiding Bolt | Evocation | — |
+> > | Healing Word | Abjuration | — |
+> > | Inflict Wounds | Necromancy | — |
+> > | Protection from Evil and Good | Abjuration | C, M |
+> > | Purify Food and Drink | Transmutation | R |
+> > | Sanctuary | Abjuration | — |
+> > | Shield of Faith | Abjuration | C |
 > >
 > > #### Level 2 Cleric Spells
 > >
@@ -250,28 +244,27 @@ kind: "Classes"
 > >
 > > #### Level 3 Cleric Spells
 > >
-> > ```text
-> > Spell                          School          Special
-> > Animate Dead                   Necromancy         —
-> > Beacon of Hope                 Abjuration         C
-> > Bestow Curse                   Necromancy         C
-> > Clairvoyance                   Divination        C, M
-> > Create Food and Water          Conjuration        —
-> > Daylight                       Evocation          —
-> > Dispel Magic                   Abjuration         —
-> > Glyph of Warding               Abjuration         M
-> > Magic Circle                   Abjuration         M
-> > Mass Healing Word              Abjuration         —
-> > Meld into Stone                Transmutation      R
-> > Protection from Energy         Abjuration         C
-> > Remove Curse                   Abjuration         —
-> > Revivify                       Necromancy         M
-> > Sending                        Divination         —
-> > Speak with Dead                Necromancy         —
-> > Spirit Guardians               Conjuration        C
-> > Tongues                        Divination         —
-> > Water Walk                     Transmutation      R
-> > ```
+> > | Spell | School | Special |
+> > | --- | --- | --- |
+> > | Animate Dead | Necromancy | — |
+> > | Beacon of Hope | Abjuration | C |
+> > | Bestow Curse | Necromancy | C |
+> > | Clairvoyance | Divination | C, M |
+> > | Create Food and Water | Conjuration | — |
+> > | Daylight | Evocation | — |
+> > | Dispel Magic | Abjuration | — |
+> > | Glyph of Warding | Abjuration | M |
+> > | Magic Circle | Abjuration | M |
+> > | Mass Healing Word | Abjuration | — |
+> > | Meld into Stone | Transmutation | R |
+> > | Protection from Energy | Abjuration | C |
+> > | Remove Curse | Abjuration | — |
+> > | Revivify | Necromancy | M |
+> > | Sending | Divination | — |
+> > | Speak with Dead | Necromancy | — |
+> > | Spirit Guardians | Conjuration | C |
+> > | Tongues | Divination | — |
+> > | Water Walk | Transmutation | R |
 > >
 > > #### Level 4 Cleric Spells
 > >
@@ -289,22 +282,21 @@ kind: "Classes"
 > >
 > > #### Level 5 Cleric Spells
 > >
-> > ```text
-> > Spell                          School          Special
-> > Commune                        Divination         R
-> > Contagion                      Necromancy         —
-> > Dispel Evil and Good           Abjuration         C
-> > Flame Strike                   Evocation          —
-> > Geas                           Enchantment        —
-> > Greater Restoration            Abjuration         M
-> > Hallow                         Abjuration         M
-> > Insect Plague                  Conjuration        C
-> > Legend Lore                    Divination         M
-> > Mass Cure Wounds               Abjuration         —
-> > Planar Binding                 Abjuration         M
-> > Raise Dead                     Necromancy         M
-> > Scrying                        Divination        C, M
-> > ```
+> > | Spell | School | Special |
+> > | --- | --- | --- |
+> > | Commune | Divination | R |
+> > | Contagion | Necromancy | — |
+> > | Dispel Evil and Good | Abjuration | C |
+> > | Flame Strike | Evocation | — |
+> > | Geas | Enchantment | — |
+> > | Greater Restoration | Abjuration | M |
+> > | Hallow | Abjuration | M |
+> > | Insect Plague | Conjuration | C |
+> > | Legend Lore | Divination | M |
+> > | Mass Cure Wounds | Abjuration | — |
+> > | Planar Binding | Abjuration | M |
+> > | Raise Dead | Necromancy | M |
+> > | Scrying | Divination | C, M |
 > >
 > > #### Level 6 Cleric Spells
 > >
@@ -373,15 +365,12 @@ kind: "Classes"
 > >
 > > #### Life Domain Spells
 > >
-> > ```text
-> > Cleric        Prepared Spells
-> > Level
-> >      3        Aid, Bless, Cure Wounds,
-> >               Lesser Restoration
-> >      5        Mass Healing Word, Revivify
-> >      7        Aura of Life, Death Ward
-> >      9        Greater Restoration, Mass Cure Wounds
-> > ```
+> > | Cleric Level | Prepared Spells |
+> > | --- | --- |
+> > | 3 | Aid, Bless, Cure Wounds, Lesser Restoration |
+> > | 5 | Mass Healing Word, Revivify |
+> > | 7 | Aura of Life, Death Ward |
+> > | 9 | Greater Restoration, Mass Cure Wounds |
 > >
 > > #### Level 3: Preserve Life
 > >

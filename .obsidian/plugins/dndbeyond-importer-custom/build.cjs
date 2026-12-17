@@ -1,7 +1,7 @@
 'use strict';
 const fs=require('node:fs'),path=require('node:path');
 let entry=fs.readFileSync(path.join(__dirname,'entry.js'),'utf8');
-for(const name of ['importer','character-rules','character-sheet','description-renderer','compendium']) {
+for(const name of ['importer','character-rules','feature-rules','character-sheet','description-renderer','compendium','library-import','account','npc']) {
  const marker='require("./lib/'+name+'.js")';
  if(entry.split(marker).length!==2)throw Error('Expected one require for '+name);
  let source=fs.readFileSync(path.join(__dirname,'lib',name+'.js'),'utf8');

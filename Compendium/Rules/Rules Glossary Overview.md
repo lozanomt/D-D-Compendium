@@ -29,39 +29,39 @@ kind: "Rules"
 > >
 > > **AC:** Armor Class M Material
 > >
-> > ```text
-> > C      Concentration                component
-> > CE     Chaotic Evil          N      Neutral
-> > CG     Chaotic Good          NE     Neutral Evil
-> > Cha.   Charisma              NG     Neutral Good
-> > CN     Chaotic Neutral       NPC    Nonplayer
-> >                                     character
-> > Con.   Constitution
-> >                              PB     Proficiency Bonus
-> > CP     Copper Piece(s)
-> >                              PP     Platinum Piece(s)
-> > CR     Challenge Rating
-> >                              R      Ritual
-> > DC     Difficulty Class
-> >                              S      Somatic
-> > Dex.   Dexterity
-> >                                     component
-> > EP     Electrum Piece(s)
-> >                              SP     Silver Piece(s)
-> > GM     Game Master
-> >                              Str.   Strength
-> > GP     Gold Piece(s)
-> >                              V      Verbal
-> > HP     Hit Point(s)
-> >                                     component
-> > Int.   Intelligence
-> >                              Wis.   Wisdom
-> > LE     Lawful Evil
-> >                              XP     Experience
-> > LG     Lawful Good                  Point(s)
-> >                                     Point(s)
-> > LN     Lawful Neutral
-> > ```
+> > | Abbreviation | Meaning | Abbreviation | Meaning |
+> > | --- | --- | --- | --- |
+> > | C | Concentration |  | component |
+> > | CE | Chaotic Evil | N | Neutral |
+> > | CG | Chaotic Good | NE | Neutral Evil |
+> > | Cha. | Charisma | NG | Neutral Good |
+> > | CN | Chaotic Neutral | NPC | Nonplayer |
+> > |  |  |  | character |
+> > | Con. | Constitution |  |  |
+> > |  |  | PB | Proficiency Bonus |
+> > | CP | Copper Piece(s) |  |  |
+> > |  |  | PP | Platinum Piece(s) |
+> > | CR | Challenge Rating |  |  |
+> > |  |  | R | Ritual |
+> > | DC | Difficulty Class |  |  |
+> > |  |  | S | Somatic |
+> > | Dex. | Dexterity |  |  |
+> > |  |  |  | component |
+> > | EP | Electrum Piece(s) |  |  |
+> > |  |  | SP | Silver Piece(s) |
+> > | GM | Game Master |  |  |
+> > |  |  | Str. | Strength |
+> > | GP | Gold Piece(s) |  |  |
+> > |  |  | V | Verbal |
+> > | HP | Hit Point(s) |  |  |
+> > |  |  |  | component |
+> > | Int. | Intelligence |  |  |
+> > |  |  | Wis. | Wisdom |
+> > | LE | Lawful Evil |  |  |
+> > |  |  | XP | Experience |
+> > | LG | Lawful Good |  | Point(s) |
+> > |  |  |  | Point(s) |
+> > | LN | Lawful Neutral |  |  |
 > >
 > > #### Rules Definitions
 > >

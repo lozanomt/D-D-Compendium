@@ -59,30 +59,28 @@ kind: "Classes"
 > >
 > > #### Warlock Features
 > >
-> > ```text
-> >         Proficiency
-> > Level   Bonus        Class Features
-> >   1         +2       Eldritch Invocations, Pact Magic
-> >   2         +2       Magical Cunning
-> >   3         +2       Warlock Subclass
-> >   4         +2       Ability Score Improvement
-> >   5         +3       —
-> >   6         +3       Subclass feature
-> >   7         +3       —
-> >   8         +3       Ability Score Improvement
-> >   9         +4       Contact Patron
-> >   10        +4       Subclass feature
-> >   11        +4       Mystic Arcanum (level 6 spell)
-> >   12        +4       Ability Score Improvement
-> >   13        +5       Mystic Arcanum (level 7 spell)
-> >   14        +5       Subclass feature
-> >   15        +5       Mystic Arcanum (level 8 spell)
-> >   16        +5       Ability Score Improvement
-> >   17        +6       Mystic Arcanum (level 9 spell)
-> >   18        +6       —
-> >   19        +6       Epic Boon
-> >  20         +6       Eldritch Master
-> > ```
+> > | Level | Proficiency Bonus | Class Features |
+> > | --- | --- | --- |
+> > | 1 | +2 | Eldritch Invocations, Pact Magic |
+> > | 2 | +2 | Magical Cunning |
+> > | 3 | +2 | Warlock Subclass |
+> > | 4 | +2 | Ability Score Improvement |
+> > | 5 | +3 | — |
+> > | 6 | +3 | Subclass feature |
+> > | 7 | +3 | — |
+> > | 8 | +3 | Ability Score Improvement |
+> > | 9 | +4 | Contact Patron |
+> > | 10 | +4 | Subclass feature |
+> > | 11 | +4 | Mystic Arcanum (level 6 spell) |
+> > | 12 | +4 | Ability Score Improvement |
+> > | 13 | +5 | Mystic Arcanum (level 7 spell) |
+> > | 14 | +5 | Subclass feature |
+> > | 15 | +5 | Mystic Arcanum (level 8 spell) |
+> > | 16 | +5 | Ability Score Improvement |
+> > | 17 | +6 | Mystic Arcanum (level 9 spell) |
+> > | 18 | +6 | — |
+> > | 19 | +6 | Epic Boon |
+> > | 20 | +6 | Eldritch Master |
 > >
 > > qualify. You can’t replace an invocation if it’s a prerequisite for another invocation that you have.
 > >
@@ -98,30 +96,28 @@ kind: "Classes"
 > >
 > > When you reach Warlock levels 4 and 10, you learn another Warlock cantrip of your choice, as shown in the Cantrips column of the Warlock Features table.
 > >
-> > ```text
-> >   Eldritch                Prepared      Spell     Slot
-> > Invocations   Cantrips      Spells      Slots     Level
-> >      1            2           2           1         1
-> >      3            2           3           2         1
-> >      3            2           4           2         2
-> >      3            3           5           2         2
-> >      5            3           6           2         3
-> >      5            3           7           2         3
-> >      6            3           8           2         4
-> >      6            3           9           2         4
-> >      7            3           10          2         5
-> >      7            4           10          2         5
-> >      7            4           11          3         5
-> >      8            4           11          3         5
-> >      8            4           12          3         5
-> >      8            4           12          3         5
-> >      9            4           13          3         5
-> >      9            4           13          3         5
-> >      9            4           14          4         5
-> >      10           4           14          4         5
-> >      10           4           15          4         5
-> >      10           4           15          4         5
-> > ```
+> > | Eldritch Invocations | Cantrips | Prepared Spells | Spell Slots | Slot Level |
+> > | --- | --- | --- | --- | --- |
+> > | 1 | 2 | 2 | 1 | 1 |
+> > | 3 | 2 | 3 | 2 | 1 |
+> > | 3 | 2 | 4 | 2 | 2 |
+> > | 3 | 3 | 5 | 2 | 2 |
+> > | 5 | 3 | 6 | 2 | 3 |
+> > | 5 | 3 | 7 | 2 | 3 |
+> > | 6 | 3 | 8 | 2 | 4 |
+> > | 6 | 3 | 9 | 2 | 4 |
+> > | 7 | 3 | 10 | 2 | 5 |
+> > | 7 | 4 | 10 | 2 | 5 |
+> > | 7 | 4 | 11 | 3 | 5 |
+> > | 8 | 4 | 11 | 3 | 5 |
+> > | 8 | 4 | 12 | 3 | 5 |
+> > | 8 | 4 | 12 | 3 | 5 |
+> > | 9 | 4 | 13 | 3 | 5 |
+> > | 9 | 4 | 13 | 3 | 5 |
+> > | 9 | 4 | 14 | 4 | 5 |
+> > | 10 | 4 | 14 | 4 | 5 |
+> > | 10 | 4 | 15 | 4 | 5 |
+> > | 10 | 4 | 15 | 4 | 5 |
 > >
 > > Spell Slots. The Warlock Features table shows how many spell slots you have to cast your Warlock spells of levels 1–5. The table also shows the level of those slots, all of which are the same level. You regain all expended Pact Magic spell slots when you finish a Short or Long Rest.
 > >
@@ -391,21 +387,20 @@ kind: "Classes"
 > >
 > > #### Level 1 Warlock Spells
 > >
-> > ```text
-> > Spell                          School          Special
-> > Bane                           Enchantment        C
-> > Charm Person                   Enchantment        —
-> > Comprehend Languages           Divination         R
-> > Detect Magic                   Divination        C, R
-> > Expeditious Retreat            Transmutation      C
-> > Hellish Rebuke                 Evocation          —
-> > Hex                            Enchantment        C
-> > Hideous Laughter               Enchantment        C
-> > Illusory Script                Illusion          R, M
-> > Protection from Evil and Good  Abjuration        C, M
-> > Speak with Animals             Divination         R
-> > Unseen Servant                 Conjuration        R
-> > ```
+> > | Spell | School | Special |
+> > | --- | --- | --- |
+> > | Bane | Enchantment | C |
+> > | Charm Person | Enchantment | — |
+> > | Comprehend Languages | Divination | R |
+> > | Detect Magic | Divination | C, R |
+> > | Expeditious Retreat | Transmutation | C |
+> > | Hellish Rebuke | Evocation | — |
+> > | Hex | Enchantment | C |
+> > | Hideous Laughter | Enchantment | C |
+> > | Illusory Script | Illusion | R, M |
+> > | Protection from Evil and Good | Abjuration | C, M |
+> > | Speak with Animals | Divination | R |
+> > | Unseen Servant | Conjuration | R |
 > >
 > > #### Level 2 Warlock Spells
 > >
@@ -453,16 +448,15 @@ kind: "Classes"
 > >
 > > #### Level 5 Warlock Spells
 > >
-> > ```text
-> > Spell                          School          Special
-> > Contact Other Plane            Divination         R
-> > Dream                          Illusion           —
-> > Hold Monster                   Enchantment        C
-> > Mislead                        Illusion           C
-> > Planar Binding                 Abjuration         M
-> > Scrying                        Divination        C, M
-> > Teleportation Circle           Conjuration        M
-> > ```
+> > | Spell | School | Special |
+> > | --- | --- | --- |
+> > | Contact Other Plane | Divination | R |
+> > | Dream | Illusion | — |
+> > | Hold Monster | Enchantment | C |
+> > | Mislead | Illusion | C |
+> > | Planar Binding | Abjuration | M |
+> > | Scrying | Divination | C, M |
+> > | Teleportation Circle | Conjuration | M |
 > >
 > > #### Level 6 Warlock Spells
 > >
@@ -520,14 +514,12 @@ kind: "Classes"
 > >
 > > #### Fiend Spells
 > >
-> > ```text
-> > Warlock Level    Spells
-> >        3         Burning Hands, Command,
-> >                  Scorching Ray, Suggestion
-> >        5         Fireball, Stinking Cloud
-> >        7         Fire Shield, Wall of Fire
-> >        9         Geas, Insect Plague
-> > ```
+> > | Warlock Level | Spells |
+> > | --- | --- |
+> > | 3 | Burning Hands, Command, Scorching Ray, Suggestion |
+> > | 5 | Fireball, Stinking Cloud |
+> > | 7 | Fire Shield, Wall of Fire |
+> > | 9 | Geas, Insect Plague |
 > >
 > > #### Level 6: Dark One’s Own Luck
 > >

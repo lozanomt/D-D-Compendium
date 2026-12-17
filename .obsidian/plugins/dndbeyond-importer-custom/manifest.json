@@ -1,7 +1,7 @@
 {
   "id": "dndbeyond-importer-custom",
-  "name": "DnD Beyond Importer — Custom",
-  "version": "0.8.4",
+  "name": "D&D Compendium \u2014 Beyond Importer",
+  "version": "0.16.0",
   "minAppVersion": "1.12.0",
   "description": "D&D Beyond character sheets, local adventuring controls, and bulk SRD compendium import from plugin settings.",
   "author": "D&D Compendium",

@@ -12,6 +12,100 @@ tags:
 > tempHp:0
 > ```
 >
+> > <!-- dndcustom-current-reference:start -->
+> > [!player-reference]- Current character data (authoritative local snapshot)
+> > ## Current character statistics
+> > This managed reference uses the same calculation engine and local tracker state as the interactive card. Older imported references below are historical and may disagree. Conditions and temporary spell effects are not automatically applied by the rules engine.
+> > 
+> > **Character:** Asher Black
+> > **Classes:** Ranger 3 / Rogue 1 · Level 4
+> > 
+> > | HP | AC | Speed | Initiative | Proficiency Bonus |
+> > | --- | --- | --- | --- | --- |
+> > | 35 / 35 | 14 | 30 ft | +2 | +2 |
+> > 
+> > ### Current ability scores and saving throws
+> > | Ability | Score | Modifier | Saving throw |
+> > | --- | --- | --- | --- |
+> > | STR | 10 | +0 | +2 |
+> > | DEX | 15 | +2 | +4 |
+> > | CON | 14 | +2 | +2 |
+> > | INT | 8 | -1 | +1 |
+> > | WIS | 16 | +3 | +3 |
+> > | CHA | 12 | +1 | +1 |
+> > 
+> > ### Current attacks and actions
+> > | Action | Type | Attack bonus | Dice | Modifier | Range |
+> > | --- | --- | --- | --- | --- | --- |
+> > | Unarmed Strike | Action | +2 | — | +1 | 5 ft. |
+> > | Dagger | Action | +4 | 1d4 | +2 | 20/60 ft. |
+> > | Handaxe | Action | +2 | 1d6 | +0 | 20/60 ft. |
+> > | Blowgun | Action | +6 | — | +3 | 25/100 ft. |
+> > | Longbow | Action | +6 | 1d8 | +2 | 150/600 ft. |
+> > | Hunter’s Mark | Bonus Action | +0 | 1d6 | +0 | 90 ft. |
+> > | Hunter’s Lore | Bonus Action | — | — | — | — |
+> > | Sneak Attack | Other | — | 1d6 | +0 | — |
+> > | Horde Breaker | Action | — | — | — | 5 ft. |
+> > | Slow (Longbow) | Action | — | — | — | — |
+> > | Vex (Handaxe) | Action | — | — | — | — |
+> > | Vex (Blowgun) | Action | — | — | — | — |
+> > | Nick (Dagger) | Action | — | — | — | — |
+> > 
+> > ### Current prepared and granted spells
+> > | Spell | Level | Spell attack | Save DC | Free uses remaining |
+> > | --- | --- | --- | --- | --- |
+> > | Hunter's Mark | 1 | — | — | 1/1 |
+> > | Hunter's Mark | 1 | — | — | — |
+> > | Locate Object | 2 | — | — | 1/1 |
+> > 
+> > ### Current spell slots and resources
+> > | Resource | Remaining / maximum |
+> > | --- | --- |
+> > | Level 1 spell slots | 3/3 |
+> > | Hunter’s Mark | 2/2 |
+> > | Ranger d10 Hit Dice | 3/3 |
+> > | Rogue d8 Hit Dice | 1/1 |
+> > 
+> > ### Current inventory
+> > | Item | Quantity | Equipped | Attuned |
+> > | --- | --- | --- | --- |
+> > | Studded Leather | 1 | Yes | No |
+> > | Dagger | 1 | Yes | No |
+> > | Handaxe | 1 | Yes | No |
+> > | Blowgun | 1 | Yes | No |
+> > | Longbow | 1 | Yes | No |
+> > | Blowgun Needles | 50 | No | No |
+> > | Backpack | 1 | No | No |
+> > | Quiver | 1 | No | No |
+> > | Arrows | 20 | No | No |
+> > | Sprig of Mistletoe | 1 | No | No |
+> > | Oil | 2 | No | No |
+> > | Rations | 10 | No | No |
+> > | Rope | 1 | No | No |
+> > | Bedroll | 1 | No | No |
+> > | Tinderbox | 1 | No | No |
+> > | Torch | 10 | No | No |
+> > | Waterskin | 1 | No | No |
+> > 
+> > **Currency:** 0 CP · 0 SP · 0 EP · 20 GP · 0 PP
+> > **Active class features:** Hunter’s Lore, Hunter’s Prey, Core Ranger Traits, Spellcasting, Favored Enemy, Weapon Mastery, Deft Explorer, Fighting Style, Ranger Subclass, Core Rogue Traits, Expertise, Sneak Attack, Thieves’ Cant, Weapon Mastery
+> > **Tracked conditions:** None
+> > **Exhaustion:** 0
+> > **Concentration:** None
+> > **Heroic Inspiration:** No
+> > **Death saves:** 0 successes / 0 failures
+> > ### Current local notes
+> > | Field | Text |
+> > | --- | --- |
+> > | Session notes | Asher is a hunter who spends time in solitude. He enjoys quiet forests and the hunt.   |
+> > 
+> > ### Current local companions
+> > | Name | Type | HP | Notes |
+> > | --- | --- | --- | --- |
+> > 
+> > <!-- dndcustom-current-reference:end -->
+>
+>
 > > [!player-reference]- Imported character reference
 > > # Asher Black
 > > 

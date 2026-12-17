@@ -56,33 +56,28 @@ kind: "Classes"
 > >
 > > #### Druid Features
 > >
-> > ```text
-> >                                                                                    ——Spell Slots per Spell Level——
-> >         Proficiency                                Wild               Prepared
-> > Level     Bonus      Class Features                Shape   Cantrips     Spells     1   2    3   4    5   6    7   8    9
-> >   1         +2       Spellcasting, Druidic,          —         2          4        2  —    —   —    —   —    —   —    —
-> >                      Primal Order
-> >   2         +2       Wild Shape,                     2         2          5        3  —    —   —    —   —    —   —    —
-> >                      Wild Companion
-> >   3         +2       Druid Subclass                  2         2          6        4   2   —   —    —   —    —   —    —
-> >   4         +2       Ability Score Improvement       2         3          7        4   3   —   —    —   —    —   —    —
-> >   5         +3       Wild Resurgence                 2         3          9        4   3    2  —    —   —    —   —    —
-> >   6         +3       Subclass feature                3         3          10       4   3    3  —    —   —    —   —    —
-> >   7         +3       Elemental Fury                  3         3          11       4   3    3   1   —   —    —   —    —
-> >   8         +3       Ability Score Improvement       3         3          12       4   3    3   2   —   —    —   —    —
-> >   9         +4       —                               3         3          14       4   3    3   3    1  —    —   —    —
-> >   10        +4       Subclass feature                3         4          15       4   3    3   3    2  —    —   —    —
-> >   11        +4       —                               3         4          16       4   3    3   3    2   1   —   —    —
-> >   12        +4       Ability Score Improvement       3         4          16       4   3    3   3    2   1   —   —    —
-> >   13        +5       —                               3         4          17       4   3    3   3    2   1    1  —    —
-> >   14        +5       Subclass feature                3         4          17       4   3    3   3    2   1    1  —    —
-> >   15        +5       Improved Elemental Fury         3         4          18       4   3    3   3    2   1    1   1   —
-> >   16        +5       Ability Score Improvement       3         4          18       4   3    3   3    2   1    1   1   —
-> >   17        +6       —                               4         4          19       4   3    3   3    2   1    1   1    1
-> >   18        +6       Beast Spells                    4         4          20       4   3    3   3    3   1    1   1    1
-> >   19        +6       Epic Boon                       4         4          21       4   3    3   3    3   2    1   1    1
-> >   20        +6       Archdruid                       4         4          22       4   3    3   3    3   2    2   1    1
-> > ```
+> > | Level | Proficiency Bonus | Class Features | Wild Shape | Cantrips | Prepared Spells | Slot 1 | Slot 2 | Slot 3 | Slot 4 | Slot 5 | Slot 6 | Slot 7 | Slot 8 | Slot 9 |
+> > | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+> > | 1 | +2 | Spellcasting, Druidic, Primal Order | — | 2 | 4 | 2 | — | — | — | — | — | — | — | — |
+> > | 2 | +2 | Wild Shape, Wild Companion | 2 | 2 | 5 | 3 | — | — | — | — | — | — | — | — |
+> > | 3 | +2 | Druid Subclass | 2 | 2 | 6 | 4 | 2 | — | — | — | — | — | — | — |
+> > | 4 | +2 | Ability Score Improvement | 2 | 3 | 7 | 4 | 3 | — | — | — | — | — | — | — |
+> > | 5 | +3 | Wild Resurgence | 2 | 3 | 9 | 4 | 3 | 2 | — | — | — | — | — | — |
+> > | 6 | +3 | Subclass feature | 3 | 3 | 10 | 4 | 3 | 3 | — | — | — | — | — | — |
+> > | 7 | +3 | Elemental Fury | 3 | 3 | 11 | 4 | 3 | 3 | 1 | — | — | — | — | — |
+> > | 8 | +3 | Ability Score Improvement | 3 | 3 | 12 | 4 | 3 | 3 | 2 | — | — | — | — | — |
+> > | 9 | +4 | — | 3 | 3 | 14 | 4 | 3 | 3 | 3 | 1 | — | — | — | — |
+> > | 10 | +4 | Subclass feature | 3 | 4 | 15 | 4 | 3 | 3 | 3 | 2 | — | — | — | — |
+> > | 11 | +4 | — | 3 | 4 | 16 | 4 | 3 | 3 | 3 | 2 | 1 | — | — | — |
+> > | 12 | +4 | Ability Score Improvement | 3 | 4 | 16 | 4 | 3 | 3 | 3 | 2 | 1 | — | — | — |
+> > | 13 | +5 | — | 3 | 4 | 17 | 4 | 3 | 3 | 3 | 2 | 1 | 1 | — | — |
+> > | 14 | +5 | Subclass feature | 3 | 4 | 17 | 4 | 3 | 3 | 3 | 2 | 1 | 1 | — | — |
+> > | 15 | +5 | Improved Elemental Fury | 3 | 4 | 18 | 4 | 3 | 3 | 3 | 2 | 1 | 1 | 1 | — |
+> > | 16 | +5 | Ability Score Improvement | 3 | 4 | 18 | 4 | 3 | 3 | 3 | 2 | 1 | 1 | 1 | — |
+> > | 17 | +6 | — | 4 | 4 | 19 | 4 | 3 | 3 | 3 | 2 | 1 | 1 | 1 | 1 |
+> > | 18 | +6 | Beast Spells | 4 | 4 | 20 | 4 | 3 | 3 | 3 | 3 | 1 | 1 | 1 | 1 |
+> > | 19 | +6 | Epic Boon | 4 | 4 | 21 | 4 | 3 | 3 | 3 | 3 | 2 | 1 | 1 | 1 |
+> > | 20 | +6 | Archdruid | 4 | 4 | 22 | 4 | 3 | 3 | 3 | 3 | 2 | 2 | 1 | 1 |
 > >
 > > how you use those rules with Druid spells, which appear on the Druid spell list later in the class’s description.
 > >
@@ -223,73 +218,70 @@ kind: "Classes"
 > >
 > > #### Level 1 Druid Spells
 > >
-> > ```text
-> > Spell                          School          Special
-> > Animal Friendship              Enchantment        —
-> > Charm Person                   Enchantment        —
-> > Create or Destroy Water        Transmutation      —
-> > Cure Wounds                    Abjuration         —
-> > Detect Magic                   Divination        C, R
-> > Detect Poison and Disease      Divination        C, R
-> > Entangle                       Conjuration        C
-> > Faerie Fire                    Evocation          C
-> > Fog Cloud                      Conjuration        C
-> > Goodberry                      Conjuration        —
-> > Healing Word                   Abjuration         —
-> > Ice Knife                      Conjuration        —
-> > Jump                           Transmutation      —
-> > Longstrider                    Transmutation      —
-> > Protection from Evil and Good  Abjuration        C, M
-> > Purify Food and Drink          Transmutation      R
-> > Speak with Animals             Divination         R
-> > Thunderwave                    Evocation          —
-> > ```
+> > | Spell | School | Special |
+> > | --- | --- | --- |
+> > | Animal Friendship | Enchantment | — |
+> > | Charm Person | Enchantment | — |
+> > | Create or Destroy Water | Transmutation | — |
+> > | Cure Wounds | Abjuration | — |
+> > | Detect Magic | Divination | C, R |
+> > | Detect Poison and Disease | Divination | C, R |
+> > | Entangle | Conjuration | C |
+> > | Faerie Fire | Evocation | C |
+> > | Fog Cloud | Conjuration | C |
+> > | Goodberry | Conjuration | — |
+> > | Healing Word | Abjuration | — |
+> > | Ice Knife | Conjuration | — |
+> > | Jump | Transmutation | — |
+> > | Longstrider | Transmutation | — |
+> > | Protection from Evil and Good | Abjuration | C, M |
+> > | Purify Food and Drink | Transmutation | R |
+> > | Speak with Animals | Divination | R |
+> > | Thunderwave | Evocation | — |
 > >
 > > #### Level 2 Druid Spells
 > >
-> > ```text
-> > Spell                          School          Special
-> > Aid                            Abjuration         —
-> > Animal Messenger               Enchantment        R
-> > Augury                         Divination        R, M
-> > Barkskin                       Transmutation      —
-> > Continual Flame                Evocation          M
-> > Darkvision                     Transmutation      —
-> > Enhance Ability                Transmutation      C
-> > Enlarge/Reduce                 Transmutation      C
-> > Find Traps                     Divination         —
-> > Flame Blade                    Evocation          C
-> > Flaming Sphere                 Evocation          C
-> > Gust of Wind                   Evocation          C
-> > Heat Metal                     Transmutation      C
-> > Hold Person                    Enchantment        C
-> > Lesser Restoration             Abjuration         —
-> > Locate Animals or Plants       Divination         R
-> > Locate Object                  Divination         C
-> > Moonbeam                       Evocation          C
-> > Pass without Trace             Abjuration         C
-> > Protection from Poison         Abjuration         —
-> > Spike Growth                   Transmutation      C
-> > ```
+> > | Spell | School | Special |
+> > | --- | --- | --- |
+> > | Aid | Abjuration | — |
+> > | Animal Messenger | Enchantment | R |
+> > | Augury | Divination | R, M |
+> > | Barkskin | Transmutation | — |
+> > | Continual Flame | Evocation | M |
+> > | Darkvision | Transmutation | — |
+> > | Enhance Ability | Transmutation | C |
+> > | Enlarge/Reduce | Transmutation | C |
+> > | Find Traps | Divination | — |
+> > | Flame Blade | Evocation | C |
+> > | Flaming Sphere | Evocation | C |
+> > | Gust of Wind | Evocation | C |
+> > | Heat Metal | Transmutation | C |
+> > | Hold Person | Enchantment | C |
+> > | Lesser Restoration | Abjuration | — |
+> > | Locate Animals or Plants | Divination | R |
+> > | Locate Object | Divination | C |
+> > | Moonbeam | Evocation | C |
+> > | Pass without Trace | Abjuration | C |
+> > | Protection from Poison | Abjuration | — |
+> > | Spike Growth | Transmutation | C |
 > >
 > > #### Level 3 Druid Spells
 > >
-> > ```text
-> > Spell                          School          Special
-> > Call Lightning                 Conjuration        C
-> > Conjure Animals                Conjuration        C
-> > Daylight                       Evocation          —
-> > Dispel Magic                   Abjuration         —
-> > Meld into Stone                Transmutation      R
-> > Plant Growth                   Transmutation      —
-> > Protection from Energy         Abjuration         C
-> > Revivify                       Necromancy         M
-> > Sleet Storm                    Conjuration        C
-> > Speak with Plants              Transmutation      —
-> > Water Breathing                Transmutation      R
-> > Water Walk                     Transmutation      R
-> > Wind Wall                      Evocation          C
-> > ```
+> > | Spell | School | Special |
+> > | --- | --- | --- |
+> > | Call Lightning | Conjuration | C |
+> > | Conjure Animals | Conjuration | C |
+> > | Daylight | Evocation | — |
+> > | Dispel Magic | Abjuration | — |
+> > | Meld into Stone | Transmutation | R |
+> > | Plant Growth | Transmutation | — |
+> > | Protection from Energy | Abjuration | C |
+> > | Revivify | Necromancy | M |
+> > | Sleet Storm | Conjuration | C |
+> > | Speak with Plants | Transmutation | — |
+> > | Water Breathing | Transmutation | R |
+> > | Water Walk | Transmutation | R |
+> > | Wind Wall | Evocation | C |
 > >
 > > #### Level 4 Druid Spells
 > >
@@ -316,24 +308,23 @@ kind: "Classes"
 > >
 > > #### Level 5 Druid Spells
 > >
-> > ```text
-> > Spell                          School          Special
-> > Antilife Shell                 Abjuration         C
-> > Awaken                         Transmutation      M
-> > Commune with Nature            Divination         R
-> > Cone of Cold                   Evocation          —
-> > Conjure Elemental              Conjuration        C
-> > Contagion                      Necromancy         —
-> > Geas                           Enchantment        —
-> > Greater Restoration            Abjuration         M
-> > Insect Plague                  Conjuration        C
-> > Mass Cure Wounds               Abjuration         —
-> > Planar Binding                 Abjuration         M
-> > Reincarnate                    Necromancy         M
-> > Scrying                        Divination        C, M
-> > Tree Stride                    Conjuration        C
-> > Wall of Stone                  Evocation          C
-> > ```
+> > | Spell | School | Special |
+> > | --- | --- | --- |
+> > | Antilife Shell | Abjuration | C |
+> > | Awaken | Transmutation | M |
+> > | Commune with Nature | Divination | R |
+> > | Cone of Cold | Evocation | — |
+> > | Conjure Elemental | Conjuration | C |
+> > | Contagion | Necromancy | — |
+> > | Geas | Enchantment | — |
+> > | Greater Restoration | Abjuration | M |
+> > | Insect Plague | Conjuration | C |
+> > | Mass Cure Wounds | Abjuration | — |
+> > | Planar Binding | Abjuration | M |
+> > | Reincarnate | Necromancy | M |
+> > | Scrying | Divination | C, M |
+> > | Tree Stride | Conjuration | C |
+> > | Wall of Stone | Evocation | C |
 > >
 > > #### Level 6 Druid Spells
 > >
@@ -397,43 +388,39 @@ kind: "Classes"
 > >
 > > #### Arid Land
 > >
-> > ```text
-> > Druid Level    Circle Spells
-> >      3         Blur, Burning Hands, Fire Bolt
-> >      5         Fireball
-> >      7         Blight
-> >      9         Wall of Stone
-> > ```
+> > | Druid Level | Circle Spells |
+> > | --- | --- |
+> > | 3 | Blur, Burning Hands, Fire Bolt |
+> > | 5 | Fireball |
+> > | 7 | Blight |
+> > | 9 | Wall of Stone |
 > >
 > > #### Polar Land
 > >
-> > ```text
-> > Druid Level    Circle Spells
-> >      3         Fog Cloud, Hold Person, Ray of Frost
-> >      5         Sleet Storm
-> >      7         Ice Storm
-> >      9         Cone of Cold
-> > ```
+> > | Druid Level | Circle Spells |
+> > | --- | --- |
+> > | 3 | Fog Cloud, Hold Person, Ray of Frost |
+> > | 5 | Sleet Storm |
+> > | 7 | Ice Storm |
+> > | 9 | Cone of Cold |
 > >
 > > #### Temperate Land
 > >
-> > ```text
-> > Druid Level     Circle Spells
-> >      3          Misty Step, Shocking Grasp, Sleep
-> >      5          Lightning Bolt
-> >      7          Freedom of Movement
-> >      9          Tree Stride
-> > ```
+> > | Druid Level | Circle Spells |
+> > | --- | --- |
+> > | 3 | Misty Step, Shocking Grasp, Sleep |
+> > | 5 | Lightning Bolt |
+> > | 7 | Freedom of Movement |
+> > | 9 | Tree Stride |
 > >
 > > #### Tropical Land
 > >
-> > ```text
-> > Druid Level     Circle Spells
-> >      3          Acid Splash, Ray of Sickness, Web
-> >      5          Stinking Cloud
-> >      7          Polymorph
-> >      9          Insect Plague
-> > ```
+> > | Druid Level | Circle Spells |
+> > | --- | --- |
+> > | 3 | Acid Splash, Ray of Sickness, Web |
+> > | 5 | Stinking Cloud |
+> > | 7 | Polymorph |
+> > | 9 | Insect Plague |
 > >
 > > #### Level 3: Land’s Aid
 > >

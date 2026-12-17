@@ -6,6 +6,22 @@
   "includeBackstory": true,
   "fiveEtoolsEnabled": false,
   "fiveEtoolsBaseUrl": "https://5e.tools",
+  "inference": {
+    "activeId": "importer",
+    "profiles": [
+      {
+        "id": "importer",
+        "name": "Importer",
+        "provider": "colibri",
+        "model": "",
+        "temperature": 0,
+        "context": null,
+        "output": 512,
+        "timeout": 30,
+        "reasoning": "off"
+      }
+    ]
+  },
   "__customRuntime": {
     "version": 1,
     "characters": {
@@ -17319,6 +17335,145 @@
           "lifestyle": null,
           "inventory": [
             {
+              "id": 1136607454,
+              "entityTypeId": 1439493548,
+              "definition": {
+                "id": 2412184,
+                "baseTypeId": 2103445194,
+                "entityTypeId": 112130694,
+                "definitionKey": "112130694:2412184",
+                "canEquip": true,
+                "magic": true,
+                "name": "Eldritch Claw Tattoo",
+                "snippet": "",
+                "weight": 0,
+                "weightMultiplier": 1,
+                "capacity": "",
+                "capacityWeight": 0,
+                "type": "Wondrous item",
+                "description": "<p>Produced by a special needle, this magic tattoo depicts clawlike forms and other jagged shapes.</p>\r\n<p><em><strong>Tattoo Attunement.</strong></em> To attune to this item, you hold the needle to your skin where you want the tattoo to appear, pressing the needle there throughout the attunement process. When the attunement is complete, the needle turns into the ink that becomes the tattoo, which appears on the skin.</p>\r\n<p>If your attunement to the tattoo ends, the tattoo vanishes, and the needle reappears in your space.</p>\r\n<p><em><strong>Magical Strikes.</strong></em> While the tattoo is on your skin, your unarmed strikes are considered magical for the purpose of overcoming immunity and resistance to nonmagical attacks, and you gain a +1 bonus to attack and damage rolls with unarmed strikes.</p>\r\n<p><em><strong>Eldritch Maul.</strong></em> As a bonus action, you can empower the tattoo for 1 minute. For the duration, each of your melee attacks with a weapon or an unarmed strike can reach a target up to 15 feet away from you, as inky tendrils launch toward the target. In addition, your melee attacks deal an extra 1d6 force damage on a hit. Once used, this bonus action can’t be used again until the next dawn.</p>",
+                "canAttune": true,
+                "attunementDescription": "",
+                "rarity": "Uncommon",
+                "isHomebrew": false,
+                "version": null,
+                "sourceId": null,
+                "sourcePageNumber": null,
+                "stackable": false,
+                "bundleSize": 1,
+                "avatarUrl": null,
+                "largeAvatarUrl": null,
+                "filterType": "Wondrous item",
+                "cost": null,
+                "isPack": false,
+                "tags": [],
+                "grantedModifiers": [
+                  {
+                    "fixedValue": 1,
+                    "id": "19809712",
+                    "entityId": null,
+                    "entityTypeId": null,
+                    "type": "damage",
+                    "subType": "unarmed-attacks",
+                    "dice": null,
+                    "restriction": "",
+                    "statId": null,
+                    "requiresAttunement": true,
+                    "duration": null,
+                    "friendlyTypeName": "Damage",
+                    "friendlySubtypeName": "Unarmed Attacks",
+                    "isGranted": true,
+                    "bonusTypes": [],
+                    "value": 1,
+                    "availableToMulticlass": false,
+                    "modifierTypeId": 2,
+                    "modifierSubTypeId": 1049,
+                    "componentId": 2412184,
+                    "componentTypeId": 112130694,
+                    "tagConstraints": []
+                  },
+                  {
+                    "fixedValue": 1,
+                    "id": "19809713",
+                    "entityId": null,
+                    "entityTypeId": null,
+                    "type": "bonus",
+                    "subType": "unarmed-attacks",
+                    "dice": null,
+                    "restriction": "",
+                    "statId": null,
+                    "requiresAttunement": true,
+                    "duration": null,
+                    "friendlyTypeName": "Bonus",
+                    "friendlySubtypeName": "Unarmed Attacks",
+                    "isGranted": true,
+                    "bonusTypes": [],
+                    "value": 1,
+                    "availableToMulticlass": false,
+                    "modifierTypeId": 1,
+                    "modifierSubTypeId": 1048,
+                    "componentId": 2412184,
+                    "componentTypeId": 112130694,
+                    "tagConstraints": []
+                  }
+                ],
+                "subType": null,
+                "isConsumable": false,
+                "weaponBehaviors": [],
+                "baseItemId": null,
+                "baseArmorName": null,
+                "strengthRequirement": null,
+                "armorClass": null,
+                "stealthCheck": null,
+                "damage": null,
+                "damageType": null,
+                "fixedDamage": null,
+                "properties": null,
+                "attackType": null,
+                "categoryId": null,
+                "range": null,
+                "longRange": null,
+                "isMonkWeapon": false,
+                "levelInfusionGranted": null,
+                "sources": [
+                  {
+                    "sourceId": 67,
+                    "pageNumber": 126,
+                    "sourceType": 1
+                  }
+                ],
+                "armorTypeId": null,
+                "gearTypeId": 10,
+                "groupedId": null,
+                "canBeAddedToInventory": true,
+                "isContainer": false,
+                "isCustomItem": false,
+                "isLegacy": false
+              },
+              "definitionId": 0,
+              "definitionTypeId": 0,
+              "displayAsAttack": null,
+              "quantity": 1,
+              "isAttuned": false,
+              "equipped": false,
+              "equippedEntityTypeId": null,
+              "equippedEntityId": null,
+              "chargesUsed": 0,
+              "limitedUse": {
+                "maxUses": 1,
+                "numberUsed": 0,
+                "resetType": "Dawn",
+                "resetTypeDescription": ""
+              },
+              "containerEntityId": 173183590,
+              "containerEntityTypeId": 1581111423,
+              "containerDefinitionKey": "1581111423:173183590",
+              "currency": null,
+              "originEntityTypeId": null,
+              "originEntityId": null,
+              "originDefinitionKey": null
+            },
+            {
               "id": 1116453606,
               "entityTypeId": 1439493548,
               "definition": {
@@ -23008,6 +23163,7 @@
             41,
             42,
             43,
+            44,
             45,
             46,
             47,
@@ -23039,11 +23195,11 @@
                 "id": 3610683,
                 "entityTypeId": 420821570,
                 "definition": {
-                  "id": 2140,
-                  "definitionKey": "1118725998:2140",
+                  "id": 2619143,
+                  "definitionKey": "1118725998:2619143",
                   "name": "Healing Word",
                   "level": 1,
-                  "school": "Evocation",
+                  "school": "Abjuration",
                   "duration": {
                     "durationInterval": 0,
                     "durationUnit": null,
@@ -23060,7 +23216,7 @@
                     "aoeValue": null
                   },
                   "asPartOfWeaponAttack": false,
-                  "description": "<p>A creature of your choice that you can see within range regains hit points equal to 1d4 + your spellcasting ability modifier. This spell has no effect on undead or constructs.</p>\r\n<p><em><strong>At Higher Levels.</strong></em> When you cast this spell using a spell slot of 2nd level or higher, the healing increases by 1d4 for each slot level above 1st.</p>",
+                  "description": "<p>A creature of your choice that you can see within range regains Hit Points equal to 2d4 plus your spellcasting ability modifier.</p>\r\n<p><strong><em>Using a Higher-Level Spell Slot.</em></strong> The healing increases by 2d4 for each spell slot level above 1.</p>",
                   "snippet": "",
                   "concentration": false,
                   "ritual": false,
@@ -23079,7 +23235,7 @@
                   "isHomebrew": false,
                   "version": null,
                   "sourceId": null,
-                  "sourcePageNumber": 250,
+                  "sourcePageNumber": 284,
                   "requiresSavingThrow": false,
                   "requiresAttackRoll": false,
                   "atHigherLevels": {
@@ -23096,13 +23252,13 @@
                   "modifiers": [
                     {
                       "fixedValue": null,
-                      "id": "spell_2140_153",
+                      "id": "spell_2619143_2142233",
                       "entityId": null,
                       "entityTypeId": null,
                       "type": "bonus",
                       "subType": "hit-points",
                       "dice": null,
-                      "restriction": "Unaffected: constructs, undead",
+                      "restriction": "",
                       "statId": null,
                       "requiresAttunement": false,
                       "duration": null,
@@ -23117,11 +23273,11 @@
                       "componentId": 0,
                       "componentTypeId": 0,
                       "die": {
-                        "diceCount": 1,
+                        "diceCount": 2,
                         "diceValue": 4,
                         "diceMultiplier": null,
                         "fixedValue": null,
-                        "diceString": "1d4"
+                        "diceString": "2d4"
                       },
                       "count": 1,
                       "durationUnit": null,
@@ -23132,11 +23288,11 @@
                             "level": 1,
                             "typeId": 15,
                             "dice": {
-                              "diceCount": 1,
+                              "diceCount": 2,
                               "diceValue": 4,
                               "diceMultiplier": null,
                               "fixedValue": 0,
-                              "diceString": "1d4"
+                              "diceString": "2d4"
                             },
                             "value": null,
                             "details": ""
@@ -23161,20 +23317,15 @@
                   "scaleType": "spellscale",
                   "sources": [
                     {
-                      "sourceId": 1,
-                      "pageNumber": null,
-                      "sourceType": 2
-                    },
-                    {
-                      "sourceId": 2,
-                      "pageNumber": 250,
+                      "sourceId": 145,
+                      "pageNumber": 284,
                       "sourceType": 1
                     }
                   ],
                   "spellGroups": [
                     1
                   ],
-                  "isLegacy": true
+                  "isLegacy": false
                 },
                 "definitionId": 0,
                 "prepared": false,
@@ -23211,30 +23362,30 @@
                 "id": 3610684,
                 "entityTypeId": 420821570,
                 "definition": {
-                  "id": 2236,
-                  "definitionKey": "1118725998:2236",
-                  "name": "Sacred Flame",
+                  "id": 2132,
+                  "definitionKey": "1118725998:2132",
+                  "name": "Guidance",
                   "level": 0,
-                  "school": "Evocation",
+                  "school": "Divination",
                   "duration": {
-                    "durationInterval": 0,
-                    "durationUnit": null,
-                    "durationType": "Instantaneous"
+                    "durationInterval": 1,
+                    "durationUnit": "Minute",
+                    "durationType": "Concentration"
                   },
                   "activation": {
                     "activationTime": 1,
                     "activationType": 1
                   },
                   "range": {
-                    "origin": "Ranged",
-                    "rangeValue": 60,
+                    "origin": "Touch",
+                    "rangeValue": 0,
                     "aoeType": null,
                     "aoeValue": null
                   },
                   "asPartOfWeaponAttack": false,
-                  "description": "<p>Flame-like radiance descends on a creature that you can see within range. The target must succeed on a Dexterity saving throw or take 1d8 radiant damage. The target gains no benefit from cover for this saving throw.</p>\r\n<p>The spell's damage increases by 1d8 when you reach 5th level (2d8), 11th level (3d8), and 17th level (4d8).</p>",
+                  "description": "<p>You touch one willing creature. Once before the spell ends, the target can roll a d4 and add the number rolled to one ability check of its choice. It can roll the die before or after making the ability check. The spell then ends.</p>",
                   "snippet": "",
-                  "concentration": false,
+                  "concentration": true,
                   "ritual": false,
                   "rangeArea": null,
                   "damageEffect": null,
@@ -23243,17 +23394,17 @@
                     2
                   ],
                   "componentsDescription": "",
-                  "saveDcAbilityId": 2,
+                  "saveDcAbilityId": null,
                   "healing": null,
                   "healingDice": [],
                   "tempHpDice": [],
                   "attackType": null,
-                  "canCastAtHigherLevel": true,
+                  "canCastAtHigherLevel": false,
                   "isHomebrew": false,
                   "version": null,
                   "sourceId": null,
-                  "sourcePageNumber": 272,
-                  "requiresSavingThrow": true,
+                  "sourcePageNumber": 248,
+                  "requiresSavingThrow": false,
                   "requiresAttackRoll": false,
                   "atHigherLevels": {
                     "higherLevelDefinitions": [],
@@ -23269,18 +23420,18 @@
                   "modifiers": [
                     {
                       "fixedValue": null,
-                      "id": "spell_2236_244",
+                      "id": "spell_2132_138",
                       "entityId": null,
                       "entityTypeId": null,
-                      "type": "damage",
-                      "subType": "radiant",
+                      "type": "bonus",
+                      "subType": "ability-checks",
                       "dice": null,
-                      "restriction": "",
+                      "restriction": "1 Use",
                       "statId": null,
                       "requiresAttunement": false,
                       "duration": null,
-                      "friendlyTypeName": "Damage",
-                      "friendlySubtypeName": "Radiant",
+                      "friendlyTypeName": "Bonus",
+                      "friendlySubtypeName": "Ability Checks",
                       "isGranted": false,
                       "bonusTypes": [],
                       "value": null,
@@ -23291,56 +23442,16 @@
                       "componentTypeId": 0,
                       "die": {
                         "diceCount": 1,
-                        "diceValue": 8,
+                        "diceValue": 4,
                         "diceMultiplier": null,
                         "fixedValue": null,
-                        "diceString": "1d8"
+                        "diceString": "1d4"
                       },
                       "count": 1,
                       "durationUnit": null,
                       "usePrimaryStat": false,
                       "atHigherLevels": {
-                        "higherLevelDefinitions": [
-                          {
-                            "level": 5,
-                            "typeId": 15,
-                            "dice": {
-                              "diceCount": 2,
-                              "diceValue": 8,
-                              "diceMultiplier": null,
-                              "fixedValue": 0,
-                              "diceString": "2d8"
-                            },
-                            "value": null,
-                            "details": ""
-                          },
-                          {
-                            "level": 11,
-                            "typeId": 15,
-                            "dice": {
-                              "diceCount": 3,
-                              "diceValue": 8,
-                              "diceMultiplier": null,
-                              "fixedValue": 0,
-                              "diceString": "3d8"
-                            },
-                            "value": null,
-                            "details": ""
-                          },
-                          {
-                            "level": 17,
-                            "typeId": 15,
-                            "dice": {
-                              "diceCount": 4,
-                              "diceValue": 8,
-                              "diceMultiplier": null,
-                              "fixedValue": 0,
-                              "diceString": "4d8"
-                            },
-                            "value": null,
-                            "details": ""
-                          }
-                        ],
+                        "higherLevelDefinitions": [],
                         "additionalAttacks": [],
                         "additionalTargets": [],
                         "areaOfEffect": [],
@@ -23354,7 +23465,7 @@
                   ],
                   "conditions": [],
                   "tags": [
-                    "Damage"
+                    "Buff"
                   ],
                   "castingTimeDescription": "",
                   "scaleType": "characterlevel",
@@ -23366,7 +23477,7 @@
                     },
                     {
                       "sourceId": 2,
-                      "pageNumber": 272,
+                      "pageNumber": 248,
                       "sourceType": 1
                     }
                   ],
@@ -23386,8 +23497,8 @@
                 "castOnlyAsRitual": false,
                 "ritualCastingType": null,
                 "range": {
-                  "origin": "Ranged",
-                  "rangeValue": 60,
+                  "origin": "Touch",
+                  "rangeValue": 0,
                   "aoeType": null,
                   "aoeValue": null
                 },
@@ -23920,7 +24031,7 @@
                 "parentChoiceId": null,
                 "type": 2,
                 "subType": 1,
-                "optionValue": 4186,
+                "optionValue": 4193,
                 "label": "Choose a Musical Instrument or Gaming Set",
                 "isOptional": false,
                 "isInfinite": false,
@@ -24189,7 +24300,7 @@
                 "parentChoiceId": null,
                 "type": 4,
                 "subType": null,
-                "optionValue": 2140,
+                "optionValue": 2619143,
                 "label": "Choose a Spell",
                 "isOptional": false,
                 "isInfinite": false,
@@ -24215,6 +24326,9 @@
                   2248,
                   14760,
                   2294144,
+                  2515113,
+                  2515122,
+                  2515126,
                   2618900,
                   2618912,
                   2618917,
@@ -24229,7 +24343,30 @@
                   2619097,
                   2619136,
                   2619143,
-                  2619181
+                  2619181,
+                  2857538,
+                  2857557,
+                  2872684,
+                  2872685,
+                  2872693,
+                  2952579,
+                  2952584,
+                  3014204,
+                  3014205,
+                  3014207,
+                  3014218,
+                  3014241,
+                  3014248,
+                  3014272,
+                  3078518,
+                  3221138,
+                  3221147,
+                  3274627,
+                  3274635,
+                  3274654,
+                  3274665,
+                  3376324,
+                  3415679
                 ],
                 "tagConstraints": []
               },
@@ -24240,7 +24377,7 @@
                 "parentChoiceId": null,
                 "type": 4,
                 "subType": null,
-                "optionValue": 2236,
+                "optionValue": 2132,
                 "label": "Choose a Spell",
                 "isOptional": false,
                 "isInfinite": false,
@@ -24258,13 +24395,29 @@
                   2277,
                   14615,
                   14618,
+                  2468866,
+                  2515106,
+                  2515116,
+                  2515127,
                   2618947,
                   2618967,
                   2618971,
                   2618996,
                   2619033,
                   2619067,
-                  2619174
+                  2619174,
+                  2619188,
+                  2619217,
+                  2857524,
+                  2872694,
+                  3014244,
+                  3014277,
+                  3221139,
+                  3221167,
+                  3376315,
+                  3376326,
+                  3376329,
+                  3376333
                 ],
                 "tagConstraints": []
               },
@@ -25836,6 +25989,24 @@
                     "sourceId": 133
                   },
                   {
+                    "id": 2515113,
+                    "label": "Doom of Poor Fortune",
+                    "description": "<p>You turn luck against a creature of your choice within range. When the target makes an ability check, they must first make a Charisma saving throw or the check fails. This spell persists once cast, even if the target moves out of range. If cast with a higher-level slot, each subsequent effect is added to the effect noted above.</p>\r\n<p>If the target ultimately succeeds on the check (or saving throw or attack at higher levels), then you take 1 psychic damage. If you ever lose concentration on the spell, you take 1d4 psychic damage.</p>\r\n<p><strong>At Higher Levels.</strong> When you cast this spell using a spell slot of 2nd-level or higher, when the target is required to make a saving throw, it must make a Charisma saving throw in place of the required one, unless the required one is more difficult to make. When you cast this spell with a 4th-level slot, when the target makes an attack roll, it must make a Charisma saving throw prior to making the attack. On a failed save, the attack fails. If you cast this spell with an 8th level slot, this spell persists for the duration without requiring concentration.</p>",
+                    "sourceId": 151
+                  },
+                  {
+                    "id": 2515122,
+                    "label": "Emerald Goblet",
+                    "description": "<p>You touch a drinking vessel and sprinkle acorn dust into it, which creates a shining green vessel filled with a green potion. Any creature that drinks from the goblet is protected against shadow corruption for 1 day.</p>\r\n<p>The protection grants several additional benefits: you gain advantage to checks used to gather food within the Shadow Realm, and you gain darkvision to 30 feet (or extend your existing darkvision by 30 feet).</p>",
+                    "sourceId": 151
+                  },
+                  {
+                    "id": 2515126,
+                    "label": "Fireflies",
+                    "description": "<p>You summon a large volume of fireflies to illuminate a 15-foot-radius sphere for the duration. A few of the fireflies will settle on hidden or invisible creatures, making them somewhat easier to find. Attack rolls against invisible creatures in the area are no longer made with disadvantage, though attack rolls made by invisible creatures are still made with advantage, for only their general position is clearer by firefly light, not their specific movements. All Hide actions taken in the area are made with disadvantage.</p>",
+                    "sourceId": 151
+                  },
+                  {
                     "id": 2618900,
                     "label": "Bane",
                     "description": "<p>Up to three creatures of your choice that you can see within range must each make a Charisma saving throw. Whenever a target that fails this save makes an attack roll or a saving throw before the spell ends, the target must subtract 1d4 from the attack roll or save.</p>\r\n<p><strong><em>Using a Higher-Level Spell Slot.</em></strong> You can target one additional creature for each spell slot level above 1.</p>",
@@ -25926,6 +26097,144 @@
                     "sourceId": 145
                   },
                   {
+                    "id": 2857538,
+                    "label": "Pacify Person",
+                    "description": "<p>You attempt to pacify a humanoid you can see within range.</p>\r\n<p>The target must make a Wisdom saving throw. If it fails the save, it is pacified by you until the spell ends. A pacified creature can’t attack, cast a spell that affects an enemy, or deal damage to another creature. The target can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success.</p>\r\n<p><em><strong>At Higher Levels.</strong></em> When you cast this spell using a spell slot of 2nd level or higher, you can target one additional humanoid for each slot level above 1st. The humanoids must be within 30 feet of each other when you target them.</p>",
+                    "sourceId": 160
+                  },
+                  {
+                    "id": 2857557,
+                    "label": "Armament",
+                    "description": "<p>Up to five simple or martial weapons of your choice materialize in an unoccupied space you can see within range. The weapons are nonmagical, but they are well-made and stylistically look however you would like. The weapons vanish when the spell ends.</p>\r\n<p><em><strong>At Higher Levels.</strong></em> When you cast this spell using a spell slot of 2nd level or higher, you can summon three additional simple or martial weapons of your choice for each slot level above 1st.</p>",
+                    "sourceId": 160
+                  },
+                  {
+                    "id": 2872684,
+                    "label": "Accelerate/Decelerate",
+                    "description": "<p>This spell accelerates or decelerates an attack (see the chosen effect below) the instant before it strikes, lessening or multiplying its force.</p>\r\n<p><em><strong>Accelerate.</strong></em> The target takes an extra 2d6 damage from the attack. This extra damage is the same type dealt by the triggering attack.</p>\r\n<p><em><strong>Decelerate.</strong></em> Reduce the damage the target takes by 2d6 (to a minimum of 0 damage).</p>\r\n<p><em><strong>Using a Higher-Level Spell Slot.</strong></em> The extra damage or reduction in damage increases by 1d6 for each slot level above 1.</p>",
+                    "sourceId": 164
+                  },
+                  {
+                    "id": 2872685,
+                    "label": "Clue",
+                    "description": "<p>When you cast this spell, all footprints and fingerprints within a 30-foot Emanation originating from you become highlighted and glow faintly for the duration. When you cast the spell, choose any point in time up to 10 days ago. Only footprints and fingerprints left between that time and the present will be highlighted. Each creature that leaves footprints and fingerprints is assigned a unique color, but are not otherwise identified. Any creature that moves or touches objects within the Emanation will also leave colorful footprints and fingerprints, which might reveal invisible creatures in the area.</p>",
+                    "sourceId": 164
+                  },
+                  {
+                    "id": 2872693,
+                    "label": "Memorize",
+                    "description": "<p>When you cast this spell, your eyes pass over a page of written text that is committed to your memory. For the next year, you remember the exact details of all information on the page. After that time, you have Advantage on all Intelligence checks you make to recall this information.</p>",
+                    "sourceId": 164
+                  },
+                  {
+                    "id": 2952579,
+                    "label": "Ancestral Communion",
+                    "description": "<p>You invoke the wisdom of your ancestors to gain insight into your trials. When you cast the spell, and at the start of each of your turns for the duration, you gain Heroic Inspiration if you don’t already have it.</p>",
+                    "sourceId": 193
+                  },
+                  {
+                    "id": 2952584,
+                    "label": "Captivate Undead",
+                    "description": "<p>You usurp the negative energy animating an Undead creature that you can see within range, attempting to take control of it. The target must make a Charisma saving throw. On a failed save, for the duration, the target has the Charmed condition (ignoring any Immunity to that condition), and it is Friendly toward you. On a successful save, the target has Disadvantage on the next attack roll it makes against you before the start of your next turn. If you or any of your allies damage the target or force it to make a saving throw, the spell ends.</p>\r\n<p><em><strong>Using a Higher-Level Spell Slot.</strong></em> You can target one additional creature for each spell slot level above 1.</p>",
+                    "sourceId": 193
+                  },
+                  {
+                    "id": 3014204,
+                    "label": "Assisted Aim",
+                    "description": "<p>You invigorate up to three creatures within range with improved accuracy. Each target gains a +1 bonus to attack rolls it makes with Ranged weapons. Additionally, the normal and long range of Ranged weapons wielded by a target are doubled for the spell’s duration.</p>\r\n<p><em><strong>Using a Higher-Level Spell Slot.</strong></em> You can target one additional creature for each slot level above 1.</p>",
+                    "sourceId": 207
+                  },
+                  {
+                    "id": 3014205,
+                    "label": "Binding Pledge",
+                    "description": "<p>When you cast the spell, a willing creature within range makes a promise, swears an oath, or enters into a contract. For the duration of the spell, you immediately know if the creature breaks that promise, oath, or contract. If this happens, for the remainder of the duration of the spell, you know the distance and direction to the creature. If this spell is dispelled, you immediately know it but don’t learn the distance and direction to the creature.</p>\r\n<p><em><strong>Using a Higher-Level Spell Slot.</strong></em> The duration becomes 30 days (level 3-4 slot) or 1 year (level 5-6 slot). If you use a level 7+ spell slot, the spell lasts until dispelled.</p>",
+                    "sourceId": 207
+                  },
+                  {
+                    "id": 3014207,
+                    "label": "Bloodbane Rune",
+                    "description": "<p>As part of casting this spell, you must expend one Hit Point Die or the spell automatically fails. You target a weapon of your choice within range and scrawl onto it a rune written in blood.</p>\r\n<p>For the duration, while you wield this weapon, it weeps a phantasmal red ichor when within 30 feet of an Undead creature. Additionally, once per turn, when you damage an Undead creature with the weapon, you deal extra Radiant damage. To determine this damage, roll the number of Hit Point Dice you expended to cast the spell.</p>\r\n<p><em><strong>Using a Higher-Level Spell Slot.</strong></em> You expend an additional Hit Point Die for each spell slot level above 1. In addition, your Concentration can last longer with a spell slot of level 2 (up to 10 minutes) or 3+ (up to 1 hour).</p>",
+                    "sourceId": 207
+                  },
+                  {
+                    "id": 3014218,
+                    "label": "Boil Blood",
+                    "description": "<p>As part of casting this spell, you must expend one Hit Point Die or the spell automatically fails. A willing target takes Fire damage equal to a roll of the expended Hit Point Die. If the target has the Poisoned condition, that condition immediately ends.</p>",
+                    "sourceId": 207
+                  },
+                  {
+                    "id": 3014241,
+                    "label": "Ghost Light",
+                    "description": "<p>You touch one object that is no larger than 10 feet in any dimension and specify any number of creatures you can see within 10 feet. Until the spell ends, the object sheds silvery Bright Light in a 20-foot radius and Dim Light for an additional 20 feet. This light is only visible to the creatures you specified during the initial casting of the spell; all other creatures perceive the area affected by the light as they regularly would.</p>",
+                    "sourceId": 207
+                  },
+                  {
+                    "id": 3014248,
+                    "label": "Intaglio",
+                    "description": "<p>You transform a piece of parchment into a duplicate of a text or symbol. During the spell’s duration, you can take a Magic action to trace your hand over any non-magical text or imagery on a surface within range. You imprint the text or imagery onto the parchment you provide, choosing how to resize or crop it. This spell copies a single page with each Magic action. When copying a spellbook, you can do so using the same method as you would replace a spellbook, except the time and GP requirements are both halved.</p>",
+                    "sourceId": 207
+                  },
+                  {
+                    "id": 3014272,
+                    "label": "Neutralize Aura",
+                    "description": "<p>You touch a willing creature and neutralize its aura. Until the spell ends, the target can’t be perceived by Fey, Fiends, Celestials, and Undead.</p>\r\n<p>The spell ends early immediately after the target makes an attack roll, deals damage, casts a spell, or moves within 5 feet of one of the creature types.</p>\r\n<p><em><strong>Using a Higher-Level Spell Slot</strong></em>. You can target one additional creature for each spell slot level above 1.</p>",
+                    "sourceId": 207
+                  },
+                  {
+                    "id": 3078518,
+                    "label": "Wardaway",
+                    "description": "<p>You hurl a disorienting magical force toward one creature within range. The target makes a Constitution saving throw; Constructs and Undead automatically succeed on this save.</p>\r\n<p>On a failed save, the target takes 2d4 Force damage, its Speed is halved until the start of your next turn, and on its next turn, it can take only an action or a Bonus Action (but not both). On a successful save, the target takes half as much damage only.</p>\r\n<p><strong><em>Using a Higher-Level Spell Slot.</em></strong> The damage increases by 2d4 for every spell slot level above 1.</p>",
+                    "sourceId": 205
+                  },
+                  {
+                    "id": 3221138,
+                    "label": "Fixit",
+                    "description": "<p>You imbue a broken item no larger than 20 feet in any dimension with pure belief. For the duration, the item is whole once more. In addition, if you were familiar with the item’s magical function (GM’s discretion) and its rarity was no higher than common, the item regains its magical properties for the duration.</p>\r\n<p><b><i>At Higher Levels.</i></b> When you cast this spell using a spell slot of 3rd level or higher, the rarity of the item that can regain its magical properties increases to uncommon (3rd level), rare (5th level), very rare (7th level), or legendary (9th level).</p>",
+                    "sourceId": 224
+                  },
+                  {
+                    "id": 3221147,
+                    "label": "Peppermint Plate",
+                    "description": "<p>A protective layer of hot, hard peppermint icing coats you. For the duration, you gain a +1 bonus to AC and if a creature hits you with a melee attack, the creature takes 1d4 fire damage. This damage can trigger no more than once per turn.</p>\r\n<p><em><strong>At Higher Levels.</strong></em> When you cast this spell using a spell slot of 2nd level or higher, the fire damage increases by 1d4 for each slot level above 1st.</p>",
+                    "sourceId": 224
+                  },
+                  {
+                    "id": 3274627,
+                    "label": "Freyja’s Allure",
+                    "description": "<p>One creature of your choice that you can see within range makes a Charisma saving throw. On a failed save, the target has Disadvantage on attack rolls and can’t willingly move farther away from you for the duration.</p>\r\n<p>At the end of each of its turns, the creature can make another Charisma saving throw. The target has Disadvantage on the save if it can see you and you are within 30 feet of it. On a successful save, the spell ends on it.</p>\r\n<p><em><strong>Using a Higher-Level Spell Slot.</strong></em> You can target one additional creature for each spell slot level above 1st.</p>",
+                    "sourceId": 238
+                  },
+                  {
+                    "id": 3274635,
+                    "label": "Ice Shape",
+                    "description": "<p>You touch a section of ice no more than 5 feet in any dimension and form it into any shape you like. For example, you could shape the ice into a weapon, statue, or coffer, or you could make a small passage through the ice that is 5 feet thick. You could also shape ice to seal a narrow cavern opening shut. Any object you create is crude but functional, but finer mechanical detail isn’t possible.</p>",
+                    "sourceId": 238
+                  },
+                  {
+                    "id": 3274654,
+                    "label": "Shield-Maiden’s Favor",
+                    "description": "<p>A spiritual echo of a Valhallan shield-maiden appears and interposes herself between the triggering attack and its target, then the shieldmaiden vanishes. The triggering attack’s damage is reduced by 1d10 plus your spellcasting modifier.</p>\r\n<p><em><strong>Using a Higher-Level Spell Slot.</strong> </em>The damage reduction increases by 1d10 for each spell level above 1st.</p>",
+                    "sourceId": 238
+                  },
+                  {
+                    "id": 3274665,
+                    "label": "Trickster’s Bluff",
+                    "description": "<p>You are graced with a measure of Loki’s silver tongue. You have Advantage on Charisma (Deception) checks. If you fail such a check, you can choose to deal 1d4 Psychic damage to the creature you failed to deceive, and that creature has Disadvantage on attack rolls until the beginning of your next turn.</p>",
+                    "sourceId": 238
+                  },
+                  {
+                    "id": 3376324,
+                    "label": "Grave Bolt",
+                    "description": "<p>Negative energy crackles around your hand then shoots in a jagged black bolt from your outstretched fingers to a target of your choice that you can see within range. An Undead creature targeted by this spell regains 1d8 Hit Points, otherwise the target takes 1d8 Necrotic damage. A Humanoid creature who dies as a result of taking damage from this spell immediately transforms into a Zombie and acts at the start of the next round.</p>\r\n<p><em><strong>Using a Higher-Level Spell Slot.</strong></em> The Hit Points regained or damage dealt increases by 1d8 for each spell slot level above 1.</p>",
+                    "sourceId": 306
+                  },
+                  {
+                    "id": 3415679,
+                    "label": "Shadow Word: Pain",
+                    "description": "<p>Speaking a word of Void power, you cause one creature in range to suffer agonizing pain. The target makes a Wisdom saving throw. On a failed save, the target takes Psychic damage equal to 1d10 plus your spellcasting ability modifier and is cursed for the duration. On a successful save, it takes half as much damage only.</p>\r\n<p>Until the curse ends, the target takes 1d10 Psychic damage at the start of each of its turns. It repeats the save at the end of each of its turns, ending the curse on a success.</p>\r\n<p><em><strong>Using a Higher-Level Spell Slot.</strong></em> The spell’s initial damage increases by 1d10 for each spell slot level above 1.</p>",
+                    "sourceId": 313
+                  },
+                  {
                     "id": 2132,
                     "label": "Guidance",
                     "description": "<p>You touch one willing creature. Once before the spell ends, the target can roll a d4 and add the number rolled to one ability check of its choice. It can roll the die before or after making the ability check. The spell then ends.</p>",
@@ -25980,6 +26289,30 @@
                     "sourceId": 27
                   },
                   {
+                    "id": 2468866,
+                    "label": "Holy Word",
+                    "description": "<p>You mutter a word of the divine under your breath, being careful not to speak it any louder, for such celestial power is not for the tainted and unworthy. Make a ranged spell attack against the target. On a hit, the target takes 1d8 radiant damage. If you hit an undead, fiend, or fey, then its speed is reduced by 10 feet and it cannot take reactions until the end of its next turn.</p>\r\n<p><em><strong>At Higher Levels.</strong> </em>This spell’s damage increases by 1d8 when you reach 5th level (2d8), 11th level (3d8), and 17th level (4d8).</p>",
+                    "sourceId": 150
+                  },
+                  {
+                    "id": 2515106,
+                    "label": "Bright Sparks",
+                    "description": "<p>Sparks fly from your fingers for a moment, generating bright blue light. This illuminates the region around you to a distance of 60 feet until the start of your next turn. Wisdom (Perception) checks have advantage to spot creatures hidden in shadows.</p>",
+                    "sourceId": 151
+                  },
+                  {
+                    "id": 2515116,
+                    "label": "Drayfn's Bane of Excellence",
+                    "description": "<p>A creature of your choice within range must make a Charisma saving throw. On a failed save, the next ability check, attack roll, or saving throw the target makes, within the duration, that results in a roll of 20 on a d20, fails to have any effect. The number of times this cantrip can turn a natural 20 into a failure increases by one when you reach 5th level (two natural 20s), 11th level (three natural 20s), and 17th level (four natural 20s).</p>",
+                    "sourceId": 151
+                  },
+                  {
+                    "id": 2515127,
+                    "label": "Flowering",
+                    "description": "<p>You call forth fragrant flowers from an inanimate object. If the object is held by an unwilling creature, that creature can make a Dexterity saving throw to negate the effect. If sustained for 1 minute, the flowers give forth a pleasing scent and may attract bees, hummingbirds, or other pollinators.</p>",
+                    "sourceId": 151
+                  },
+                  {
                     "id": 2618947,
                     "label": "Resistance",
                     "description": "<p>You touch a willing creature and choose a damage type: Acid, Bludgeoning, Cold, Fire, Lightning, Necrotic, Piercing, Poison, Radiant, Slashing, or Thunder. When the creature takes damage of the chosen type before the spell ends, the creature reduces the total damage taken by 1d4. A creature can benefit from this spell only once per turn.</p>",
@@ -26020,6 +26353,78 @@
                     "label": "Thaumaturgy",
                     "description": "<p>You manifest a minor wonder within range. You create one of the effects below within range. If you cast this spell multiple times, you can have up to three of its 1-minute effects active at a time.</p>\r\n<p><strong><em>Altered Eyes.</em></strong> You alter the appearance of your eyes for 1 minute.</p>\r\n<p><strong><em>Booming Voice.</em></strong> Your voice booms up to three times as loud as normal for 1 minute. For the duration, you have Advantage on Charisma (Intimidation) checks.</p>\r\n<p><strong><em>Fire Play.</em></strong> You cause flames to flicker, brighten, dim, or change color for 1 minute.</p>\r\n<p><strong><em>Invisible Hand.</em></strong> You instantaneously cause an unlocked door or window to fly open or slam shut.</p>\r\n<p><strong><em>Phantom Sound.</em></strong> You create an instantaneous sound that originates from a point of your choice within range, such as a rumble of thunder, the cry of a raven, or ominous whispers.</p>\r\n<p><strong><em>Tremors.</em></strong> You cause harmless tremors in the ground for 1 minute.</p>",
                     "sourceId": 145
+                  },
+                  {
+                    "id": 2619188,
+                    "label": "Toll the Dead",
+                    "description": "<p>You point at one creature you can see within range, and the single chime of a dolorous bell is audible within 10 feet of the target. The target must succeed on a Wisdom saving throw or take 1d8 Necrotic damage. If the target is missing any of its Hit Points, it instead takes 1d12 Necrotic damage.</p>\r\n<p><strong><em>Cantrip Upgrade.</em></strong> The damage increases by one die when you reach levels 5 (2d8 or 2d12), 11 (3d8 or 3d12), and 17 (4d8 or 4d12).</p>",
+                    "sourceId": 145
+                  },
+                  {
+                    "id": 2619217,
+                    "label": "Word of Radiance",
+                    "description": "<p>Burning radiance erupts from you in a 5-foot Emanation. Each creature of your choice that you can see in it must succeed on a Constitution saving throw or take 1d6 Radiant damage.</p>\r\n<p><strong><em>Cantrip Upgrade.</em></strong> The damage increases by 1d6 when you reach levels 5 (2d6), 11 (3d6), and 17 (4d6).</p>",
+                    "sourceId": 145
+                  },
+                  {
+                    "id": 2857524,
+                    "label": "Resilient Friendship",
+                    "description": "<p>You magically assist a creature within range, granting it the benefits of the Help action. If the target you helped successfully accomplishes the task by the start of your next turn, you gain 1d4 temporary hit points, which last for 1 hour.</p>\r\n<p>The number of temporary hit points you gain increases when you reach 5th level (1d6), 11th level (1d8), and 17th level (1d10).</p>",
+                    "sourceId": 160
+                  },
+                  {
+                    "id": 2872694,
+                    "label": "Moment to Think",
+                    "description": "<p>When you cast this spell, you briefly stop time for everyone but yourself. You can take one additional action and move around in your space while no time passes for other creatures. That action can be used only to take the Search, Study, or Utilize action. Furthermore, you can’t affect or damage any creature or object, other than objects you are wearing or carrying. If an object leaves your hand, it also becomes frozen in time.</p>",
+                    "sourceId": 164
+                  },
+                  {
+                    "id": 3014244,
+                    "label": "Holy Word",
+                    "description": "<p>You whisper a divine word under your breath, careful not to speak loudly, for such celestial power isn’t for the unworthy. Make a ranged spell attack against a target within range. On a hit, the target takes 1d8 Radiant damage. If the target is a Fey, Fiend, or an Undead, its Speed is reduced by 10 feet and it can’t take Reactions until the end of its next turn.</p>\r\n<p><em><strong>Cantrip Upgrade.</strong></em> The damage increases by 1d8 when you reach levels 5 (2d8), 11 (3d8), and 17 (4d8).</p>",
+                    "sourceId": 207
+                  },
+                  {
+                    "id": 3014277,
+                    "label": "Preserve",
+                    "description": "<p>Food and other perishable items weighing 5 pounds or less that you place in a sack don’t age or decay for the duration.</p>",
+                    "sourceId": 207
+                  },
+                  {
+                    "id": 3221139,
+                    "label": "Flare",
+                    "description": "<p>You launch a pulse of radiant energy at a target within range. Make a ranged spell attack against the target. On a hit, the target takes 1d8 radiant damage. On a critical hit, the target is covered in glittering mystical light, granting advantage on attack rolls against the target until the end of your next turn.</p>\r\n<p>Alternatively, you can launch the pulse at a point in the air within range where it slowly falls towards the ground. Until the end of your next turn, the flare sheds bright light in a 20-foot radius and dim light for an additional 20 feet.</p>\r\n<p>This spell’s damage increases by 1d8 and the radius of the bright and dim light both increase by 10 feet when you reach 5th level (2d8, 30 feet), 11th level (3d8, 40 feet), and 17th level (4d8, 50 feet).</p>",
+                    "sourceId": 224
+                  },
+                  {
+                    "id": 3221167,
+                    "label": "Can’t Trip",
+                    "description": "<p>Choose a willing creature within range that you can see. Until the end of your next turn, that creature is immune to the prone condition. If it is already prone and is not restrained, this spell sets it on its feet.</p>\r\n<p>The number of creatures you can simultaneously target with this spell increases by 1 when you reach 5th level (2 creatures), 11th level (3 creatures), and 17th level (4 creatures).</p>",
+                    "sourceId": 224
+                  },
+                  {
+                    "id": 3376315,
+                    "label": "Bitter Wind",
+                    "description": "<p>The chill of mortality rattles through a creature of your choice within range. The target must succeed on a Constitution saving throw or take 1d8 Cold damage and lose all damage Resistances it has until the start of your next turn, or until it takes damage of a type it normally has Resistance to.</p>\r\n<p><em><strong>Cantrip Upgrade.</strong></em> The damage increases by 1d8 when you reach levels 5 (2d8), 11 (3d8), and 17 (4d8).</p>",
+                    "sourceId": 306
+                  },
+                  {
+                    "id": 3376326,
+                    "label": "Hateful Haunting",
+                    "description": "<p>Choose a creature within range who doesn’t have the Deafened condition. The target hears the voices of its deceased ancestors heaping scorn upon it and must succeed on a Charisma saving throw or take 1d4 Psychic damage, plus an additional 1d4 Psychic damage the first time it fails a D20 Test before the end of its next turn.</p>\r\n<p><em><strong>Cantrip Upgrade.</strong></em> Both the initial and additional damage increase by 1d4 when you reach levels 5 (2d4), 11 (3d4), and 17 (4d4).</p>",
+                    "sourceId": 306
+                  },
+                  {
+                    "id": 3376329,
+                    "label": "Overexposure",
+                    "description": "<p>You cause a creature of your choice that you can see within range to shimmer with magical energy. When you do, the target must succeed on a Charisma saving throw or take 1d6 Radiant damage and become overexposed until it takes a Critical Hit or until the start of your next turn. While overexposed, attack rolls against the target can score a Critical Hit on a roll of 19 or 20.</p>\r\n<p><em><strong>Cantrip Upgrade.</strong></em> The damage increases by 1d6 when you reach levels 5 (2d6), 11 (3d6), and 17 (4d6).</p>",
+                    "sourceId": 306
+                  },
+                  {
+                    "id": 3376333,
+                    "label": "Righteous Incitement",
+                    "description": "<p>You castigate a creature with words or a derisive strike. A creature you can see within range must make a Wisdom saving throw. On a failed save, the target takes 1d6 Radiant damage, and if it does not target you with an attack before the end of its next turn it takes an additional 1d6 Psychic damage.</p>\r\n<p><em><strong>Cantrip Upgrade.</strong></em> Both the initial and additional damage increase by 1d6 when you reach levels 5 (2d6), 11 (3d6), and 17 (4d6).</p>",
+                    "sourceId": 306
                   }
                 ]
               },
@@ -27210,272 +27615,6 @@
             "class": [
               {
                 "fixedValue": null,
-                "id": "2027",
-                "entityId": null,
-                "entityTypeId": null,
-                "type": "set",
-                "subType": "subclass",
-                "dice": null,
-                "restriction": "",
-                "statId": null,
-                "requiresAttunement": false,
-                "duration": null,
-                "friendlyTypeName": "Set",
-                "friendlySubtypeName": "Subclass",
-                "isGranted": true,
-                "bonusTypes": [],
-                "value": null,
-                "availableToMulticlass": true,
-                "modifierTypeId": 9,
-                "modifierSubTypeId": 779,
-                "componentId": 109,
-                "componentTypeId": 12168134,
-                "tagConstraints": []
-              },
-              {
-                "fixedValue": null,
-                "id": "1391",
-                "entityId": 3,
-                "entityTypeId": 174869515,
-                "type": "proficiency",
-                "subType": "heavy-armor",
-                "dice": null,
-                "restriction": "",
-                "statId": null,
-                "requiresAttunement": false,
-                "duration": null,
-                "friendlyTypeName": "Proficiency",
-                "friendlySubtypeName": "Heavy Armor",
-                "isGranted": true,
-                "bonusTypes": [],
-                "value": null,
-                "availableToMulticlass": true,
-                "modifierTypeId": 10,
-                "modifierSubTypeId": 398,
-                "componentId": 130,
-                "componentTypeId": 12168134,
-                "tagConstraints": []
-              },
-              {
-                "fixedValue": 2,
-                "id": "24068333",
-                "entityId": null,
-                "entityTypeId": null,
-                "type": "bonus",
-                "subType": "spell-group-healing",
-                "dice": null,
-                "restriction": "",
-                "statId": null,
-                "requiresAttunement": false,
-                "duration": null,
-                "friendlyTypeName": "Bonus",
-                "friendlySubtypeName": "Spell Group - Healing",
-                "isGranted": true,
-                "bonusTypes": [
-                  3
-                ],
-                "value": 2,
-                "availableToMulticlass": true,
-                "modifierTypeId": 1,
-                "modifierSubTypeId": 1829,
-                "componentId": 131,
-                "componentTypeId": 12168134,
-                "tagConstraints": []
-              },
-              {
-                "fixedValue": null,
-                "id": "1497",
-                "entityId": 1,
-                "entityTypeId": 174869515,
-                "type": "proficiency",
-                "subType": "light-armor",
-                "dice": null,
-                "restriction": "",
-                "statId": null,
-                "requiresAttunement": false,
-                "duration": null,
-                "friendlyTypeName": "Proficiency",
-                "friendlySubtypeName": "Light Armor",
-                "isGranted": true,
-                "bonusTypes": [],
-                "value": null,
-                "availableToMulticlass": true,
-                "modifierTypeId": 10,
-                "modifierSubTypeId": 396,
-                "componentId": 461,
-                "componentTypeId": 12168134,
-                "tagConstraints": []
-              },
-              {
-                "fixedValue": null,
-                "id": "1498",
-                "entityId": 2,
-                "entityTypeId": 174869515,
-                "type": "proficiency",
-                "subType": "medium-armor",
-                "dice": null,
-                "restriction": "",
-                "statId": null,
-                "requiresAttunement": false,
-                "duration": null,
-                "friendlyTypeName": "Proficiency",
-                "friendlySubtypeName": "Medium Armor",
-                "isGranted": true,
-                "bonusTypes": [],
-                "value": null,
-                "availableToMulticlass": true,
-                "modifierTypeId": 10,
-                "modifierSubTypeId": 397,
-                "componentId": 461,
-                "componentTypeId": 12168134,
-                "tagConstraints": []
-              },
-              {
-                "fixedValue": null,
-                "id": "1499",
-                "entityId": 4,
-                "entityTypeId": 174869515,
-                "type": "proficiency",
-                "subType": "shields",
-                "dice": null,
-                "restriction": "",
-                "statId": null,
-                "requiresAttunement": false,
-                "duration": null,
-                "friendlyTypeName": "Proficiency",
-                "friendlySubtypeName": "Shields",
-                "isGranted": true,
-                "bonusTypes": [],
-                "value": null,
-                "availableToMulticlass": true,
-                "modifierTypeId": 10,
-                "modifierSubTypeId": 694,
-                "componentId": 461,
-                "componentTypeId": 12168134,
-                "tagConstraints": []
-              },
-              {
-                "fixedValue": null,
-                "id": "1500",
-                "entityId": 1,
-                "entityTypeId": 660121713,
-                "type": "proficiency",
-                "subType": "simple-weapons",
-                "dice": null,
-                "restriction": "",
-                "statId": null,
-                "requiresAttunement": false,
-                "duration": null,
-                "friendlyTypeName": "Proficiency",
-                "friendlySubtypeName": "Simple Weapons",
-                "isGranted": true,
-                "bonusTypes": [],
-                "value": null,
-                "availableToMulticlass": false,
-                "modifierTypeId": 10,
-                "modifierSubTypeId": 395,
-                "componentId": 461,
-                "componentTypeId": 12168134,
-                "tagConstraints": []
-              },
-              {
-                "fixedValue": null,
-                "id": "1501",
-                "entityId": null,
-                "entityTypeId": null,
-                "type": "proficiency",
-                "subType": "wisdom-saving-throws",
-                "dice": null,
-                "restriction": "",
-                "statId": null,
-                "requiresAttunement": false,
-                "duration": null,
-                "friendlyTypeName": "Proficiency",
-                "friendlySubtypeName": "Wisdom Saving Throws",
-                "isGranted": true,
-                "bonusTypes": [],
-                "value": null,
-                "availableToMulticlass": false,
-                "modifierTypeId": 10,
-                "modifierSubTypeId": 227,
-                "componentId": 461,
-                "componentTypeId": 12168134,
-                "tagConstraints": []
-              },
-              {
-                "fixedValue": null,
-                "id": "1502",
-                "entityId": null,
-                "entityTypeId": null,
-                "type": "proficiency",
-                "subType": "charisma-saving-throws",
-                "dice": null,
-                "restriction": "",
-                "statId": null,
-                "requiresAttunement": false,
-                "duration": null,
-                "friendlyTypeName": "Proficiency",
-                "friendlySubtypeName": "Charisma Saving Throws",
-                "isGranted": true,
-                "bonusTypes": [],
-                "value": null,
-                "availableToMulticlass": false,
-                "modifierTypeId": 10,
-                "modifierSubTypeId": 228,
-                "componentId": 461,
-                "componentTypeId": 12168134,
-                "tagConstraints": []
-              },
-              {
-                "fixedValue": null,
-                "id": "1503",
-                "entityId": null,
-                "entityTypeId": null,
-                "type": "proficiency",
-                "subType": "choose-a-cleric-skill",
-                "dice": null,
-                "restriction": "",
-                "statId": null,
-                "requiresAttunement": false,
-                "duration": null,
-                "friendlyTypeName": "Proficiency",
-                "friendlySubtypeName": "Choose a Cleric Skill",
-                "isGranted": true,
-                "bonusTypes": [],
-                "value": null,
-                "availableToMulticlass": false,
-                "modifierTypeId": 10,
-                "modifierSubTypeId": 782,
-                "componentId": 461,
-                "componentTypeId": 12168134,
-                "tagConstraints": []
-              },
-              {
-                "fixedValue": null,
-                "id": "1504",
-                "entityId": null,
-                "entityTypeId": null,
-                "type": "proficiency",
-                "subType": "choose-a-cleric-skill",
-                "dice": null,
-                "restriction": "",
-                "statId": null,
-                "requiresAttunement": false,
-                "duration": null,
-                "friendlyTypeName": "Proficiency",
-                "friendlySubtypeName": "Choose a Cleric Skill",
-                "isGranted": true,
-                "bonusTypes": [],
-                "value": null,
-                "availableToMulticlass": false,
-                "modifierTypeId": 10,
-                "modifierSubTypeId": 782,
-                "componentId": 461,
-                "componentTypeId": 12168134,
-                "tagConstraints": []
-              },
-              {
-                "fixedValue": null,
                 "id": "2207",
                 "entityId": null,
                 "entityTypeId": null,
@@ -27785,29 +27924,295 @@
                 "componentId": 2992635,
                 "componentTypeId": 12168134,
                 "tagConstraints": []
-              }
-            ],
-            "background": [
+              },
               {
                 "fixedValue": null,
-                "id": "2136",
-                "entityId": 130,
-                "entityTypeId": 2103445194,
+                "id": "2027",
+                "entityId": null,
+                "entityTypeId": null,
+                "type": "set",
+                "subType": "subclass",
+                "dice": null,
+                "restriction": "",
+                "statId": null,
+                "requiresAttunement": false,
+                "duration": null,
+                "friendlyTypeName": "Set",
+                "friendlySubtypeName": "Subclass",
+                "isGranted": true,
+                "bonusTypes": [],
+                "value": null,
+                "availableToMulticlass": true,
+                "modifierTypeId": 9,
+                "modifierSubTypeId": 779,
+                "componentId": 109,
+                "componentTypeId": 12168134,
+                "tagConstraints": []
+              },
+              {
+                "fixedValue": null,
+                "id": "1391",
+                "entityId": 3,
+                "entityTypeId": 174869515,
                 "type": "proficiency",
-                "subType": "flute",
+                "subType": "heavy-armor",
                 "dice": null,
                 "restriction": "",
                 "statId": null,
                 "requiresAttunement": false,
                 "duration": null,
                 "friendlyTypeName": "Proficiency",
-                "friendlySubtypeName": "Flute",
+                "friendlySubtypeName": "Heavy Armor",
+                "isGranted": true,
+                "bonusTypes": [],
+                "value": null,
+                "availableToMulticlass": true,
+                "modifierTypeId": 10,
+                "modifierSubTypeId": 398,
+                "componentId": 130,
+                "componentTypeId": 12168134,
+                "tagConstraints": []
+              },
+              {
+                "fixedValue": 2,
+                "id": "24068333",
+                "entityId": null,
+                "entityTypeId": null,
+                "type": "bonus",
+                "subType": "spell-group-healing",
+                "dice": null,
+                "restriction": "",
+                "statId": null,
+                "requiresAttunement": false,
+                "duration": null,
+                "friendlyTypeName": "Bonus",
+                "friendlySubtypeName": "Spell Group - Healing",
+                "isGranted": true,
+                "bonusTypes": [
+                  3
+                ],
+                "value": 2,
+                "availableToMulticlass": true,
+                "modifierTypeId": 1,
+                "modifierSubTypeId": 1829,
+                "componentId": 131,
+                "componentTypeId": 12168134,
+                "tagConstraints": []
+              },
+              {
+                "fixedValue": null,
+                "id": "1497",
+                "entityId": 1,
+                "entityTypeId": 174869515,
+                "type": "proficiency",
+                "subType": "light-armor",
+                "dice": null,
+                "restriction": "",
+                "statId": null,
+                "requiresAttunement": false,
+                "duration": null,
+                "friendlyTypeName": "Proficiency",
+                "friendlySubtypeName": "Light Armor",
+                "isGranted": true,
+                "bonusTypes": [],
+                "value": null,
+                "availableToMulticlass": true,
+                "modifierTypeId": 10,
+                "modifierSubTypeId": 396,
+                "componentId": 461,
+                "componentTypeId": 12168134,
+                "tagConstraints": []
+              },
+              {
+                "fixedValue": null,
+                "id": "1498",
+                "entityId": 2,
+                "entityTypeId": 174869515,
+                "type": "proficiency",
+                "subType": "medium-armor",
+                "dice": null,
+                "restriction": "",
+                "statId": null,
+                "requiresAttunement": false,
+                "duration": null,
+                "friendlyTypeName": "Proficiency",
+                "friendlySubtypeName": "Medium Armor",
+                "isGranted": true,
+                "bonusTypes": [],
+                "value": null,
+                "availableToMulticlass": true,
+                "modifierTypeId": 10,
+                "modifierSubTypeId": 397,
+                "componentId": 461,
+                "componentTypeId": 12168134,
+                "tagConstraints": []
+              },
+              {
+                "fixedValue": null,
+                "id": "1499",
+                "entityId": 4,
+                "entityTypeId": 174869515,
+                "type": "proficiency",
+                "subType": "shields",
+                "dice": null,
+                "restriction": "",
+                "statId": null,
+                "requiresAttunement": false,
+                "duration": null,
+                "friendlyTypeName": "Proficiency",
+                "friendlySubtypeName": "Shields",
+                "isGranted": true,
+                "bonusTypes": [],
+                "value": null,
+                "availableToMulticlass": true,
+                "modifierTypeId": 10,
+                "modifierSubTypeId": 694,
+                "componentId": 461,
+                "componentTypeId": 12168134,
+                "tagConstraints": []
+              },
+              {
+                "fixedValue": null,
+                "id": "1500",
+                "entityId": 1,
+                "entityTypeId": 660121713,
+                "type": "proficiency",
+                "subType": "simple-weapons",
+                "dice": null,
+                "restriction": "",
+                "statId": null,
+                "requiresAttunement": false,
+                "duration": null,
+                "friendlyTypeName": "Proficiency",
+                "friendlySubtypeName": "Simple Weapons",
+                "isGranted": true,
+                "bonusTypes": [],
+                "value": null,
+                "availableToMulticlass": false,
+                "modifierTypeId": 10,
+                "modifierSubTypeId": 395,
+                "componentId": 461,
+                "componentTypeId": 12168134,
+                "tagConstraints": []
+              },
+              {
+                "fixedValue": null,
+                "id": "1501",
+                "entityId": null,
+                "entityTypeId": null,
+                "type": "proficiency",
+                "subType": "wisdom-saving-throws",
+                "dice": null,
+                "restriction": "",
+                "statId": null,
+                "requiresAttunement": false,
+                "duration": null,
+                "friendlyTypeName": "Proficiency",
+                "friendlySubtypeName": "Wisdom Saving Throws",
+                "isGranted": true,
+                "bonusTypes": [],
+                "value": null,
+                "availableToMulticlass": false,
+                "modifierTypeId": 10,
+                "modifierSubTypeId": 227,
+                "componentId": 461,
+                "componentTypeId": 12168134,
+                "tagConstraints": []
+              },
+              {
+                "fixedValue": null,
+                "id": "1502",
+                "entityId": null,
+                "entityTypeId": null,
+                "type": "proficiency",
+                "subType": "charisma-saving-throws",
+                "dice": null,
+                "restriction": "",
+                "statId": null,
+                "requiresAttunement": false,
+                "duration": null,
+                "friendlyTypeName": "Proficiency",
+                "friendlySubtypeName": "Charisma Saving Throws",
+                "isGranted": true,
+                "bonusTypes": [],
+                "value": null,
+                "availableToMulticlass": false,
+                "modifierTypeId": 10,
+                "modifierSubTypeId": 228,
+                "componentId": 461,
+                "componentTypeId": 12168134,
+                "tagConstraints": []
+              },
+              {
+                "fixedValue": null,
+                "id": "1503",
+                "entityId": null,
+                "entityTypeId": null,
+                "type": "proficiency",
+                "subType": "choose-a-cleric-skill",
+                "dice": null,
+                "restriction": "",
+                "statId": null,
+                "requiresAttunement": false,
+                "duration": null,
+                "friendlyTypeName": "Proficiency",
+                "friendlySubtypeName": "Choose a Cleric Skill",
+                "isGranted": true,
+                "bonusTypes": [],
+                "value": null,
+                "availableToMulticlass": false,
+                "modifierTypeId": 10,
+                "modifierSubTypeId": 782,
+                "componentId": 461,
+                "componentTypeId": 12168134,
+                "tagConstraints": []
+              },
+              {
+                "fixedValue": null,
+                "id": "1504",
+                "entityId": null,
+                "entityTypeId": null,
+                "type": "proficiency",
+                "subType": "choose-a-cleric-skill",
+                "dice": null,
+                "restriction": "",
+                "statId": null,
+                "requiresAttunement": false,
+                "duration": null,
+                "friendlyTypeName": "Proficiency",
+                "friendlySubtypeName": "Choose a Cleric Skill",
+                "isGranted": true,
+                "bonusTypes": [],
+                "value": null,
+                "availableToMulticlass": false,
+                "modifierTypeId": 10,
+                "modifierSubTypeId": 782,
+                "componentId": 461,
+                "componentTypeId": 12168134,
+                "tagConstraints": []
+              }
+            ],
+            "background": [
+              {
+                "fixedValue": null,
+                "id": "2136",
+                "entityId": 121,
+                "entityTypeId": 2103445194,
+                "type": "proficiency",
+                "subType": "dice-set",
+                "dice": null,
+                "restriction": "",
+                "statId": null,
+                "requiresAttunement": false,
+                "duration": null,
+                "friendlyTypeName": "Proficiency",
+                "friendlySubtypeName": "Dice Set",
                 "isGranted": false,
                 "bonusTypes": [],
                 "value": null,
                 "availableToMulticlass": true,
                 "modifierTypeId": 10,
-                "modifierSubTypeId": 348,
+                "modifierSubTypeId": 343,
                 "componentId": 25,
                 "componentTypeId": 1669830167,
                 "tagConstraints": []
@@ -27885,7 +28290,56 @@
                 "tagConstraints": []
               }
             ],
-            "item": [],
+            "item": [
+              {
+                "fixedValue": 1,
+                "id": "19809712",
+                "entityId": null,
+                "entityTypeId": null,
+                "type": "damage",
+                "subType": "unarmed-attacks",
+                "dice": null,
+                "restriction": "",
+                "statId": null,
+                "requiresAttunement": true,
+                "duration": null,
+                "friendlyTypeName": "Damage",
+                "friendlySubtypeName": "Unarmed Attacks",
+                "isGranted": true,
+                "bonusTypes": [],
+                "value": 1,
+                "availableToMulticlass": false,
+                "modifierTypeId": 2,
+                "modifierSubTypeId": 1049,
+                "componentId": 2412184,
+                "componentTypeId": 112130694,
+                "tagConstraints": []
+              },
+              {
+                "fixedValue": 1,
+                "id": "19809713",
+                "entityId": null,
+                "entityTypeId": null,
+                "type": "bonus",
+                "subType": "unarmed-attacks",
+                "dice": null,
+                "restriction": "",
+                "statId": null,
+                "requiresAttunement": true,
+                "duration": null,
+                "friendlyTypeName": "Bonus",
+                "friendlySubtypeName": "Unarmed Attacks",
+                "isGranted": true,
+                "bonusTypes": [],
+                "value": 1,
+                "availableToMulticlass": false,
+                "modifierTypeId": 1,
+                "modifierSubTypeId": 1048,
+                "componentId": 2412184,
+                "componentTypeId": 112130694,
+                "tagConstraints": []
+              }
+            ],
             "feat": [],
             "condition": []
           },
@@ -28056,198 +28510,6 @@
                 {
                   "overrideSaveDc": null,
                   "limitedUse": null,
-                  "id": 138274,
-                  "entityTypeId": 435869154,
-                  "definition": {
-                    "id": 14615,
-                    "definitionKey": "1118725998:14615",
-                    "name": "Toll the Dead",
-                    "level": 0,
-                    "school": "Necromancy",
-                    "duration": {
-                      "durationInterval": 0,
-                      "durationUnit": null,
-                      "durationType": "Instantaneous"
-                    },
-                    "activation": {
-                      "activationTime": 1,
-                      "activationType": 1
-                    },
-                    "range": {
-                      "origin": "Ranged",
-                      "rangeValue": 60,
-                      "aoeType": null,
-                      "aoeValue": null
-                    },
-                    "asPartOfWeaponAttack": false,
-                    "description": "<p class=\"Core-Styles_Core-Body\">You point at one creature you can see within range, and the sound of a dolorous bell fills the air around it for a moment. The target must succeed on a Wisdom saving throw or take 1d8 necrotic damage. If the target is missing any of its hit points, it instead takes 1d12 necrotic damage.</p>\r\n<p class=\"Core-Styles_Core-Body\">The spell’s damage increases by one die when you reach 5th level (2d8 or 2d12), 11th level (3d8 or 3d12), and 17th level (4d8 or 4d12).</p>",
-                    "snippet": "",
-                    "concentration": false,
-                    "ritual": false,
-                    "rangeArea": null,
-                    "damageEffect": null,
-                    "components": [
-                      1,
-                      2
-                    ],
-                    "componentsDescription": "",
-                    "saveDcAbilityId": 5,
-                    "healing": null,
-                    "healingDice": [],
-                    "tempHpDice": [],
-                    "attackType": null,
-                    "canCastAtHigherLevel": true,
-                    "isHomebrew": false,
-                    "version": null,
-                    "sourceId": null,
-                    "sourcePageNumber": 169,
-                    "requiresSavingThrow": true,
-                    "requiresAttackRoll": false,
-                    "atHigherLevels": {
-                      "higherLevelDefinitions": [],
-                      "additionalAttacks": [],
-                      "additionalTargets": [],
-                      "areaOfEffect": [],
-                      "duration": [],
-                      "creatures": [],
-                      "special": [],
-                      "points": [],
-                      "range": []
-                    },
-                    "modifiers": [
-                      {
-                        "fixedValue": null,
-                        "id": "spell_14615_9469",
-                        "entityId": null,
-                        "entityTypeId": null,
-                        "type": "damage",
-                        "subType": "necrotic",
-                        "dice": null,
-                        "restriction": "The die type becomes a d12 if the target is missing any of its hit points.",
-                        "statId": null,
-                        "requiresAttunement": false,
-                        "duration": null,
-                        "friendlyTypeName": "Damage",
-                        "friendlySubtypeName": "Necrotic",
-                        "isGranted": false,
-                        "bonusTypes": [],
-                        "value": null,
-                        "availableToMulticlass": null,
-                        "modifierTypeId": 0,
-                        "modifierSubTypeId": 0,
-                        "componentId": 0,
-                        "componentTypeId": 0,
-                        "die": {
-                          "diceCount": 1,
-                          "diceValue": 8,
-                          "diceMultiplier": null,
-                          "fixedValue": null,
-                          "diceString": "1d8"
-                        },
-                        "count": 1,
-                        "durationUnit": null,
-                        "usePrimaryStat": false,
-                        "atHigherLevels": {
-                          "higherLevelDefinitions": [
-                            {
-                              "level": 5,
-                              "typeId": 15,
-                              "dice": {
-                                "diceCount": 2,
-                                "diceValue": 8,
-                                "diceMultiplier": null,
-                                "fixedValue": 0,
-                                "diceString": "2d8"
-                              },
-                              "value": null,
-                              "details": "The die type becomes a d12 if the target is missing any of its hit points."
-                            },
-                            {
-                              "level": 11,
-                              "typeId": 15,
-                              "dice": {
-                                "diceCount": 3,
-                                "diceValue": 8,
-                                "diceMultiplier": null,
-                                "fixedValue": 0,
-                                "diceString": "3d8"
-                              },
-                              "value": null,
-                              "details": "The die type becomes a d12 if the target is missing any of its hit points."
-                            },
-                            {
-                              "level": 17,
-                              "typeId": 15,
-                              "dice": {
-                                "diceCount": 4,
-                                "diceValue": 8,
-                                "diceMultiplier": null,
-                                "fixedValue": 0,
-                                "diceString": "4d8"
-                              },
-                              "value": null,
-                              "details": "The die type becomes a d12 if the target is missing any of its hit points."
-                            }
-                          ],
-                          "additionalAttacks": [],
-                          "additionalTargets": [],
-                          "areaOfEffect": [],
-                          "duration": [],
-                          "creatures": [],
-                          "special": [],
-                          "points": [],
-                          "range": []
-                        }
-                      }
-                    ],
-                    "conditions": [],
-                    "tags": [
-                      "Damage"
-                    ],
-                    "castingTimeDescription": "",
-                    "scaleType": "characterlevel",
-                    "sources": [
-                      {
-                        "sourceId": 27,
-                        "pageNumber": 169,
-                        "sourceType": 1
-                      }
-                    ],
-                    "spellGroups": [],
-                    "isLegacy": true
-                  },
-                  "definitionId": 0,
-                  "prepared": false,
-                  "countsAsKnownSpell": true,
-                  "usesSpellSlot": false,
-                  "castAtLevel": null,
-                  "alwaysPrepared": false,
-                  "restriction": null,
-                  "spellCastingAbilityId": null,
-                  "displayAsAttack": null,
-                  "additionalDescription": null,
-                  "castOnlyAsRitual": false,
-                  "ritualCastingType": null,
-                  "range": {
-                    "origin": "Ranged",
-                    "rangeValue": 60,
-                    "aoeType": null,
-                    "aoeValue": null
-                  },
-                  "activation": {
-                    "activationTime": 1,
-                    "activationType": 1
-                  },
-                  "baseLevelAtWill": false,
-                  "atWillLimitedUseLevel": null,
-                  "isSignatureSpell": null,
-                  "componentId": 0,
-                  "componentTypeId": 0,
-                  "spellListId": null
-                },
-                {
-                  "overrideSaveDc": null,
-                  "limitedUse": null,
                   "id": 21171560,
                   "entityTypeId": 435869154,
                   "definition": {
@@ -28353,272 +28615,6 @@
                   "range": {
                     "origin": "Ranged",
                     "rangeValue": 60,
-                    "aoeType": null,
-                    "aoeValue": null
-                  },
-                  "activation": {
-                    "activationTime": 1,
-                    "activationType": 1
-                  },
-                  "baseLevelAtWill": false,
-                  "atWillLimitedUseLevel": null,
-                  "isSignatureSpell": null,
-                  "componentId": 0,
-                  "componentTypeId": 0,
-                  "spellListId": null
-                },
-                {
-                  "overrideSaveDc": null,
-                  "limitedUse": null,
-                  "id": 21171661,
-                  "entityTypeId": 435869154,
-                  "definition": {
-                    "id": 2619003,
-                    "definitionKey": "1118725998:2619003",
-                    "name": "Sanctuary",
-                    "level": 1,
-                    "school": "Abjuration",
-                    "duration": {
-                      "durationInterval": 1,
-                      "durationUnit": "Minute",
-                      "durationType": "Time"
-                    },
-                    "activation": {
-                      "activationTime": 1,
-                      "activationType": 3
-                    },
-                    "range": {
-                      "origin": "Ranged",
-                      "rangeValue": 30,
-                      "aoeType": null,
-                      "aoeValue": null
-                    },
-                    "asPartOfWeaponAttack": false,
-                    "description": "<p>You ward a creature within range. Until the spell ends, any creature who targets the warded creature with an attack roll or a damaging spell must succeed on a Wisdom saving throw or either choose a new target or lose the attack or spell. This spell doesn’t protect the warded creature from areas of effect.</p>\r\n<p>The spell ends if the warded creature makes an attack roll, casts a spell, or deals damage.</p>",
-                    "snippet": "",
-                    "concentration": false,
-                    "ritual": false,
-                    "rangeArea": null,
-                    "damageEffect": null,
-                    "components": [
-                      1,
-                      2,
-                      3
-                    ],
-                    "componentsDescription": "a shard of glass from a mirror",
-                    "saveDcAbilityId": 5,
-                    "healing": null,
-                    "healingDice": [],
-                    "tempHpDice": [],
-                    "attackType": null,
-                    "canCastAtHigherLevel": false,
-                    "isHomebrew": false,
-                    "version": null,
-                    "sourceId": null,
-                    "sourcePageNumber": 313,
-                    "requiresSavingThrow": true,
-                    "requiresAttackRoll": false,
-                    "atHigherLevels": {
-                      "higherLevelDefinitions": [],
-                      "additionalAttacks": [],
-                      "additionalTargets": [],
-                      "areaOfEffect": [],
-                      "duration": [],
-                      "creatures": [],
-                      "special": [],
-                      "points": [],
-                      "range": []
-                    },
-                    "modifiers": [],
-                    "conditions": [],
-                    "tags": [
-                      "Buff",
-                      "Warding"
-                    ],
-                    "castingTimeDescription": "",
-                    "scaleType": null,
-                    "sources": [
-                      {
-                        "sourceId": 145,
-                        "pageNumber": 313,
-                        "sourceType": 1
-                      }
-                    ],
-                    "spellGroups": [],
-                    "isLegacy": false
-                  },
-                  "definitionId": 0,
-                  "prepared": true,
-                  "countsAsKnownSpell": true,
-                  "usesSpellSlot": true,
-                  "castAtLevel": null,
-                  "alwaysPrepared": false,
-                  "restriction": null,
-                  "spellCastingAbilityId": null,
-                  "displayAsAttack": null,
-                  "additionalDescription": null,
-                  "castOnlyAsRitual": false,
-                  "ritualCastingType": null,
-                  "range": {
-                    "origin": "Ranged",
-                    "rangeValue": 30,
-                    "aoeType": null,
-                    "aoeValue": null
-                  },
-                  "activation": {
-                    "activationTime": 1,
-                    "activationType": 3
-                  },
-                  "baseLevelAtWill": false,
-                  "atWillLimitedUseLevel": null,
-                  "isSignatureSpell": null,
-                  "componentId": 0,
-                  "componentTypeId": 0,
-                  "spellListId": null
-                },
-                {
-                  "overrideSaveDc": null,
-                  "limitedUse": null,
-                  "id": 138016,
-                  "entityTypeId": 435869154,
-                  "definition": {
-                    "id": 2132,
-                    "definitionKey": "1118725998:2132",
-                    "name": "Guidance",
-                    "level": 0,
-                    "school": "Divination",
-                    "duration": {
-                      "durationInterval": 1,
-                      "durationUnit": "Minute",
-                      "durationType": "Concentration"
-                    },
-                    "activation": {
-                      "activationTime": 1,
-                      "activationType": 1
-                    },
-                    "range": {
-                      "origin": "Touch",
-                      "rangeValue": 0,
-                      "aoeType": null,
-                      "aoeValue": null
-                    },
-                    "asPartOfWeaponAttack": false,
-                    "description": "<p>You touch one willing creature. Once before the spell ends, the target can roll a d4 and add the number rolled to one ability check of its choice. It can roll the die before or after making the ability check. The spell then ends.</p>",
-                    "snippet": "",
-                    "concentration": true,
-                    "ritual": false,
-                    "rangeArea": null,
-                    "damageEffect": null,
-                    "components": [
-                      1,
-                      2
-                    ],
-                    "componentsDescription": "",
-                    "saveDcAbilityId": null,
-                    "healing": null,
-                    "healingDice": [],
-                    "tempHpDice": [],
-                    "attackType": null,
-                    "canCastAtHigherLevel": false,
-                    "isHomebrew": false,
-                    "version": null,
-                    "sourceId": null,
-                    "sourcePageNumber": 248,
-                    "requiresSavingThrow": false,
-                    "requiresAttackRoll": false,
-                    "atHigherLevels": {
-                      "higherLevelDefinitions": [],
-                      "additionalAttacks": [],
-                      "additionalTargets": [],
-                      "areaOfEffect": [],
-                      "duration": [],
-                      "creatures": [],
-                      "special": [],
-                      "points": [],
-                      "range": []
-                    },
-                    "modifiers": [
-                      {
-                        "fixedValue": null,
-                        "id": "spell_2132_138",
-                        "entityId": null,
-                        "entityTypeId": null,
-                        "type": "bonus",
-                        "subType": "ability-checks",
-                        "dice": null,
-                        "restriction": "1 Use",
-                        "statId": null,
-                        "requiresAttunement": false,
-                        "duration": null,
-                        "friendlyTypeName": "Bonus",
-                        "friendlySubtypeName": "Ability Checks",
-                        "isGranted": false,
-                        "bonusTypes": [],
-                        "value": null,
-                        "availableToMulticlass": null,
-                        "modifierTypeId": 0,
-                        "modifierSubTypeId": 0,
-                        "componentId": 0,
-                        "componentTypeId": 0,
-                        "die": {
-                          "diceCount": 1,
-                          "diceValue": 4,
-                          "diceMultiplier": null,
-                          "fixedValue": null,
-                          "diceString": "1d4"
-                        },
-                        "count": 1,
-                        "durationUnit": null,
-                        "usePrimaryStat": false,
-                        "atHigherLevels": {
-                          "higherLevelDefinitions": [],
-                          "additionalAttacks": [],
-                          "additionalTargets": [],
-                          "areaOfEffect": [],
-                          "duration": [],
-                          "creatures": [],
-                          "special": [],
-                          "points": [],
-                          "range": []
-                        }
-                      }
-                    ],
-                    "conditions": [],
-                    "tags": [
-                      "Buff"
-                    ],
-                    "castingTimeDescription": "",
-                    "scaleType": "characterlevel",
-                    "sources": [
-                      {
-                        "sourceId": 1,
-                        "pageNumber": null,
-                        "sourceType": 2
-                      },
-                      {
-                        "sourceId": 2,
-                        "pageNumber": 248,
-                        "sourceType": 1
-                      }
-                    ],
-                    "spellGroups": [],
-                    "isLegacy": true
-                  },
-                  "definitionId": 0,
-                  "prepared": false,
-                  "countsAsKnownSpell": true,
-                  "usesSpellSlot": false,
-                  "castAtLevel": null,
-                  "alwaysPrepared": false,
-                  "restriction": null,
-                  "spellCastingAbilityId": null,
-                  "displayAsAttack": null,
-                  "additionalDescription": null,
-                  "castOnlyAsRitual": false,
-                  "ritualCastingType": null,
-                  "range": {
-                    "origin": "Touch",
-                    "rangeValue": 0,
                     "aoeType": null,
                     "aoeValue": null
                   },
@@ -28744,6 +28740,603 @@
                   "componentId": 0,
                   "componentTypeId": 0,
                   "spellListId": null
+                },
+                {
+                  "overrideSaveDc": null,
+                  "limitedUse": null,
+                  "id": 21172669,
+                  "entityTypeId": 435869154,
+                  "definition": {
+                    "id": 2619174,
+                    "definitionKey": "1118725998:2619174",
+                    "name": "Thaumaturgy",
+                    "level": 0,
+                    "school": "Transmutation",
+                    "duration": {
+                      "durationInterval": 1,
+                      "durationUnit": "Minute",
+                      "durationType": "Time"
+                    },
+                    "activation": {
+                      "activationTime": 1,
+                      "activationType": 1
+                    },
+                    "range": {
+                      "origin": "Ranged",
+                      "rangeValue": 30,
+                      "aoeType": null,
+                      "aoeValue": null
+                    },
+                    "asPartOfWeaponAttack": false,
+                    "description": "<p>You manifest a minor wonder within range. You create one of the effects below within range. If you cast this spell multiple times, you can have up to three of its 1-minute effects active at a time.</p>\r\n<p><strong><em>Altered Eyes.</em></strong> You alter the appearance of your eyes for 1 minute.</p>\r\n<p><strong><em>Booming Voice.</em></strong> Your voice booms up to three times as loud as normal for 1 minute. For the duration, you have Advantage on Charisma (Intimidation) checks.</p>\r\n<p><strong><em>Fire Play.</em></strong> You cause flames to flicker, brighten, dim, or change color for 1 minute.</p>\r\n<p><strong><em>Invisible Hand.</em></strong> You instantaneously cause an unlocked door or window to fly open or slam shut.</p>\r\n<p><strong><em>Phantom Sound.</em></strong> You create an instantaneous sound that originates from a point of your choice within range, such as a rumble of thunder, the cry of a raven, or ominous whispers.</p>\r\n<p><strong><em>Tremors.</em></strong> You cause harmless tremors in the ground for 1 minute.</p>",
+                    "snippet": "",
+                    "concentration": false,
+                    "ritual": false,
+                    "rangeArea": null,
+                    "damageEffect": null,
+                    "components": [
+                      1
+                    ],
+                    "componentsDescription": "",
+                    "saveDcAbilityId": null,
+                    "healing": null,
+                    "healingDice": [],
+                    "tempHpDice": [],
+                    "attackType": null,
+                    "canCastAtHigherLevel": false,
+                    "isHomebrew": false,
+                    "version": null,
+                    "sourceId": null,
+                    "sourcePageNumber": 333,
+                    "requiresSavingThrow": false,
+                    "requiresAttackRoll": false,
+                    "atHigherLevels": {
+                      "higherLevelDefinitions": [],
+                      "additionalAttacks": [],
+                      "additionalTargets": [],
+                      "areaOfEffect": [],
+                      "duration": [],
+                      "creatures": [],
+                      "special": [],
+                      "points": [],
+                      "range": []
+                    },
+                    "modifiers": [],
+                    "conditions": [],
+                    "tags": [
+                      "Control"
+                    ],
+                    "castingTimeDescription": "",
+                    "scaleType": null,
+                    "sources": [
+                      {
+                        "sourceId": 145,
+                        "pageNumber": 333,
+                        "sourceType": 1
+                      }
+                    ],
+                    "spellGroups": [],
+                    "isLegacy": false
+                  },
+                  "definitionId": 0,
+                  "prepared": false,
+                  "countsAsKnownSpell": true,
+                  "usesSpellSlot": false,
+                  "castAtLevel": null,
+                  "alwaysPrepared": false,
+                  "restriction": null,
+                  "spellCastingAbilityId": null,
+                  "displayAsAttack": null,
+                  "additionalDescription": null,
+                  "castOnlyAsRitual": false,
+                  "ritualCastingType": null,
+                  "range": {
+                    "origin": "Ranged",
+                    "rangeValue": 30,
+                    "aoeType": null,
+                    "aoeValue": null
+                  },
+                  "activation": {
+                    "activationTime": 1,
+                    "activationType": 1
+                  },
+                  "baseLevelAtWill": false,
+                  "atWillLimitedUseLevel": null,
+                  "isSignatureSpell": null,
+                  "componentId": 0,
+                  "componentTypeId": 0,
+                  "spellListId": null
+                },
+                {
+                  "overrideSaveDc": null,
+                  "limitedUse": null,
+                  "id": 21171479,
+                  "entityTypeId": 435869154,
+                  "definition": {
+                    "id": 2618967,
+                    "definitionKey": "1118725998:2618967",
+                    "name": "Sacred Flame",
+                    "level": 0,
+                    "school": "Evocation",
+                    "duration": {
+                      "durationInterval": 0,
+                      "durationUnit": null,
+                      "durationType": "Instantaneous"
+                    },
+                    "activation": {
+                      "activationTime": 1,
+                      "activationType": 1
+                    },
+                    "range": {
+                      "origin": "Ranged",
+                      "rangeValue": 60,
+                      "aoeType": null,
+                      "aoeValue": null
+                    },
+                    "asPartOfWeaponAttack": false,
+                    "description": "<p>Flame-like radiance descends on a creature that you can see within range. The target must succeed on a Dexterity saving throw or take 1d8 Radiant damage. The target gains no benefit from Half Cover or Three-Quarters Cover for this save.</p>\r\n<p><strong><em>Cantrip Upgrade.</em></strong> The damage increases by 1d8 when you reach levels 5 (2d8), 11 (3d8), and 17 (4d8).</p>",
+                    "snippet": "",
+                    "concentration": false,
+                    "ritual": false,
+                    "rangeArea": null,
+                    "damageEffect": null,
+                    "components": [
+                      1,
+                      2
+                    ],
+                    "componentsDescription": "",
+                    "saveDcAbilityId": 2,
+                    "healing": null,
+                    "healingDice": [],
+                    "tempHpDice": [],
+                    "attackType": null,
+                    "canCastAtHigherLevel": true,
+                    "isHomebrew": false,
+                    "version": null,
+                    "sourceId": null,
+                    "sourcePageNumber": 313,
+                    "requiresSavingThrow": true,
+                    "requiresAttackRoll": false,
+                    "atHigherLevels": {
+                      "higherLevelDefinitions": [],
+                      "additionalAttacks": [],
+                      "additionalTargets": [],
+                      "areaOfEffect": [],
+                      "duration": [],
+                      "creatures": [],
+                      "special": [],
+                      "points": [],
+                      "range": []
+                    },
+                    "modifiers": [
+                      {
+                        "fixedValue": null,
+                        "id": "spell_2618967_2142091",
+                        "entityId": null,
+                        "entityTypeId": null,
+                        "type": "damage",
+                        "subType": "radiant",
+                        "dice": null,
+                        "restriction": "",
+                        "statId": null,
+                        "requiresAttunement": false,
+                        "duration": null,
+                        "friendlyTypeName": "Damage",
+                        "friendlySubtypeName": "Radiant",
+                        "isGranted": false,
+                        "bonusTypes": [],
+                        "value": null,
+                        "availableToMulticlass": null,
+                        "modifierTypeId": 0,
+                        "modifierSubTypeId": 0,
+                        "componentId": 0,
+                        "componentTypeId": 0,
+                        "die": {
+                          "diceCount": 1,
+                          "diceValue": 8,
+                          "diceMultiplier": null,
+                          "fixedValue": null,
+                          "diceString": "1d8"
+                        },
+                        "count": 1,
+                        "durationUnit": null,
+                        "usePrimaryStat": false,
+                        "atHigherLevels": {
+                          "higherLevelDefinitions": [
+                            {
+                              "level": 5,
+                              "typeId": 15,
+                              "dice": {
+                                "diceCount": 2,
+                                "diceValue": 8,
+                                "diceMultiplier": null,
+                                "fixedValue": 0,
+                                "diceString": "2d8"
+                              },
+                              "value": null,
+                              "details": ""
+                            },
+                            {
+                              "level": 11,
+                              "typeId": 15,
+                              "dice": {
+                                "diceCount": 3,
+                                "diceValue": 8,
+                                "diceMultiplier": null,
+                                "fixedValue": 0,
+                                "diceString": "3d8"
+                              },
+                              "value": null,
+                              "details": ""
+                            },
+                            {
+                              "level": 17,
+                              "typeId": 15,
+                              "dice": {
+                                "diceCount": 4,
+                                "diceValue": 8,
+                                "diceMultiplier": null,
+                                "fixedValue": 0,
+                                "diceString": "4d8"
+                              },
+                              "value": null,
+                              "details": ""
+                            }
+                          ],
+                          "additionalAttacks": [],
+                          "additionalTargets": [],
+                          "areaOfEffect": [],
+                          "duration": [],
+                          "creatures": [],
+                          "special": [],
+                          "points": [],
+                          "range": []
+                        }
+                      }
+                    ],
+                    "conditions": [],
+                    "tags": [
+                      "Damage"
+                    ],
+                    "castingTimeDescription": "",
+                    "scaleType": "characterlevel",
+                    "sources": [
+                      {
+                        "sourceId": 145,
+                        "pageNumber": 313,
+                        "sourceType": 1
+                      }
+                    ],
+                    "spellGroups": [],
+                    "isLegacy": false
+                  },
+                  "definitionId": 0,
+                  "prepared": false,
+                  "countsAsKnownSpell": true,
+                  "usesSpellSlot": false,
+                  "castAtLevel": null,
+                  "alwaysPrepared": false,
+                  "restriction": null,
+                  "spellCastingAbilityId": null,
+                  "displayAsAttack": null,
+                  "additionalDescription": null,
+                  "castOnlyAsRitual": false,
+                  "ritualCastingType": null,
+                  "range": {
+                    "origin": "Ranged",
+                    "rangeValue": 60,
+                    "aoeType": null,
+                    "aoeValue": null
+                  },
+                  "activation": {
+                    "activationTime": 1,
+                    "activationType": 1
+                  },
+                  "baseLevelAtWill": false,
+                  "atWillLimitedUseLevel": null,
+                  "isSignatureSpell": null,
+                  "componentId": 0,
+                  "componentTypeId": 0,
+                  "spellListId": null
+                },
+                {
+                  "overrideSaveDc": null,
+                  "limitedUse": null,
+                  "id": 21172450,
+                  "entityTypeId": 435869154,
+                  "definition": {
+                    "id": 2619136,
+                    "definitionKey": "1118725998:2619136",
+                    "name": "Guiding Bolt",
+                    "level": 1,
+                    "school": "Evocation",
+                    "duration": {
+                      "durationInterval": 1,
+                      "durationUnit": "Round",
+                      "durationType": "Time"
+                    },
+                    "activation": {
+                      "activationTime": 1,
+                      "activationType": 1
+                    },
+                    "range": {
+                      "origin": "Ranged",
+                      "rangeValue": 120,
+                      "aoeType": null,
+                      "aoeValue": null
+                    },
+                    "asPartOfWeaponAttack": false,
+                    "description": "<p>You hurl a bolt of light toward a creature within range. Make a ranged spell attack against the target. On a hit, it takes 4d6 Radiant damage, and the next attack roll made against it before the end of your next turn has Advantage.</p>\r\n<p><strong><em>Using a Higher-Level Spell Slot.</em></strong> The damage increases by 1d6 for each spell slot level above 1.</p>",
+                    "snippet": "",
+                    "concentration": false,
+                    "ritual": false,
+                    "rangeArea": null,
+                    "damageEffect": null,
+                    "components": [
+                      1,
+                      2
+                    ],
+                    "componentsDescription": "",
+                    "saveDcAbilityId": null,
+                    "healing": null,
+                    "healingDice": [],
+                    "tempHpDice": [],
+                    "attackType": 2,
+                    "canCastAtHigherLevel": true,
+                    "isHomebrew": false,
+                    "version": null,
+                    "sourceId": null,
+                    "sourcePageNumber": 282,
+                    "requiresSavingThrow": false,
+                    "requiresAttackRoll": true,
+                    "atHigherLevels": {
+                      "higherLevelDefinitions": [],
+                      "additionalAttacks": [],
+                      "additionalTargets": [],
+                      "areaOfEffect": [],
+                      "duration": [],
+                      "creatures": [],
+                      "special": [],
+                      "points": [],
+                      "range": []
+                    },
+                    "modifiers": [
+                      {
+                        "fixedValue": null,
+                        "id": "spell_2619136_2142221",
+                        "entityId": null,
+                        "entityTypeId": null,
+                        "type": "damage",
+                        "subType": "radiant",
+                        "dice": null,
+                        "restriction": "",
+                        "statId": null,
+                        "requiresAttunement": false,
+                        "duration": null,
+                        "friendlyTypeName": "Damage",
+                        "friendlySubtypeName": "Radiant",
+                        "isGranted": false,
+                        "bonusTypes": [],
+                        "value": null,
+                        "availableToMulticlass": null,
+                        "modifierTypeId": 0,
+                        "modifierSubTypeId": 0,
+                        "componentId": 0,
+                        "componentTypeId": 0,
+                        "die": {
+                          "diceCount": 4,
+                          "diceValue": 6,
+                          "diceMultiplier": null,
+                          "fixedValue": null,
+                          "diceString": "4d6"
+                        },
+                        "count": 1,
+                        "durationUnit": null,
+                        "usePrimaryStat": false,
+                        "atHigherLevels": {
+                          "higherLevelDefinitions": [
+                            {
+                              "level": 1,
+                              "typeId": 15,
+                              "dice": {
+                                "diceCount": 1,
+                                "diceValue": 6,
+                                "diceMultiplier": null,
+                                "fixedValue": 0,
+                                "diceString": "1d6"
+                              },
+                              "value": null,
+                              "details": ""
+                            }
+                          ],
+                          "additionalAttacks": [],
+                          "additionalTargets": [],
+                          "areaOfEffect": [],
+                          "duration": [],
+                          "creatures": [],
+                          "special": [],
+                          "points": [],
+                          "range": []
+                        }
+                      },
+                      {
+                        "fixedValue": null,
+                        "id": "spell_2619136_2142222",
+                        "entityId": null,
+                        "entityTypeId": null,
+                        "type": "advantage",
+                        "subType": "melee-attacks",
+                        "dice": null,
+                        "restriction": "Against Target On Hit",
+                        "statId": null,
+                        "requiresAttunement": false,
+                        "duration": null,
+                        "friendlyTypeName": "Advantage",
+                        "friendlySubtypeName": "Melee Attacks",
+                        "isGranted": false,
+                        "bonusTypes": [],
+                        "value": null,
+                        "availableToMulticlass": null,
+                        "modifierTypeId": 0,
+                        "modifierSubTypeId": 0,
+                        "componentId": 0,
+                        "componentTypeId": 0,
+                        "die": {
+                          "diceCount": null,
+                          "diceValue": null,
+                          "diceMultiplier": null,
+                          "fixedValue": null,
+                          "diceString": null
+                        },
+                        "count": 1,
+                        "durationUnit": null,
+                        "usePrimaryStat": false,
+                        "atHigherLevels": {
+                          "higherLevelDefinitions": [],
+                          "additionalAttacks": [],
+                          "additionalTargets": [],
+                          "areaOfEffect": [],
+                          "duration": [],
+                          "creatures": [],
+                          "special": [],
+                          "points": [],
+                          "range": []
+                        }
+                      },
+                      {
+                        "fixedValue": null,
+                        "id": "spell_2619136_2142223",
+                        "entityId": null,
+                        "entityTypeId": null,
+                        "type": "advantage",
+                        "subType": "ranged-attacks",
+                        "dice": null,
+                        "restriction": "Against Target On Hit",
+                        "statId": null,
+                        "requiresAttunement": false,
+                        "duration": null,
+                        "friendlyTypeName": "Advantage",
+                        "friendlySubtypeName": "Ranged Attacks",
+                        "isGranted": false,
+                        "bonusTypes": [],
+                        "value": null,
+                        "availableToMulticlass": null,
+                        "modifierTypeId": 0,
+                        "modifierSubTypeId": 0,
+                        "componentId": 0,
+                        "componentTypeId": 0,
+                        "die": {
+                          "diceCount": null,
+                          "diceValue": null,
+                          "diceMultiplier": null,
+                          "fixedValue": null,
+                          "diceString": null
+                        },
+                        "count": 1,
+                        "durationUnit": null,
+                        "usePrimaryStat": false,
+                        "atHigherLevels": {
+                          "higherLevelDefinitions": [],
+                          "additionalAttacks": [],
+                          "additionalTargets": [],
+                          "areaOfEffect": [],
+                          "duration": [],
+                          "creatures": [],
+                          "special": [],
+                          "points": [],
+                          "range": []
+                        }
+                      },
+                      {
+                        "fixedValue": null,
+                        "id": "spell_2619136_2142224",
+                        "entityId": null,
+                        "entityTypeId": null,
+                        "type": "advantage",
+                        "subType": "spell-attacks",
+                        "dice": null,
+                        "restriction": "Against Target On Hit",
+                        "statId": null,
+                        "requiresAttunement": false,
+                        "duration": null,
+                        "friendlyTypeName": "Advantage",
+                        "friendlySubtypeName": "Spell Attacks",
+                        "isGranted": false,
+                        "bonusTypes": [],
+                        "value": null,
+                        "availableToMulticlass": null,
+                        "modifierTypeId": 0,
+                        "modifierSubTypeId": 0,
+                        "componentId": 0,
+                        "componentTypeId": 0,
+                        "die": {
+                          "diceCount": null,
+                          "diceValue": null,
+                          "diceMultiplier": null,
+                          "fixedValue": null,
+                          "diceString": null
+                        },
+                        "count": 1,
+                        "durationUnit": null,
+                        "usePrimaryStat": false,
+                        "atHigherLevels": {
+                          "higherLevelDefinitions": [],
+                          "additionalAttacks": [],
+                          "additionalTargets": [],
+                          "areaOfEffect": [],
+                          "duration": [],
+                          "creatures": [],
+                          "special": [],
+                          "points": [],
+                          "range": []
+                        }
+                      }
+                    ],
+                    "conditions": [],
+                    "tags": [
+                      "Damage",
+                      "Buff"
+                    ],
+                    "castingTimeDescription": "",
+                    "scaleType": "spellscale",
+                    "sources": [
+                      {
+                        "sourceId": 145,
+                        "pageNumber": 282,
+                        "sourceType": 1
+                      }
+                    ],
+                    "spellGroups": [],
+                    "isLegacy": false
+                  },
+                  "definitionId": 0,
+                  "prepared": true,
+                  "countsAsKnownSpell": true,
+                  "usesSpellSlot": true,
+                  "castAtLevel": null,
+                  "alwaysPrepared": false,
+                  "restriction": null,
+                  "spellCastingAbilityId": null,
+                  "displayAsAttack": null,
+                  "additionalDescription": null,
+                  "castOnlyAsRitual": false,
+                  "ritualCastingType": null,
+                  "range": {
+                    "origin": "Ranged",
+                    "rangeValue": 120,
+                    "aoeType": null,
+                    "aoeValue": null
+                  },
+                  "activation": {
+                    "activationTime": 1,
+                    "activationType": 1
+                  },
+                  "baseLevelAtWill": false,
+                  "atWillLimitedUseLevel": null,
+                  "isSignatureSpell": null,
+                  "componentId": 0,
+                  "componentTypeId": 0,
+                  "spellListId": null
                 }
               ]
             }
@@ -28829,8 +29422,8 @@
           "creatures": [],
           "optionalOrigins": [],
           "optionalClassFeatures": [],
-          "dateModified": "2026-11-30T01:44:29.687098Z",
-          "providedFrom": "database",
+          "dateModified": "2026-12-15T23:31:07.498Z",
+          "providedFrom": "storage",
           "canEdit": false,
           "status": 0,
           "statusSlug": null,
@@ -34805,7 +35398,7 @@
               }
             ],
             "status": "complete",
-            "fetchedAt": "2026-12-05T14:44:54.216Z"
+            "fetchedAt": "2026-12-16T18:39:00.266Z"
           }
         }
       },
@@ -44243,7 +44836,7 @@
           ],
           "optionalOrigins": [],
           "optionalClassFeatures": [],
-          "dateModified": "2026-12-04T22:40:32.255Z",
+          "dateModified": "2026-12-05T18:13:56.546Z",
           "providedFrom": "storage",
           "canEdit": false,
           "status": 0,
@@ -53480,141 +54073,274 @@
               }
             ],
             "status": "complete",
-            "fetchedAt": "2026-12-05T15:16:00.173Z"
+            "fetchedAt": "2026-12-05T22:17:39.046Z"
           }
         }
       }
     },
     "state": {
-      "dnd-custom-hp-173183590": "{\"max\":31,\"current\":30,\"temp\":0,\"dsS\":0,\"dsF\":0,\"log\":[\"[04:26 PM] ⚔️ −1 dmg → 30 HP\",\"[02:15 PM] ✨ Full rest → 31 HP\",\"[02:15 PM] 💚 +1 heal → 23 HP\",\"[02:15 PM] 💚 +1 heal → 22 HP\",\"[02:15 PM] 💚 +1 heal → 21 HP\",\"[02:15 PM] 💚 +1 heal → 20 HP\",\"[02:15 PM] 💚 +1 heal → 19 HP\",\"[02:15 PM] 💚 +1 heal → 18 HP\",\"[02:15 PM] 🔄 Death saves reset\",\"[02:15 PM] ⚔️ −1 dmg → 17 HP\",\"[02:15 PM] ⚔️ −1 dmg → 18 HP\",\"[02:15 PM] ⚔️ −1 dmg → 19 HP\",\"[02:15 PM] ⚔️ −1 dmg → 20 HP\",\"[02:15 PM] ⚔️ −1 dmg → 21 HP\",\"[02:15 PM] ⚔️ −1 dmg → 22 HP\",\"[02:15 PM] ⚔️ −1 dmg → 23 HP\",\"[02:15 PM] ⚔️ −1 dmg → 24 HP\",\"[02:15 PM] ⚔️ −1 dmg → 25 HP\",\"[02:15 PM] ⚔️ −1 dmg → 26 HP\",\"[02:15 PM] ⚔️ −1 dmg → 27 HP\"]}",
+      "dnd-custom-hp-173183590": "{\"max\":31,\"current\":31,\"temp\":0,\"dsS\":0,\"dsF\":0,\"log\":[\"[03:07 PM] 💚 +1 → 31 HP\",\"[03:07 PM] 💚 +1 → 31 HP\",\"[03:07 PM] 💚 +1 → 31 HP\",\"[03:07 PM] 💚 +1 → 31 HP\",\"[03:07 PM] 💚 +1 → 31 HP\",\"[02:46 PM] 🔄 Death saves reset\",\"[02:46 PM] 🔄 Death saves reset\",\"[02:46 PM] 🔄 Death saves reset\",\"[02:04 PM] ✨ Full rest → 31 HP\",\"[04:26 PM] ⚔️ −1 dmg → 30 HP\",\"[02:15 PM] ✨ Full rest → 31 HP\",\"[02:15 PM] 💚 +1 heal → 23 HP\",\"[02:15 PM] 💚 +1 heal → 22 HP\",\"[02:15 PM] 💚 +1 heal → 21 HP\",\"[02:15 PM] 💚 +1 heal → 20 HP\",\"[02:15 PM] 💚 +1 heal → 19 HP\",\"[02:15 PM] 💚 +1 heal → 18 HP\",\"[02:15 PM] 🔄 Death saves reset\",\"[02:15 PM] ⚔️ −1 dmg → 17 HP\",\"[02:15 PM] ⚔️ −1 dmg → 18 HP\"]}",
       "dnd-custom-eq-173183590": "{\"1116453605\":false,\"1116453606\":false,\"quarterstaff\":false,\"dart\":false,\"clothes,-traveler's\":false,\"hunting-trap\":false,\"pouch\":false,\"holy-symbol\":false}",
-      "dnd-custom-session-173183590": "{\"prepared\":{\"class:242173986:21172450\":true,\"class:242173986:21171777\":true,\"class:242173986:21172074\":true},\"freeUsed\":{\"feat:59:278\":0},\"hitDice\":{\"242173958\":0,\"242173986\":0},\"resources\":{\"monk\":{\"name\":\"Ki\",\"max\":3,\"used\":0,\"reset\":\"short\"}},\"slotMax\":{},\"pactMax\":{},\"pactUsed\":{},\"lastAction\":\"Long Rest completed\",\"undo\":{\"state\":{\"prepared\":{\"class:242173986:21172450\":true,\"class:242173986:21171777\":true,\"class:242173986:21172074\":true},\"freeUsed\":{\"feat:59:278\":0},\"hitDice\":{\"242173958\":0,\"242173986\":0},\"resources\":{\"monk\":{\"name\":\"Ki\",\"max\":3,\"used\":0,\"reset\":\"short\"}},\"slotMax\":{},\"pactMax\":{},\"pactUsed\":{},\"lastAction\":\"Long Rest completed\",\"concentration\":null,\"conditions\":[\"Charmed\"]},\"used\":{},\"hp\":\"{\\\"max\\\":31,\\\"current\\\":30,\\\"temp\\\":0,\\\"dsS\\\":0,\\\"dsF\\\":0,\\\"log\\\":[\\\"[04:26 PM] ⚔️ −1 dmg → 30 HP\\\",\\\"[02:15 PM] ✨ Full rest → 31 HP\\\",\\\"[02:15 PM] 💚 +1 heal → 23 HP\\\",\\\"[02:15 PM] 💚 +1 heal → 22 HP\\\",\\\"[02:15 PM] 💚 +1 heal → 21 HP\\\",\\\"[02:15 PM] 💚 +1 heal → 20 HP\\\",\\\"[02:15 PM] 💚 +1 heal → 19 HP\\\",\\\"[02:15 PM] 💚 +1 heal → 18 HP\\\",\\\"[02:15 PM] 🔄 Death saves reset\\\",\\\"[02:15 PM] ⚔️ −1 dmg → 17 HP\\\",\\\"[02:15 PM] ⚔️ −1 dmg → 18 HP\\\",\\\"[02:15 PM] ⚔️ −1 dmg → 19 HP\\\",\\\"[02:15 PM] ⚔️ −1 dmg → 20 HP\\\",\\\"[02:15 PM] ⚔️ −1 dmg → 21 HP\\\",\\\"[02:15 PM] ⚔️ −1 dmg → 22 HP\\\",\\\"[02:15 PM] ⚔️ −1 dmg → 23 HP\\\",\\\"[02:15 PM] ⚔️ −1 dmg → 24 HP\\\",\\\"[02:15 PM] ⚔️ −1 dmg → 25 HP\\\",\\\"[02:15 PM] ⚔️ −1 dmg → 26 HP\\\",\\\"[02:15 PM] ⚔️ −1 dmg → 27 HP\\\"]}\"},\"concentration\":null,\"conditions\":[]}",
-      "dnd-custom-slots-173183590": "{}",
-      "dnd-custom-tab-173183590": "actions",
-      "dnd-custom-extras-filter-173183590": "all",
+      "dnd-custom-session-173183590": "{\"prepared\":{\"class:242173986:21172450\":true,\"class:242173986:21171777\":true,\"class:242173986:21172074\":false},\"freeUsed\":{\"feat:59:278\":0,\"feat:1158425:3610683\":1,\"feat:1158425:3610685\":0},\"hitDice\":{\"242173958\":0,\"242173986\":0},\"resources\":{\"monk\":{\"name\":\"Ki\",\"max\":3,\"used\":0,\"reset\":\"short\"}},\"slotMax\":{},\"pactMax\":{},\"pactUsed\":{},\"lastAction\":\"Used Flurry of Blows (0/3 Ki left)\",\"undo\":{\"state\":{\"prepared\":{\"class:242173986:21172450\":true,\"class:242173986:21171777\":true,\"class:242173986:21172074\":false},\"freeUsed\":{\"feat:59:278\":0,\"feat:1158425:3610683\":1,\"feat:1158425:3610685\":0},\"hitDice\":{\"242173958\":0,\"242173986\":0},\"resources\":{\"monk\":{\"name\":\"Ki\",\"max\":3,\"used\":1,\"reset\":\"short\"}},\"slotMax\":{},\"pactMax\":{},\"pactUsed\":{},\"lastAction\":\"Used Flurry of Blows (0/3 Ki left)\",\"concentration\":null,\"conditions\":[],\"inspiration\":false,\"exhaustion\":0,\"pendingUses\":{}},\"used\":{\"1\":0},\"hp\":\"{\\\"max\\\":31,\\\"current\\\":31,\\\"temp\\\":0,\\\"dsS\\\":0,\\\"dsF\\\":0,\\\"log\\\":[\\\"[03:07 PM] 💚 +1 → 31 HP\\\",\\\"[03:07 PM] 💚 +1 → 31 HP\\\",\\\"[03:07 PM] 💚 +1 → 31 HP\\\",\\\"[03:07 PM] 💚 +1 → 31 HP\\\",\\\"[03:07 PM] 💚 +1 → 31 HP\\\",\\\"[02:46 PM] 🔄 Death saves reset\\\",\\\"[02:46 PM] 🔄 Death saves reset\\\",\\\"[02:46 PM] 🔄 Death saves reset\\\",\\\"[02:04 PM] ✨ Full rest → 31 HP\\\",\\\"[04:26 PM] ⚔️ −1 dmg → 30 HP\\\",\\\"[02:15 PM] ✨ Full rest → 31 HP\\\",\\\"[02:15 PM] 💚 +1 heal → 23 HP\\\",\\\"[02:15 PM] 💚 +1 heal → 22 HP\\\",\\\"[02:15 PM] 💚 +1 heal → 21 HP\\\",\\\"[02:15 PM] 💚 +1 heal → 20 HP\\\",\\\"[02:15 PM] 💚 +1 heal → 19 HP\\\",\\\"[02:15 PM] 💚 +1 heal → 18 HP\\\",\\\"[02:15 PM] 🔄 Death saves reset\\\",\\\"[02:15 PM] ⚔️ −1 dmg → 17 HP\\\",\\\"[02:15 PM] ⚔️ −1 dmg → 18 HP\\\"]}\"},\"concentration\":null,\"conditions\":[],\"inspiration\":false,\"exhaustion\":0,\"pendingUses\":{}}",
+      "dnd-custom-slots-173183590": "{\"1\":0}",
+      "dnd-custom-tab-173183590": "background",
+      "dnd-custom-extras-filter-173183590": "Misc",
       "dnd-custom-hp-173188659": "{\"max\":32,\"current\":32,\"temp\":0,\"dsS\":0,\"dsF\":0,\"log\":[\"[04:31 PM] ✨ Full rest → 32 HP\",\"[04:31 PM] 🔄 Death saves reset\",\"[04:31 PM] ⚔️ −1 dmg → 22 HP\",\"[04:31 PM] ⚔️ −1 dmg → 23 HP\",\"[04:31 PM] ⚔️ −1 dmg → 24 HP\",\"[04:31 PM] ⚔️ −1 dmg → 25 HP\",\"[04:31 PM] ⚔️ −1 dmg → 26 HP\",\"[04:31 PM] ⚔️ −1 dmg → 27 HP\",\"[04:31 PM] ⚔️ −1 dmg → 28 HP\",\"[04:31 PM] ⚔️ −1 dmg → 29 HP\",\"[04:31 PM] ⚔️ −1 dmg → 30 HP\",\"[04:31 PM] ⚔️ −1 dmg → 31 HP\",\"[04:31 PM] ✨ Full rest → 32 HP\",\"[04:31 PM] ⚔️ −1 dmg → 16 HP\",\"[04:31 PM] ⚔️ −1 dmg → 17 HP\",\"[04:31 PM] ⚔️ −1 dmg → 18 HP\",\"[04:31 PM] ⚔️ −1 dmg → 19 HP\",\"[04:31 PM] ⚔️ −1 dmg → 20 HP\",\"[04:31 PM] ⚔️ −1 dmg → 21 HP\",\"[04:31 PM] ⚔️ −1 dmg → 22 HP\"]}",
       "dnd-custom-tab-173188659": "actions",
-      "dnd-custom-actions-filter-173188659": "All",
-      "dnd-custom-hp-173181703": "{\"max\":35,\"current\":20,\"temp\":0,\"dsS\":0,\"dsF\":0,\"log\":[\"[04:20 PM] ⚔️ -5 → 20 HP\",\"[04:20 PM] ⚔️ -5 → 25 HP\",\"[04:20 PM] ⚔️ -5 → 30 HP\"]}",
-      "dnd-custom-tab-173181703": "spells",
-      "dnd-custom-session-173181703": "{\"prepared\":{},\"freeUsed\":{},\"hitDice\":{},\"resources\":{\"action:class:9414054\":{\"name\":\"Hunter’s Mark\",\"max\":2,\"used\":0,\"reset\":\"long\"}},\"slotMax\":{},\"pactMax\":{},\"pactUsed\":{},\"undo\":{\"state\":{\"prepared\":{},\"freeUsed\":{},\"hitDice\":{},\"resources\":{\"action:class:9414054\":{\"name\":\"Hunter’s Mark\",\"max\":2,\"used\":0,\"reset\":\"long\"}},\"slotMax\":{},\"pactMax\":{},\"pactUsed\":{},\"inspiration\":true,\"conditions\":[\"Blinded\"]},\"used\":{},\"hp\":\"{\\\"max\\\":35,\\\"current\\\":20,\\\"temp\\\":0,\\\"dsS\\\":0,\\\"dsF\\\":0,\\\"log\\\":[\\\"[04:20 PM] ⚔️ -5 → 20 HP\\\",\\\"[04:20 PM] ⚔️ -5 → 25 HP\\\",\\\"[04:20 PM] ⚔️ -5 → 30 HP\\\"]}\"},\"inspiration\":true,\"conditions\":[]}",
+      "dnd-custom-actions-filter-173188659": "Limited Use",
+      "dnd-custom-hp-173181703": "{\"max\":35,\"current\":35,\"temp\":0,\"dsS\":0,\"dsF\":0,\"log\":[\"[03:51 PM] 💚 +1 heal → 35 HP\",\"[03:51 PM] 💚 +1 heal → 35 HP\",\"[03:51 PM] 💚 +1 heal → 35 HP\",\"[03:51 PM] 💚 +1 heal → 34 HP\",\"[03:51 PM] 💚 +1 heal → 33 HP\",\"[03:51 PM] 💚 +1 heal → 32 HP\",\"[03:51 PM] 💚 +1 heal → 31 HP\",\"[03:51 PM] 💚 +1 heal → 30 HP\",\"[03:51 PM] 💚 +1 heal → 29 HP\",\"[03:51 PM] 💚 +1 heal → 28 HP\",\"[03:51 PM] 💚 +1 heal → 27 HP\",\"[03:51 PM] 💚 +1 heal → 26 HP\",\"[03:51 PM] 💚 +1 heal → 25 HP\",\"[03:51 PM] 💚 +1 heal → 24 HP\",\"[03:51 PM] 💚 +1 heal → 23 HP\",\"[03:51 PM] 💚 +1 heal → 22 HP\",\"[03:51 PM] 💚 +1 heal → 21 HP\",\"[04:20 PM] ⚔️ -5 → 20 HP\",\"[04:20 PM] ⚔️ -5 → 25 HP\",\"[04:20 PM] ⚔️ -5 → 30 HP\"]}",
+      "dnd-custom-tab-173181703": "actions",
+      "dnd-custom-session-173181703": "{\"prepared\":{},\"freeUsed\":{},\"hitDice\":{},\"resources\":{\"action:class:9414054\":{\"name\":\"Hunter’s Mark\",\"max\":2,\"used\":0,\"reset\":\"long\"}},\"slotMax\":{},\"pactMax\":{},\"pactUsed\":{},\"undo\":{\"state\":{\"prepared\":{},\"freeUsed\":{},\"hitDice\":{},\"resources\":{\"action:class:9414054\":{\"name\":\"Hunter’s Mark\",\"max\":2,\"used\":0,\"reset\":\"long\"}},\"slotMax\":{},\"pactMax\":{},\"pactUsed\":{},\"inspiration\":true,\"conditions\":[]},\"used\":{},\"hp\":\"{\\\"max\\\":35,\\\"current\\\":35,\\\"temp\\\":0,\\\"dsS\\\":0,\\\"dsF\\\":0,\\\"log\\\":[\\\"[03:51 PM] 💚 +1 heal → 35 HP\\\",\\\"[03:51 PM] 💚 +1 heal → 35 HP\\\",\\\"[03:51 PM] 💚 +1 heal → 35 HP\\\",\\\"[03:51 PM] 💚 +1 heal → 34 HP\\\",\\\"[03:51 PM] 💚 +1 heal → 33 HP\\\",\\\"[03:51 PM] 💚 +1 heal → 32 HP\\\",\\\"[03:51 PM] 💚 +1 heal → 31 HP\\\",\\\"[03:51 PM] 💚 +1 heal → 30 HP\\\",\\\"[03:51 PM] 💚 +1 heal → 29 HP\\\",\\\"[03:51 PM] 💚 +1 heal → 28 HP\\\",\\\"[03:51 PM] 💚 +1 heal → 27 HP\\\",\\\"[03:51 PM] 💚 +1 heal → 26 HP\\\",\\\"[03:51 PM] 💚 +1 heal → 25 HP\\\",\\\"[03:51 PM] 💚 +1 heal → 24 HP\\\",\\\"[03:51 PM] 💚 +1 heal → 23 HP\\\",\\\"[03:51 PM] 💚 +1 heal → 22 HP\\\",\\\"[03:51 PM] 💚 +1 heal → 21 HP\\\",\\\"[04:20 PM] ⚔️ -5 → 20 HP\\\",\\\"[04:20 PM] ⚔️ -5 → 25 HP\\\",\\\"[04:20 PM] ⚔️ -5 → 30 HP\\\"]}\"},\"inspiration\":false,\"conditions\":[]}",
       "dnd-custom-slots-173181703": "{}",
-      "dnd-custom-session-173188659": "{\"prepared\":{},\"freeUsed\":{},\"hitDice\":{},\"resources\":{\"action:class:1091\":{\"name\":\"Second Wind\",\"max\":1,\"used\":0,\"reset\":\"short\"},\"action:class:1021\":{\"name\":\"Action Surge\",\"max\":1,\"used\":0,\"reset\":\"short\"},\"action:class:1023\":{\"name\":\"Superiority Dice\",\"max\":4,\"used\":0,\"reset\":\"short\"}},\"slotMax\":{},\"pactMax\":{},\"pactUsed\":{},\"undo\":{\"state\":{\"prepared\":{},\"freeUsed\":{},\"hitDice\":{},\"resources\":{\"action:class:1091\":{\"name\":\"Second Wind\",\"max\":1,\"used\":0,\"reset\":\"short\"},\"action:class:1021\":{\"name\":\"Action Surge\",\"max\":1,\"used\":1,\"reset\":\"short\"},\"action:class:1023\":{\"name\":\"Superiority Dice\",\"max\":4,\"used\":0,\"reset\":\"short\"}},\"slotMax\":{},\"pactMax\":{},\"pactUsed\":{},\"inspiration\":false},\"used\":{},\"hp\":\"{\\\"max\\\":32,\\\"current\\\":32,\\\"temp\\\":0,\\\"dsS\\\":0,\\\"dsF\\\":0,\\\"log\\\":[\\\"[04:31 PM] ✨ Full rest → 32 HP\\\",\\\"[04:31 PM] 🔄 Death saves reset\\\",\\\"[04:31 PM] ⚔️ −1 dmg → 22 HP\\\",\\\"[04:31 PM] ⚔️ −1 dmg → 23 HP\\\",\\\"[04:31 PM] ⚔️ −1 dmg → 24 HP\\\",\\\"[04:31 PM] ⚔️ −1 dmg → 25 HP\\\",\\\"[04:31 PM] ⚔️ −1 dmg → 26 HP\\\",\\\"[04:31 PM] ⚔️ −1 dmg → 27 HP\\\",\\\"[04:31 PM] ⚔️ −1 dmg → 28 HP\\\",\\\"[04:31 PM] ⚔️ −1 dmg → 29 HP\\\",\\\"[04:31 PM] ⚔️ −1 dmg → 30 HP\\\",\\\"[04:31 PM] ⚔️ −1 dmg → 31 HP\\\",\\\"[04:31 PM] ✨ Full rest → 32 HP\\\",\\\"[04:31 PM] ⚔️ −1 dmg → 16 HP\\\",\\\"[04:31 PM] ⚔️ −1 dmg → 17 HP\\\",\\\"[04:31 PM] ⚔️ −1 dmg → 18 HP\\\",\\\"[04:31 PM] ⚔️ −1 dmg → 19 HP\\\",\\\"[04:31 PM] ⚔️ −1 dmg → 20 HP\\\",\\\"[04:31 PM] ⚔️ −1 dmg → 21 HP\\\",\\\"[04:31 PM] ⚔️ −1 dmg → 22 HP\\\"]}\"},\"inspiration\":false}",
+      "dnd-custom-session-173188659": "{\"prepared\":{},\"freeUsed\":{},\"hitDice\":{},\"resources\":{\"action:class:1091\":{\"name\":\"Second Wind\",\"max\":1,\"used\":0,\"reset\":\"short\"},\"action:class:1021\":{\"name\":\"Action Surge\",\"max\":1,\"used\":0,\"reset\":\"short\"},\"action:class:1023\":{\"name\":\"Superiority Dice\",\"max\":4,\"used\":0,\"reset\":\"short\"}},\"slotMax\":{},\"pactMax\":{},\"pactUsed\":{},\"undo\":{\"state\":{\"prepared\":{},\"freeUsed\":{},\"hitDice\":{},\"resources\":{\"action:class:1091\":{\"name\":\"Second Wind\",\"max\":1,\"used\":0,\"reset\":\"short\"},\"action:class:1021\":{\"name\":\"Action Surge\",\"max\":1,\"used\":0,\"reset\":\"short\"},\"action:class:1023\":{\"name\":\"Superiority Dice\",\"max\":4,\"used\":0,\"reset\":\"short\"}},\"slotMax\":{},\"pactMax\":{},\"pactUsed\":{},\"inspiration\":true},\"used\":{},\"hp\":\"{\\\"max\\\":32,\\\"current\\\":32,\\\"temp\\\":0,\\\"dsS\\\":0,\\\"dsF\\\":0,\\\"log\\\":[\\\"[04:31 PM] ✨ Full rest → 32 HP\\\",\\\"[04:31 PM] 🔄 Death saves reset\\\",\\\"[04:31 PM] ⚔️ −1 dmg → 22 HP\\\",\\\"[04:31 PM] ⚔️ −1 dmg → 23 HP\\\",\\\"[04:31 PM] ⚔️ −1 dmg → 24 HP\\\",\\\"[04:31 PM] ⚔️ −1 dmg → 25 HP\\\",\\\"[04:31 PM] ⚔️ −1 dmg → 26 HP\\\",\\\"[04:31 PM] ⚔️ −1 dmg → 27 HP\\\",\\\"[04:31 PM] ⚔️ −1 dmg → 28 HP\\\",\\\"[04:31 PM] ⚔️ −1 dmg → 29 HP\\\",\\\"[04:31 PM] ⚔️ −1 dmg → 30 HP\\\",\\\"[04:31 PM] ⚔️ −1 dmg → 31 HP\\\",\\\"[04:31 PM] ✨ Full rest → 32 HP\\\",\\\"[04:31 PM] ⚔️ −1 dmg → 16 HP\\\",\\\"[04:31 PM] ⚔️ −1 dmg → 17 HP\\\",\\\"[04:31 PM] ⚔️ −1 dmg → 18 HP\\\",\\\"[04:31 PM] ⚔️ −1 dmg → 19 HP\\\",\\\"[04:31 PM] ⚔️ −1 dmg → 20 HP\\\",\\\"[04:31 PM] ⚔️ −1 dmg → 21 HP\\\",\\\"[04:31 PM] ⚔️ −1 dmg → 22 HP\\\"]}\"},\"inspiration\":false}",
       "dnd-custom-slots-173188659": "{}",
-      "dnd-custom-actions-filter-173183590": "Action"
+      "dnd-custom-actions-filter-173183590": "Other",
+      "dnd-custom-extras-filter-173181703": "Misc",
+      "dnd-custom-notes-173181703": "Asher is a hunter who spends time in solitude. He enjoys quiet forests and the hunt. \n",
+      "dnd-custom-notes-173183590": "",
+      "dnd-custom-inventory-filter-173183590": "all",
+      "dnd-custom-spells-filter-173183590": "all",
+      "dnd-custom-inventory-filter-173188659": "container:1116384587",
+      "dnd-custom-actions-filter-173181703": "Action"
     },
     "rollHistory": [
       {
         "die": "d20",
-        "result": 13,
-        "modifier": 4,
-        "label": "Survival Check",
-        "timestamp": "12/5/2026, 9:44:57 AM"
-      },
-      {
-        "die": "d20",
-        "result": 3,
+        "result": 19,
         "modifier": 5,
-        "label": "Unarmed Strike Attack",
-        "timestamp": "11/13/2026, 4:58:27 PM"
-      },
-      {
-        "die": "d20",
-        "result": 3,
-        "modifier": 5,
-        "label": "Unarmed Strike Attack",
-        "timestamp": "11/13/2026, 4:58:21 PM"
+        "label": "Flurry of Blows Attack",
+        "timestamp": "12/16/2026, 2:39:16 PM"
       },
       {
         "die": "d20",
         "result": 8,
         "modifier": 5,
-        "label": "Persuasion Check",
-        "timestamp": "11/13/2026, 4:21:45 PM"
-      },
-      {
-        "die": "d20",
-        "result": 7,
-        "modifier": 1,
-        "label": "Intimidation Check",
-        "timestamp": "11/13/2026, 4:20:26 PM"
-      },
-      {
-        "die": "d20",
-        "result": 16,
-        "modifier": 1,
-        "label": "Investigation Check",
-        "timestamp": "11/13/2026, 4:20:24 PM"
-      },
-      {
-        "die": "d20",
-        "result": 15,
-        "modifier": 2,
-        "label": "Animal Handling Check",
-        "timestamp": "11/13/2026, 2:04:39 PM"
-      },
-      {
-        "die": "d20",
-        "result": 13,
-        "modifier": 2,
-        "label": "Animal Handling Check",
-        "timestamp": "11/13/2026, 2:04:36 PM"
+        "label": "Flurry of Blows Attack",
+        "timestamp": "12/16/2026, 2:39:09 PM"
       },
       {
         "die": "d20",
         "result": 2,
-        "modifier": 2,
-        "label": "Animal Handling Check",
-        "timestamp": "11/13/2026, 2:04:33 PM"
+        "modifier": 5,
+        "label": "Flurry of Blows Attack",
+        "timestamp": "12/16/2026, 2:33:10 PM"
+      },
+      {
+        "die": "d20",
+        "result": 7,
+        "modifier": 5,
+        "label": "Flurry of Blows Attack",
+        "timestamp": "12/16/2026, 1:49:20 PM"
+      },
+      {
+        "die": "d20",
+        "result": 15,
+        "modifier": 5,
+        "label": "Flurry of Blows Attack",
+        "timestamp": "12/16/2026, 1:48:34 PM"
+      },
+      {
+        "die": "d20",
+        "result": 1,
+        "modifier": 5,
+        "label": "Flurry of Blows Attack",
+        "timestamp": "12/16/2026, 1:20:49 PM"
       },
       {
         "die": "d20",
         "result": 9,
         "modifier": 5,
-        "label": "Acrobatics Check",
-        "timestamp": "11/13/2026, 2:04:07 PM"
+        "label": "Unarmed Strike Attack",
+        "timestamp": "12/16/2026, 1:20:47 PM"
       },
       {
         "die": "d20",
         "result": 14,
-        "modifier": -1,
-        "label": "STR Check",
-        "timestamp": "11/13/2026, 1:48:31 PM"
+        "modifier": 5,
+        "label": "Flurry of Blows Attack",
+        "timestamp": "12/16/2026, 1:19:28 PM"
+      },
+      {
+        "die": "d20",
+        "result": 10,
+        "modifier": 5,
+        "label": "Flurry of Blows Attack",
+        "timestamp": "12/5/2026, 5:12:04 PM"
+      },
+      {
+        "die": "d20",
+        "result": 17,
+        "modifier": 5,
+        "label": "Unarmed Strike Attack",
+        "timestamp": "12/5/2026, 5:11:15 PM"
+      },
+      {
+        "die": "d20",
+        "result": 12,
+        "modifier": 5,
+        "label": "Unarmed Strike (Dex.) Attack",
+        "timestamp": "12/5/2026, 5:06:20 PM"
+      },
+      {
+        "die": "d20",
+        "result": 18,
+        "modifier": 5,
+        "label": "Unarmed Strike Attack",
+        "timestamp": "12/5/2026, 4:56:30 PM"
+      },
+      {
+        "die": "d20",
+        "result": 14,
+        "modifier": 5,
+        "label": "Unarmed Strike Attack",
+        "timestamp": "12/5/2026, 4:56:26 PM"
       },
       {
         "die": "d20",
         "result": 15,
-        "modifier": 0,
-        "label": "INT Check",
-        "timestamp": "11/13/2026, 1:10:38 PM"
+        "modifier": 3,
+        "label": "Initiative",
+        "timestamp": "12/5/2026, 4:52:25 PM"
       },
       {
         "die": "d20",
-        "result": 8,
-        "modifier": 2,
-        "label": "Perception Check",
-        "timestamp": "11/13/2026, 12:51:12 PM"
+        "result": 5,
+        "modifier": 3,
+        "label": "Initiative",
+        "timestamp": "12/5/2026, 4:52:23 PM"
       },
       {
         "die": "d20",
-        "result": 1,
-        "modifier": 1,
-        "label": "Unarmed Strike Attack",
-        "timestamp": "11/13/2026, 12:50:08 PM"
+        "result": 14,
+        "modifier": 5,
+        "label": "Stealth Check",
+        "timestamp": "12/5/2026, 4:44:23 PM"
+      },
+      {
+        "die": "d20",
+        "result": 15,
+        "modifier": 5,
+        "label": "Dodge · Dexterity save (advantage)",
+        "timestamp": "12/5/2026, 4:41:51 PM"
       },
       {
         "die": "d20",
         "result": 11,
-        "modifier": 1,
-        "label": "Unarmed Strike Attack",
-        "timestamp": "11/13/2026, 12:50:07 PM"
+        "modifier": 5,
+        "label": "Dodge · Dexterity save (advantage)",
+        "timestamp": "12/5/2026, 4:41:48 PM"
+      },
+      {
+        "die": "d20",
+        "result": 19,
+        "modifier": 5,
+        "label": "Dodge · Dexterity save (advantage)",
+        "timestamp": "12/5/2026, 4:41:22 PM"
+      },
+      {
+        "die": "d20",
+        "result": 16,
+        "modifier": 5,
+        "label": "Dodge · Dexterity save (advantage)",
+        "timestamp": "12/5/2026, 4:41:21 PM"
+      },
+      {
+        "die": "d20",
+        "result": 10,
+        "modifier": 5,
+        "label": "Dodge · Dexterity save (advantage)",
+        "timestamp": "12/5/2026, 4:41:21 PM"
+      },
+      {
+        "die": "d20",
+        "result": 5,
+        "modifier": 5,
+        "label": "Dexterity Save",
+        "timestamp": "12/5/2026, 4:41:19 PM"
+      },
+      {
+        "die": "d20",
+        "result": 6,
+        "modifier": 5,
+        "label": "Dexterity Save",
+        "timestamp": "12/5/2026, 4:41:18 PM"
       },
       {
         "die": "d20",
         "result": 9,
-        "modifier": 1,
+        "modifier": 5,
+        "label": "Dexterity Save",
+        "timestamp": "12/5/2026, 4:41:18 PM"
+      },
+      {
+        "die": "d20",
+        "result": 9,
+        "modifier": 5,
+        "label": "Dodge · Dexterity save (advantage)",
+        "timestamp": "12/5/2026, 4:41:01 PM"
+      },
+      {
+        "die": "d20",
+        "result": 15,
+        "modifier": 5,
+        "label": "Dodge · Dexterity save (advantage)",
+        "timestamp": "12/5/2026, 4:39:20 PM"
+      },
+      {
+        "die": "d20",
+        "result": 7,
+        "modifier": 4,
+        "label": "Insight Check",
+        "timestamp": "12/5/2026, 4:13:20 PM"
+      },
+      {
+        "die": "d20",
+        "result": 4,
+        "modifier": 5,
+        "label": "Quarterstaff Attack",
+        "timestamp": "12/5/2026, 4:12:26 PM"
+      },
+      {
+        "die": "d20",
+        "result": 19,
+        "modifier": 3,
+        "label": "Initiative",
+        "timestamp": "12/5/2026, 4:06:37 PM"
+      },
+      {
+        "die": "d6",
+        "result": 1,
+        "modifier": 0,
+        "label": "d6",
+        "timestamp": "12/5/2026, 3:57:57 PM"
+      },
+      {
+        "die": "d20",
+        "result": 14,
+        "modifier": 0,
+        "label": "d20",
+        "timestamp": "12/5/2026, 3:57:47 PM"
+      },
+      {
+        "die": "d20",
+        "result": 18,
+        "modifier": 0,
+        "label": "d20",
+        "timestamp": "12/5/2026, 3:57:38 PM"
+      },
+      {
+        "die": "d6",
+        "result": 3,
+        "modifier": 0,
+        "label": "d6",
+        "timestamp": "12/5/2026, 3:57:32 PM"
+      },
+      {
+        "die": "d20",
+        "result": 12,
+        "modifier": 5,
         "label": "Unarmed Strike Attack",
-        "timestamp": "11/13/2026, 12:50:05 PM"
+        "timestamp": "12/5/2026, 3:48:00 PM"
       }
     ]
   }

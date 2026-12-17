@@ -29,39 +29,33 @@ kind: "Magic Items"
 > >
 > > #### Mysterious Deck
 > >
-> > ```text
-> >   1d100            1d100
-> > (13-Card          (22-Card           Card
-> >  Deck)             Deck)
-> >    —               01–05             Balance
-> >    —               06–10             Comet
-> >    —               11–14             Donjon
-> >  01–08             15–18             Euryale
-> >    —               19–23             Fates
-> >  09–16             24–27             Flames
-> >    —               28–31             Fool
-> >    —               32–36             Gem
-> >   17–24            37–41             Jester
-> >  25–32             42–46             Key
-> >  33–40             47–51             Knight
-> >  41–48             52–56             Moon
-> >    —               57–60             Puzzle
-> >  49–56             61–64             Rogue
-> >  57–64             65–68             Ruin
-> >    —               69–73             Sage
-> > ```
+> > | 1d100 (13-Card Deck) | 1d100 (22-Card Deck) | Card |
+> > | --- | --- | --- |
+> > | — | 01–05 | Balance |
+> > | — | 06–10 | Comet |
+> > | — | 11–14 | Donjon |
+> > | 01–08 | 15–18 | Euryale |
+> > | — | 19–23 | Fates |
+> > | 09–16 | 24–27 | Flames |
+> > | — | 28–31 | Fool |
+> > | — | 32–36 | Gem |
+> > | 17–24 | 37–41 | Jester |
+> > | 25–32 | 42–46 | Key |
+> > | 33–40 | 47–51 | Knight |
+> > | 41–48 | 52–56 | Moon |
+> > | — | 57–60 | Puzzle |
+> > | 49–56 | 61–64 | Rogue |
+> > | 57–64 | 65–68 | Ruin |
+> > | — | 69–73 | Sage |
 > >
-> > ```text
-> >   1d100            1d100
-> > (13-Card          (22-Card           Card
-> >  Deck)             Deck)
-> >  65–72             74–77             Skull
-> >  73–80             78–82             Star
-> >  81–88             83–87             Sun
-> >    —               88–91             Talons
-> >  89–96             92–96             Throne
-> >  97–00             97–00             Void
-> > ```
+> > | 1d100 (13-Card Deck) | 1d100 (22-Card Deck) | Card |
+> > | --- | --- | --- |
+> > | 65–72 | 74–77 | Skull |
+> > | 73–80 | 78–82 | Star |
+> > | 81–88 | 83–87 | Sun |
+> > | — | 88–91 | Talons |
+> > | 89–96 | 92–96 | Throne |
+> > | 97–00 | 97–00 | Void |
 > >
 > > Each card’s effect is described below. Balance. You can increase one of your ability scores by 2, to a maximum of 22, provided you also decrease another one of your ability scores by 2. You can’t decrease an ability that has a score of 5 or lower. Alternatively, you can choose not to adjust your ability scores, in which case this card has no effect.
 > >

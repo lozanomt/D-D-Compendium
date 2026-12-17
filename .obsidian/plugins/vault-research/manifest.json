@@ -1,0 +1,9 @@
+{
+  "id": "vault-research",
+  "name": "D&D Compendium — Vault Research",
+  "version": "0.12.0-alpha.2",
+  "minAppVersion": "1.6.0",
+  "description": "Direct model chat through AI Engine. No vault access.",
+  "author": "Vault Research",
+  "isDesktopOnly": true
+}

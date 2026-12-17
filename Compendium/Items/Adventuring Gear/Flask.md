@@ -1,6 +1,8 @@
 ---
 compendium-id: adventuring-gear-flask
-kind: "Adventuring Gear"
+kind: Adventuring Gear
+tags:
+  - container
 ---
 
 # Flask
@@ -31,3 +33,19 @@ kind: "Adventuring Gear"
 > > > This work includes material from the System Reference Document 5.2.1 ("SRD 5.2.1") by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.
 
 <!-- dnd-compendium:end adventuring-gear-flask/srd-5.2.1 -->
+
+<!-- dnd-compendium:begin adventuring-gear-flask/ddb-equipment-519 -->
+<!-- ddb-sha256 8f174bff84180aae83ba5da5c6da6a2d2683166721552d825ba1e410ec2a95a1 -->
+## Player’s Handbook (2024)
+
+> [!player-character]
+> ```dnd-compendium-entry
+> ddb {"name":"Flask","folder":"Items/Adventuring Gear","sourceName":"Player’s Handbook (2024)"}
+> Type: Adventuring Gear Cost: 2 CP Weight: 1 lb
+>
+> A Flask holds up to 1 pint.
+> ```
+>
+> > [!player-reference]- Imported source reference
+> > [Open on D&D Beyond](https://www.dndbeyond.com/equipment/519-flask)
+<!-- dnd-compendium:end adventuring-gear-flask/ddb-equipment-519 -->

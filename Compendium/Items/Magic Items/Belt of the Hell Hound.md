@@ -1,0 +1,30 @@
+---
+compendium-id: magic-items-belt-of-the-hell-hound
+kind: "Magic Items"
+---
+
+# Belt of the Hell Hound
+
+<!-- dnd-compendium:begin magic-items-belt-of-the-hell-hound/ddb-magic-items-9444992 -->
+<!-- ddb-sha256 3f4041eee2b68dfe4bc0fb794ab3294d18b02f7808cc7c7e173186ea5d327ba9 -->
+## The Griffon’s Saddlebag: Book Two
+
+> [!player-character]
+> ```dnd-compendium-entry
+> ddb {"name":"Belt of the Hell Hound","folder":"Items/Magic Items","sourceName":"The Griffon’s Saddlebag: Book Two"}
+> Wondrous Item, rare (requires attunement)
+>
+> When you wear this belt, you can feel the fires of the lower planes burn inside you. While wearing the belt, when you make a melee attack against a creature and have advantage on the attack, the target takes an extra 1d6 fire damage from the attack on a hit.
+>
+> In addition, while wearing this belt, you can use an action to release a hellish howl. When you do, you exhale a plume of flames from your mouth in a 15-foot cone. Each creature in the area must succeed on a DC 15 Dexterity saving throw, taking 6d6 fire damage on a failed save, or half as much damage on a successful one. The fire ignites flammable objects in the area that aren’t being worn or carried. Once this property has been used, it can’t be used again until the next dawn.
+>
+> #### Curse
+>
+> Once you wear this belt, you can’t remove it unless you are targeted by the remove curse spell or similar magic. While wearing the belt, you must eat twice the normal amount of food each day (a minimum of 2 pounds) to avoid exhaustion. In addition, while wearing the belt, there is a cumulative 10 percent chance when you die and again at the end of each hour you remain dead that you immediately immolate and turn to ash.
+>
+> Notes: Damage: Fire, Damage: Fire
+> ```
+>
+> > [!player-reference]- Imported source reference
+> > [Open on D&D Beyond](https://www.dndbeyond.com/magic-items/9444992-belt-of-the-hell-hound)
+<!-- dnd-compendium:end magic-items-belt-of-the-hell-hound/ddb-magic-items-9444992 -->
